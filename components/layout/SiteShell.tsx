@@ -78,7 +78,7 @@ export async function SiteShell({ children }: { children: ReactNode }) {
       <CallNumber phone={settings.phone} />
       <Analytics preview={preview} />
       {preview ? <PreviewBanner /> : null}
-      <ReviewBar />
+      <ReviewBar preview={preview} />
       <script dangerouslySetInnerHTML={{ __html: revealScript }} />
     </>
   );
