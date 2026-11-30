@@ -1,9 +1,10 @@
 /*
- * TTR OS's "Suggest a change" bar, on Vercel previews only (never the live site, so it is never in a
- * production page). It does nothing unless the page was opened from the client's private review link (a review
- * token after #); the client highlights words on the draft and leaves notes for TTR. The site's CSP allows
- * ttr-portal.vercel.app.
+ * TTR OS's client editing bar (the purple chat with "Edit this page" and "Suggest a change"). It loads on
+ * TTR OS draft previews (draft mode, turned on by a signed /api/preview link, so it works on the live domain
+ * too) and on Vercel preview deployments. Normal visitors on the live site never get it. On its own it does
+ * nothing unless the page was opened from the client's private review link (a review token after #). The
+ * site's CSP allows ttr-portal.vercel.app.
  */
-export function ReviewBar() {
-  return process.env.VERCEL_ENV === "preview" ? <script defer src="https://ttr-portal.vercel.app/api/site/notes/bar" /> : null;
+export function ReviewBar({ preview }: { preview: boolean }) {
+  return preview || process.env.VERCEL_ENV === "preview" ? <script defer src="https://ttr-portal.vercel.app/api/site/notes/bar" /> : null;
 }
