@@ -88,7 +88,9 @@ export const getServices = cache(async (): Promise<Service[]> => {
     ["service"],
   );
   const list = mergeList(fallbackServices, cms, (s) => s.slug, (c): Service => ({ slug: c.slug ?? "", title: c.title ?? "", group: "removal", animal: "", order: 99, hero: { heading: c.title ?? "" }, sections: [], seo: { title: c.title ?? "", description: "" } }));
-  return list.sort((a, b) => a.order - b.order);
+  // No duck service (TTR-3460): a duck service added in the CMS gets no page, no sitemap entry and no
+  // menu link. Its URL is redirected to /services/ in next.config.ts.
+  return list.filter((s) => !/duck/i.test(`${s.slug} ${s.title} ${s.animal}`)).sort((a, b) => a.order - b.order);
 });
 
 export async function getService(slug: string) {

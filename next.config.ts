@@ -26,6 +26,11 @@ const oldUrls: [string, string][] = [
   ["/wildlife-removal-services/bee-removal-tampa", "/services/bee-removal-tampa/"],
   ["/wildlife-removal-services/opossum-removal-tampa", "/services/opossum-removal-tampa/"],
   ["/wildlife-removal-services/dead-animal-tampla-fl", "/services/dead-animal-tampla-fl/"],
+  // Duck removal is not a service (client, Sep 1, 2026; TTR-3460). The old page ranked on Google, so it
+  // goes to the services page. The two patterns also catch any other duck service URL, old or new.
+  ["/wildlife-removal-services/duck-removal-tampa-fl", "/services/"],
+  ["/wildlife-removal-services/:slug(duck-.*)", "/services/"],
+  ["/services/:slug(duck-.*)", "/services/"],
   ["/what-keeps-rats-away", "/blog/what-keeps-rats-away/"],
   ["/effective-rat-control-tips", "/blog/effective-rat-control-tips/"],
   // WordPress leftovers
