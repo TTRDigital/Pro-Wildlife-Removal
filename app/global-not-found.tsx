@@ -2,7 +2,6 @@ import "./globals.css";
 import { fonts } from "@/lib/fonts";
 import { siteMetadata, siteViewport } from "@/lib/site-metadata";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { Preconnect } from "@/components/layout/Preconnect";
 import { NotFoundContent } from "@/components/sections/NotFoundContent";
 
 /*
@@ -18,7 +17,6 @@ export default function GlobalNotFound() {
     <html lang="en-US" className={fonts} suppressHydrationWarning>
       <body>
         <SiteShell>
-          <Preconnect />
           <NotFoundContent />
         </SiteShell>
       </body>

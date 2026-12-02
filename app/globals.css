@@ -126,6 +126,12 @@
 }
 
 @layer components {
+  /* Star rows (★) in Open Sans text. Open Sans has no ★, but its symbols file covers that code point, so
+     the browser downloaded 23 KB only to fall back to the next font anyway. Starting the list at the next
+     font gives the same stars without the download (TTR-2510, Dec 2). */
+  .glyph-stars {
+    font-family: "Open Sans Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
   /* pw-wrap: 1200px content + 24px gutters */
   .wrap {
     width: 100%;

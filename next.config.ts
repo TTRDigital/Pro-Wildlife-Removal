@@ -136,6 +136,14 @@ const nextConfig: NextConfig = {
       ...areaRedirects().map(([source, destination]) => ({ source: source.slice(0, -1), destination, statusCode: 301 as const })),
     ];
   },
+  async rewrites() {
+    return [
+      // Sanity photos from this site's own address (lib/image-loader.ts): a phone then fetches the hero photo over the
+      // connection it already has, instead of opening a second one to cdn.sanity.io first (TTR-2510, Dec 2).
+      // The query string (w, q, fit, fm) is passed on as it is.
+      { source: "/_sanity/images/:path*", destination: "https://cdn.sanity.io/images/:path*" },
+    ];
+  },
   async headers() {
     return [
       { source: "/:path*", headers: security },
@@ -143,6 +151,15 @@ const nextConfig: NextConfig = {
       { source: "/((?!cms).*)", headers: [{ key: "Content-Security-Policy", value: csp }] },
       { source: "/_img/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=2592000" }] },
       { source: "/images/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=2592000" }] },
+      // Sanity image URLs name the file by its content hash and the size in the query, so they never change:
+      // browsers keep them a year, and Vercel's CDN keeps its copy instead of asking Sanity each time.
+      {
+        source: "/_sanity/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+          { key: "CDN-Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
       { source: "/api/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
     ];
   },
