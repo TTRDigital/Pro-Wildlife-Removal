@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import { Fragment, Suspense, type ReactNode } from "react";
 import type { Section } from "@/lib/types";
 import { getLocations, getPosts, getServices, getSiteSettings, getTestimonials } from "@/lib/content";
 import { TrustBar } from "./TrustBar";
@@ -14,6 +14,15 @@ import { ServicesSection } from "./ServicesSection";
 import { LocationsSection } from "./LocationsSection";
 import { PostsSection } from "./PostsSection";
 import { AnswerSection } from "./AnswerSection";
+
+/**
+ * Each section sits in its own Suspense boundary. Nothing here suspends and the HTML is the same, but React
+ * then hydrates the sections one by one in short tasks instead of the whole page in one long task, which
+ * kept a phone's main thread blocked for 200 to 330 ms after load (TTR-2510, Dec 2).
+ */
+function Part({ children }: { children: ReactNode }) {
+  return <Suspense fallback={null}>{children}</Suspense>;
+}
 
 /**
  * Renders a page's sections in order. Every page ends with the navy CTA
@@ -33,19 +42,26 @@ export async function Sections({ sections, ids, closing = true, reviews = true }
         const key = s._key ?? `s${i}`;
         const el = section(s, key);
         // Anchor for each section (#bat-removal-process), so it can be linked to and indexed.
-        return el && ids?.[i] ? (
+        if (!el) return null;
+        return ids?.[i] ? (
           <Fragment key={key}>
             <span id={ids[i]} className="block" aria-hidden="true" />
-            {el}
+            <Part>{el}</Part>
           </Fragment>
         ) : (
-          el
+          <Part key={key}>{el}</Part>
         );
       })}
       {reviews && !hasReviews && !hasCta ? (
-        <ReviewsSection section={{ _type: "reviewsSection", _key: "reviews", tone: lastTone === "tint" ? "white" : "tint" }} testimonials={testimonials} settings={settings} />
+        <Part>
+          <ReviewsSection section={{ _type: "reviewsSection", _key: "reviews", tone: lastTone === "tint" ? "white" : "tint" }} testimonials={testimonials} settings={settings} />
+        </Part>
       ) : null}
-      {closing && !hasCta ? <CtaSection settings={settings} /> : null}
+      {closing && !hasCta ? (
+        <Part>
+          <CtaSection settings={settings} />
+        </Part>
+      ) : null}
     </>
   );
 
