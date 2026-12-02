@@ -15,7 +15,7 @@ export function RatingChip({ settings, className = "", light = false }: { settin
   if (!settings.googleRating || !settings.reviewCount) return null;
   const body = (
     <>
-      <span aria-hidden="true" className="text-[1.05rem] leading-none tracking-[1px] text-star">
+      <span aria-hidden="true" className="glyph-stars text-[1.05rem] leading-none tracking-[1px] text-star">
         ★★★★★
       </span>
       <span className={`font-display text-[0.9375rem] font-bold ${light ? "text-white" : "text-navy"}`}>{settings.googleRating}</span>
