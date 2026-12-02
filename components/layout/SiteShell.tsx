@@ -1,4 +1,4 @@
-import { Suspense, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { getLocations, getServices, getSiteSettings } from "@/lib/content";
 import { businessSchema } from "@/lib/schema";
 import { revealScript } from "@/lib/reveal-script";
@@ -69,10 +69,7 @@ export async function SiteShell({ children }: { children: ReactNode }) {
       <main id="main" tabIndex={-1} className="outline-none">
         {children}
       </main>
-      {/* Own Suspense boundary: hydrated in its own short task (see components/sections/Sections.tsx). */}
-      <Suspense fallback={null}>
-        <Footer settings={settings} services={services} />
-      </Suspense>
+      <Footer settings={settings} services={services} />
       {/* The call bar on phones, on every page (the client takes requests by phone only). */}
       <MobileCallBar phone={settings.phone} phoneHref={settings.phoneHref} />
       <BackToTop />
