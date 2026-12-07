@@ -1,0 +1,2120 @@
+{
+ "_note": "Local fixtures for TTR-3659, in the shape the page query in lib/content.ts returns. Two engine pages (the text of two live engine blog posts) and one hand-made CMS page. Never written to Sanity.",
+ "pages": [
+  {
+   "_id": "ttr-seo-2b72bbfc-8579-416d-a9cf-a34af16e7e31",
+   "title": "How Much Does Rodent Removal Cost?",
+   "path": "/rodent-removal-cost/",
+   "body": [
+    {
+     "_key": "k0004",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0000",
+       "_type": "span",
+       "marks": [],
+       "text": "Pro WildLife Removal does not publish prices for rodent removal, because the cost depends on what each home needs. An attic rat job can include "
+      },
+      {
+       "_key": "k0002",
+       "_type": "span",
+       "marks": [
+        "k0001"
+       ],
+       "text": "rat removal"
+      },
+      {
+       "_key": "k0003",
+       "_type": "span",
+       "marks": [],
+       "text": ", wildlife exclusion to seal entry points, and attic cleanup, sanitizing or insulation replacement. Call 727-594-7705 to ask about your home in New Port Richey, Trinity or Tampa."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "k0001",
+       "_type": "link",
+       "href": "https://prowildliferemoval.net/services/rat-removal/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "k0006",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0005",
+       "_type": "span",
+       "marks": [],
+       "text": "If you are searching \"how much does rodent removal cost,\" you probably want a number. The plain answer is that the price depends on the job. This page explains what goes into that cost, so you know what to ask when you call."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0008",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0007",
+       "_type": "span",
+       "marks": [],
+       "text": "What goes into the cost of rodent removal?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k000a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0009",
+       "_type": "span",
+       "marks": [],
+       "text": "The cost of rodent removal comes from the work your home needs, and that work is different from one house to the next. Pro WildLife Removal does not publish a price list. So the most useful answer to \"how much does it cost to remove rodents from the attic?\" is that it depends on which parts of the job your home needs."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000b",
+       "_type": "span",
+       "marks": [],
+       "text": "For an attic rat problem, the job can involve more than one service:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000d",
+       "_type": "span",
+       "marks": [],
+       "text": "Rat removal: getting the rats out of the home."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000g",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000f",
+       "_type": "span",
+       "marks": [],
+       "text": "Wildlife exclusion: sealing the gaps and openings animals use to get inside."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000i",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000h",
+       "_type": "span",
+       "marks": [],
+       "text": "Attic cleanup: clearing out droppings and nesting material left behind."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000k",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000j",
+       "_type": "span",
+       "marks": [],
+       "text": "Attic sanitizing: treating the attic space after cleanup."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000m",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000l",
+       "_type": "span",
+       "marks": [],
+       "text": "Insulation replacement: swapping out insulation that rats have damaged or soiled."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000o",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000n",
+       "_type": "span",
+       "marks": [],
+       "text": "Wildlife damage repair: fixing what the animals chewed or tore up."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000q",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000p",
+       "_type": "span",
+       "marks": [],
+       "text": "Odor removal: dealing with smells animals leave behind."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000s",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000r",
+       "_type": "span",
+       "marks": [],
+       "text": "A home that needs only one of these has a different job from a home that needs several. That is why one number rarely fits every attic."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000u",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000t",
+       "_type": "span",
+       "marks": [],
+       "text": "Why can an attic rat job cost more than removal alone?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k000w",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000v",
+       "_type": "span",
+       "marks": [],
+       "text": "An attic rat job can cost more than removal alone because getting the rats out is often only one part of the work. Sealing entry points, cleaning the attic and replacing insulation are separate services that can be part of the same job."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000y",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000x",
+       "_type": "span",
+       "marks": [],
+       "text": "Many cost figures you find online cover the removal itself and treat sealing, cleanup and insulation work as separate add-ons. That can make the headline number look smaller than the full job your attic needs. When you compare figures, check whether they cover removal only or the other services too."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000z",
+       "_type": "span",
+       "marks": [],
+       "text": "Most homeowners first notice rats through noises in the attic or walls, droppings, or roof damage. If you are hearing scratching or running overhead, our page on "
+      },
+      {
+       "_key": "k0011",
+       "_type": "span",
+       "marks": [
+        "k0010"
+       ],
+       "text": "rats in the attic"
+      },
+      {
+       "_key": "k0012",
+       "_type": "span",
+       "marks": [],
+       "text": " explains more about that problem."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "k0010",
+       "_type": "link",
+       "href": "https://prowildliferemoval.net/services/rats-in-attic/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "k0015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0014",
+       "_type": "span",
+       "marks": [],
+       "text": "How does sealing entry points fit into the cost?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k0017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0016",
+       "_type": "span",
+       "marks": [],
+       "text": "Sealing entry points is wildlife exclusion, and it is its own service. When a home needs it, it becomes part of the cost of the job."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0018",
+       "_type": "span",
+       "marks": [],
+       "text": "In plain words, exclusion means finding the openings animals use to get into a home and closing them. Rats and other wildlife can use gaps and openings in a building to get inside. Removing the animals deals with the ones already in the attic. Exclusion deals with the ways in."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001a",
+       "_type": "span",
+       "marks": [],
+       "text": "This is also the answer to \"how much should rat-proofing and rodent exclusion cost?\" Rat-proofing is another name for the same kind of work. How many openings a home has, and where they are, affects how much exclusion work it needs. Pro WildLife Removal does not publish a set price for exclusion, so call 727-594-7705 to ask about your home."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Does attic cleanup, sanitizing or insulation replacement add to the cost?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Yes. Attic cleanup, attic sanitizing and insulation replacement are separate services, so when your attic needs them, they add to the work and to the cost."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001h",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001g",
+       "_type": "span",
+       "marks": [],
+       "text": "Here is what each one means in plain terms:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001j",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001i",
+       "_type": "span",
+       "marks": [],
+       "text": "Attic cleanup is removing the droppings, nesting material and debris animals leave in an attic."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001l",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001k",
+       "_type": "span",
+       "marks": [],
+       "text": "Attic sanitizing is treating the attic space after the mess is cleared out."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001n",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001m",
+       "_type": "span",
+       "marks": [],
+       "text": "Insulation replacement is taking out insulation that animals have damaged or soiled and putting in new insulation."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001p",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001o",
+       "_type": "span",
+       "marks": [],
+       "text": "Attic restoration brings these together to put the attic back in order after animals have lived there."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001r",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001q",
+       "_type": "span",
+       "marks": [],
+       "text": "People often ask \"how much does cleaning rodent droppings out of an attic cost?\" and \"how much does attic rodent cleanup and sanitizing cost?\" The answer is the same as for removal: it depends on what your attic needs, and Pro WildLife Removal does not publish prices."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001w",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001s",
+       "_type": "span",
+       "marks": [],
+       "text": "Rats are not the only animals that leave an attic needing this kind of work. Squirrels, bats, raccoons and opossums can also get into attics. If squirrels are your problem, see our page on "
+      },
+      {
+       "_key": "k001u",
+       "_type": "span",
+       "marks": [
+        "k001t"
+       ],
+       "text": "squirrels in the attic"
+      },
+      {
+       "_key": "k001v",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "k001t",
+       "_type": "link",
+       "href": "https://prowildliferemoval.net/services/squirrels-in-attic/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "k001y",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001x",
+       "_type": "span",
+       "marks": [],
+       "text": "Is rodent removal the same as pest control?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k0020",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001z",
+       "_type": "span",
+       "marks": [],
+       "text": "Many people search for a \"rat exterminator\" when they hear rats in the attic. Pro WildLife Removal is a wildlife removal company that handles rats in homes, and it offers a wildlife removal option for people searching exterminator words. Its work for rats includes rat removal, wildlife exclusion and attic services such as cleanup, sanitizing and insulation replacement."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0021",
+       "_type": "span",
+       "marks": [],
+       "text": "If you are asking \"how much does a rat exterminator cost in Tampa?\", Pro WildLife Removal does not publish a price for that either. You can read more about "
+      },
+      {
+       "_key": "k0023",
+       "_type": "span",
+       "marks": [
+        "k0022"
+       ],
+       "text": "rat removal in Tampa"
+      },
+      {
+       "_key": "k0024",
+       "_type": "span",
+       "marks": [],
+       "text": ", then call 727-594-7705 to ask about your home."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "k0022",
+       "_type": "link",
+       "href": "https://prowildliferemoval.net/services/rat-removal/tampa-fl/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "k0027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0026",
+       "_type": "span",
+       "marks": [],
+       "text": "Where does Pro WildLife Removal work?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k0029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0028",
+       "_type": "span",
+       "marks": [],
+       "text": "Pro WildLife Removal works in New Port Richey, FL, Trinity, FL and Tampa, FL."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002a",
+       "_type": "span",
+       "marks": [],
+       "text": "The crew handles wildlife removal for Florida homeowners, mostly for rats, and also for squirrels, bats and raccoons. The service list also includes flying squirrel removal and opossum removal. Along with homes, Pro WildLife Removal takes on some commercial jobs."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002g",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002c",
+       "_type": "span",
+       "marks": [],
+       "text": "If you live near the Gulf coast, you can read more about "
+      },
+      {
+       "_key": "k002e",
+       "_type": "span",
+       "marks": [
+        "k002d"
+       ],
+       "text": "wildlife removal in New Port Richey"
+      },
+      {
+       "_key": "k002f",
+       "_type": "span",
+       "marks": [],
+       "text": ". Wherever you are in these three towns, the way to get an answer about cost is the same: call 727-594-7705."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "k002d",
+       "_type": "link",
+       "href": "https://prowildliferemoval.net/service-areas/pasco-county/new-port-richey/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "k002i",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002h",
+       "_type": "span",
+       "marks": [],
+       "text": "Frequently asked questions"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k002k",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002j",
+       "_type": "span",
+       "marks": [],
+       "text": "How much does it cost to remove one mouse or rat?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k002m",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002l",
+       "_type": "span",
+       "marks": [],
+       "text": "Pro WildLife Removal does not publish a price for removing a single rat. The cost depends on what your home needs, including whether entry points need sealing or the attic needs cleanup."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002o",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002n",
+       "_type": "span",
+       "marks": [],
+       "text": "How much does it cost to remove rodents from the attic?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k002q",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002p",
+       "_type": "span",
+       "marks": [],
+       "text": "It depends on the job. An attic rat job can include rat removal, wildlife exclusion, attic cleanup, attic sanitizing and insulation replacement, and each home needs a different mix."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002s",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002r",
+       "_type": "span",
+       "marks": [],
+       "text": "How much does a rat exterminator cost in Tampa?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k002u",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002t",
+       "_type": "span",
+       "marks": [],
+       "text": "Pro WildLife Removal is a wildlife removal company, not pest control, and it does not publish prices. Call 727-594-7705 to ask about your home in Tampa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002w",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002v",
+       "_type": "span",
+       "marks": [],
+       "text": "How much should rat-proofing and rodent exclusion cost?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k002y",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002x",
+       "_type": "span",
+       "marks": [],
+       "text": "Rat-proofing is wildlife exclusion: finding and sealing the openings animals use to get in. How much work it takes depends on your home, and Pro WildLife Removal does not publish a set price."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0030",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002z",
+       "_type": "span",
+       "marks": [],
+       "text": "How much does attic rodent cleanup and sanitizing cost?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k0032",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0031",
+       "_type": "span",
+       "marks": [],
+       "text": "Cleanup and sanitizing are separate services from removal, so they add to the job when your attic needs them. Pro WildLife Removal does not publish prices for them."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0034",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0033",
+       "_type": "span",
+       "marks": [],
+       "text": "Does Pro WildLife Removal publish prices?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k0036",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0035",
+       "_type": "span",
+       "marks": [],
+       "text": "No. Pro WildLife Removal does not publish prices, because the cost depends on what each home needs."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0038",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0037",
+       "_type": "span",
+       "marks": [],
+       "text": "Hearing noises in the attic or finding droppings at your home in New Port Richey, Trinity or Tampa? Ask what your home needs at 727-594-7705."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0039",
+       "_type": "span",
+       "marks": [],
+       "text": "Call our local crew about rodent removal"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "mainImage": null,
+   "bodyPhotos": [],
+   "sections": null,
+   "seo": {
+    "title": "How Much Does Rodent Removal Cost? | Pro WildLife Removal",
+    "description": "What shapes the cost of rodent removal in New Port Richey, Trinity and Tampa: removal, sealing entry points and attic cleanup. Call Pro WildLife Removal.",
+    "noIndex": null,
+    "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"LocalBusiness\",\"@id\":\"https://prowildliferemoval.net/#business\",\"name\":\"Pro Wildlife Removal\",\"url\":\"https://prowildliferemoval.net/\",\"areaServed\":[\"New Port Richey, FL\",\"Trinity, FL\",\"Tampa, FL\"]},{\"@type\":\"Article\",\"@id\":\"https://prowildliferemoval.net/rodent-removal-cost/#article\",\"headline\":\"How Much Does Rodent Removal Cost? | Pro WildLife Removal\",\"description\":\"What shapes the cost of rodent removal in New Port Richey, Trinity and Tampa: removal, sealing entry points and attic cleanup. Call Pro WildLife Removal.\",\"url\":\"https://prowildliferemoval.net/rodent-removal-cost/\",\"mainEntityOfPage\":\"https://prowildliferemoval.net/rodent-removal-cost/\",\"datePublished\":\"2026-11-30T22:45:17.910Z\",\"dateModified\":\"2026-11-30T22:45:17.910Z\",\"publisher\":{\"@id\":\"https://prowildliferemoval.net/#business\"},\"author\":{\"@id\":\"https://prowildliferemoval.net/#business\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://prowildliferemoval.net/rodent-removal-cost/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How much does it cost to remove one mouse or rat?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pro WildLife Removal does not publish a price for removing a single rat. The cost depends on what your home needs, including whether entry points need sealing or the attic needs cleanup.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to remove rodents from the attic?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the job. An attic rat job can include rat removal, wildlife exclusion, attic cleanup, attic sanitizing and insulation replacement, and each home needs a different mix.\"}},{\"@type\":\"Question\",\"name\":\"How much does a rat exterminator cost in Tampa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pro WildLife Removal is a wildlife removal company, not pest control, and it does not publish prices. Call 727-594-7705 to ask about your home in Tampa.\"}},{\"@type\":\"Question\",\"name\":\"How much should rat-proofing and rodent exclusion cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Rat-proofing is wildlife exclusion: finding and sealing the openings animals use to get in. How much work it takes depends on your home, and Pro WildLife Removal does not publish a set price.\"}},{\"@type\":\"Question\",\"name\":\"How much does attic rodent cleanup and sanitizing cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Cleanup and sanitizing are separate services from removal, so they add to the job when your attic needs them. Pro WildLife Removal does not publish prices for them.\"}},{\"@type\":\"Question\",\"name\":\"Does Pro WildLife Removal publish prices?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Pro WildLife Removal does not publish prices, because the cost depends on what each home needs. Hearing noises in the attic or finding droppings at your home in New Port Richey, Trinity or Tampa? Ask what your home needs at 727-594-7705. Call our local crew about rodent removal\"}}]}]}",
+    "image": null
+   }
+  },
+  {
+   "_id": "drafts.ttr-seo-f933d2ae-7558-47ba-9674-0bd30f78b61f",
+   "title": "Commercial Wildlife Control in Brooksville, FL: A Guide for Business Owners",
+   "path": "/commercial-wildlife-control-brooksville/",
+   "body": [
+    {
+     "_key": "k0001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0000",
+       "_type": "span",
+       "marks": [],
+       "text": "Commercial wildlife control in Brooksville, FL means finding out which animals are getting into a business property, removing them and closing the gaps they use to get in. For shops, offices, restaurants and warehouses, the aim is to deal with the problem calmly and lower the chance of it coming back."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0002",
+       "_type": "span",
+       "marks": [],
+       "text": "What does commercial wildlife control involve?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k0005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0004",
+       "_type": "span",
+       "marks": [],
+       "text": "Commercial wildlife control is the work of dealing with wild animals that have moved into or around a business property. It usually covers three things: working out what animal is there and how it gets in, removing it, and sealing the building so others are less likely to follow."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0006",
+       "_type": "span",
+       "marks": [],
+       "text": "It differs from pest spraying. Insects can often be treated with products. Larger animals such as raccoons, squirrels, rats, bats, birds or snakes need a different approach. The building itself has to change, so the openings that let animals in are closed."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0008",
+       "_type": "span",
+       "marks": [],
+       "text": "For a business, the work also has to fit around opening hours, staff, customers and stock. A good plan aims to keep disruption low while still dealing with the cause."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000a",
+       "_type": "span",
+       "marks": [],
+       "text": "What are the signs your business may have a wildlife problem?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000c",
+       "_type": "span",
+       "marks": [],
+       "text": "The most common sign is noise. Scratching, thumping or scurrying in the ceiling, walls or roof space, especially early in the morning or at night, often points to an animal living inside."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000e",
+       "_type": "span",
+       "marks": [],
+       "text": "Other signs to watch for:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000h",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000g",
+       "_type": "span",
+       "marks": [],
+       "text": "Droppings near stock, bins, loading areas or in the ceiling space"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000j",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000i",
+       "_type": "span",
+       "marks": [],
+       "text": "Chewed wiring, packaging, insulation or wood"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000l",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000k",
+       "_type": "span",
+       "marks": [],
+       "text": "Stains or greasy marks along walls and beams"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000n",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000m",
+       "_type": "span",
+       "marks": [],
+       "text": "Torn screens, bent vents or loose soffits and roof edges"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000p",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000o",
+       "_type": "span",
+       "marks": [],
+       "text": "Bins knocked over or rubbish scattered around the back of the building"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000r",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000q",
+       "_type": "span",
+       "marks": [],
+       "text": "Strong or unusual smells that do not go away"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000t",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000s",
+       "_type": "span",
+       "marks": [],
+       "text": "Staff or customers reporting animals on site"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000v",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000u",
+       "_type": "span",
+       "marks": [],
+       "text": "One sign on its own may be nothing. Several together usually mean it is worth having someone inspect the property properly."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k000x",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000w",
+       "_type": "span",
+       "marks": [],
+       "text": "Why does wildlife matter more for a business than a home?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k000z",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k000y",
+       "_type": "span",
+       "marks": [],
+       "text": "At home, an animal in the attic is a nuisance for one household. At a business, it can affect many people at once."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0010",
+       "_type": "span",
+       "marks": [],
+       "text": "Staff may feel uneasy working near droppings or noise. Customers notice smells, sounds and damage, and they may not come back. Animals can damage stock, packaging, wiring and insulation, which can be costly to replace. Businesses that handle food or keep stock also have hygiene standards to meet, and droppings or nesting material need careful cleanup."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0012",
+       "_type": "span",
+       "marks": [],
+       "text": "There is also the building to think about. Gaps that let one animal in can let others in too. Dealing with the entry points helps protect the property for the longer term, not just for this season."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0014",
+       "_type": "span",
+       "marks": [],
+       "text": "How does the commercial wildlife control process usually work?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k0017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0016",
+       "_type": "span",
+       "marks": [],
+       "text": "Most commercial jobs follow a similar path, though every building is different."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0018",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "1. Inspection."
+      },
+      {
+       "_key": "k0019",
+       "_type": "span",
+       "marks": [],
+       "text": " The property is checked inside and out. Roof lines, vents, soffits, crawl spaces, loading doors, drains and gaps around pipes and cables are common places to look. The goal is to identify the animal and find the ways it is getting in."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "2. A plan."
+      },
+      {
+       "_key": "k001c",
+       "_type": "span",
+       "marks": [],
+       "text": " The business owner or manager gets an explanation of what was found and what needs to happen. For a commercial site, it helps to talk about timing, so the work fits around trading hours where possible."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001g",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "3. Removal."
+      },
+      {
+       "_key": "k001f",
+       "_type": "span",
+       "marks": [],
+       "text": " The animals are removed using a method suited to the species. Some wildlife is protected by state rules, so the method has to follow them."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001j",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001h",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "4. Exclusion and repairs."
+      },
+      {
+       "_key": "k001i",
+       "_type": "span",
+       "marks": [],
+       "text": " The openings are sealed to make it harder for animals to get back in. This step helps lower the chance of animals getting back in and the problem repeating."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001m",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001k",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "5. Cleanup."
+      },
+      {
+       "_key": "k001l",
+       "_type": "span",
+       "marks": [],
+       "text": " Droppings, nesting material and damaged insulation may need to be removed so the space is clean again."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001p",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001n",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "6. Follow-up."
+      },
+      {
+       "_key": "k001o",
+       "_type": "span",
+       "marks": [],
+       "text": " A check after the work can show whether activity has stopped and the seals appear to be holding."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001r",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001q",
+       "_type": "span",
+       "marks": [],
+       "text": "What types of commercial properties need wildlife control?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k001t",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001s",
+       "_type": "span",
+       "marks": [],
+       "text": "Almost any building can attract wildlife if there is shelter, food or water nearby. Properties that often need help include:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001v",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001u",
+       "_type": "span",
+       "marks": [],
+       "text": "Restaurants, cafes and food businesses"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001x",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001w",
+       "_type": "span",
+       "marks": [],
+       "text": "Shops and shopping centres"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k001z",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k001y",
+       "_type": "span",
+       "marks": [],
+       "text": "Offices and medical or professional buildings"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0020",
+       "_type": "span",
+       "marks": [],
+       "text": "Warehouses, storage units and industrial sites"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0022",
+       "_type": "span",
+       "marks": [],
+       "text": "Churches, schools and community buildings"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0024",
+       "_type": "span",
+       "marks": [],
+       "text": "Apartment blocks and rental properties managed as a business"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0026",
+       "_type": "span",
+       "marks": [],
+       "text": "Farms, barns and outbuildings"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0028",
+       "_type": "span",
+       "marks": [],
+       "text": "Larger buildings often have more roof edges, vents and service openings, which means more possible entry points. Sites with bins, outdoor seating or loading bays may also draw animals looking for food."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002a",
+       "_type": "span",
+       "marks": [],
+       "text": "What can you do before help arrives?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002c",
+       "_type": "span",
+       "marks": [],
+       "text": "While you wait for a professional, a few simple steps can help:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Do not try to handle or trap the animal yourself. Wild animals can bite or scratch when cornered."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002h",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002g",
+       "_type": "span",
+       "marks": [],
+       "text": "Keep staff and customers away from the area where the animal is."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002j",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002i",
+       "_type": "span",
+       "marks": [],
+       "text": "Close bin lids and move food waste away from the building."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002l",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002k",
+       "_type": "span",
+       "marks": [],
+       "text": "Note where and when you hear or see activity. This helps with the inspection."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002n",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002m",
+       "_type": "span",
+       "marks": [],
+       "text": "Take photos of droppings, damage or the animal if it is safe to do so."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002p",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002o",
+       "_type": "span",
+       "marks": [],
+       "text": "Avoid sealing holes before the animal is out. An animal trapped inside can cause more damage, or worse."
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002r",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002q",
+       "_type": "span",
+       "marks": [],
+       "text": "These steps will not solve the problem, but they keep people safe and give the person inspecting the site a clearer picture."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002t",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002s",
+       "_type": "span",
+       "marks": [],
+       "text": "How do you choose a commercial wildlife control company in Brooksville?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k002v",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002u",
+       "_type": "span",
+       "marks": [],
+       "text": "When you speak to any wildlife control company, it helps to ask a few direct questions:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002x",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002w",
+       "_type": "span",
+       "marks": [],
+       "text": "Do you work with commercial properties, and what kind?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k002z",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k002y",
+       "_type": "span",
+       "marks": [],
+       "text": "Are you licensed and insured for this work?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0030",
+       "_type": "span",
+       "marks": [],
+       "text": "How do you remove animals, and do you follow state wildlife rules?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0032",
+       "_type": "span",
+       "marks": [],
+       "text": "Do you seal entry points, or only remove the animal?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0034",
+       "_type": "span",
+       "marks": [],
+       "text": "Can the work be scheduled around our opening hours?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0036",
+       "_type": "span",
+       "marks": [],
+       "text": "Do you offer cleanup of droppings and nesting material?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0038",
+       "_type": "span",
+       "marks": [],
+       "text": "Is there a follow-up visit, and is any of the work guaranteed?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003a",
+       "_type": "span",
+       "marks": [],
+       "text": "Will we get a written plan or estimate before work starts?"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Clear answers to these questions tell you a lot about how a company works. Be wary of anyone who only offers removal without looking at how the animal got in."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Getting ready to talk to a wildlife control company about your business"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k003h",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003g",
+       "_type": "span",
+       "marks": [],
+       "text": "If you manage a business property and think wildlife has moved in, a little preparation makes the first call easier. Have your notes and photos ready, along with details of your opening hours and any areas that are hard to reach. That makes the first conversation quicker and helps plan an inspection that suits your business."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003j",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003i",
+       "_type": "span",
+       "marks": [],
+       "text": "Frequently asked questions"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "k003l",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003k",
+       "_type": "span",
+       "marks": [],
+       "text": "What animals are common in commercial wildlife control jobs?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k003n",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003m",
+       "_type": "span",
+       "marks": [],
+       "text": "Commercial jobs often involve animals such as raccoons, squirrels, rats, bats, birds and snakes. The animal involved depends on the building, what is nearby and how it is getting in."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003p",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003o",
+       "_type": "span",
+       "marks": [],
+       "text": "Should I try to remove the animal myself?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k003r",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003q",
+       "_type": "span",
+       "marks": [],
+       "text": "It is safer not to. Wild animals can bite or scratch when cornered, and some species are protected by state rules. Keep people away from the area and contact a professional."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003t",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003s",
+       "_type": "span",
+       "marks": [],
+       "text": "Why is sealing entry points so important?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k003v",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003u",
+       "_type": "span",
+       "marks": [],
+       "text": "Removing an animal without closing the gap it used leaves the door open for others. Sealing entry points helps lower the chance of the problem coming back."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k003x",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003w",
+       "_type": "span",
+       "marks": [],
+       "text": "Can wildlife control work be done around business hours?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k003z",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k003y",
+       "_type": "span",
+       "marks": [],
+       "text": "Many businesses need work done with as little disruption as possible. Ask the company you speak to how they schedule commercial jobs around trading hours."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "k0041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0040",
+       "_type": "span",
+       "marks": [],
+       "text": "What should I have ready when I call about my business?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "k0043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "k0042",
+       "_type": "span",
+       "marks": [],
+       "text": "Note where and when you have heard or seen activity, take photos of droppings or damage if it is safe, and have your opening hours and site access details to hand."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "mainImage": null,
+   "bodyPhotos": [],
+   "sections": null,
+   "seo": {
+    "title": "Commercial Wildlife Control in Brooksville, FL: A Guide for Business O",
+    "description": "What commercial wildlife control in Brooksville, FL involves, the signs to watch for at your business, how the process usually works and what to ask a provider.",
+    "noIndex": null,
+    "schema": "",
+    "image": null
+   }
+  },
+  {
+   "_id": "fixture-plain-page",
+   "title": "Plain CMS page",
+   "path": "/fixture-plain-page/",
+   "body": [
+    {
+     "_type": "block",
+     "_key": "p1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "p1s",
+       "marks": [],
+       "text": "A page made by hand in the CMS keeps the layout it had before."
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h1",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "h1s",
+       "marks": [],
+       "text": "A heading in the text"
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "p2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "p2s",
+       "marks": [],
+       "text": "Its text stays one block, as before."
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "l1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "l1s",
+       "marks": [],
+       "text": "First point"
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "l2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "l2s",
+       "marks": [],
+       "text": "Second point"
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "h3",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "h3s",
+       "marks": [],
+       "text": "Questions"
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "q1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "q1s",
+       "marks": [],
+       "text": "Does it change?"
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "a1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "a1s",
+       "marks": [],
+       "text": "No."
+      }
+     ]
+    }
+   ],
+   "mainImage": null,
+   "bodyPhotos": [],
+   "sections": null,
+   "seo": {
+    "title": "Plain CMS page | Pro Wildlife Removal",
+    "description": "A hand-made CMS page.",
+    "noIndex": true,
+    "schema": null,
+    "image": null
+   }
+  }
+ ]
+}
