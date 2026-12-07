@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import type { Service, ServicesSection as Svc } from "@/lib/types";
+import type { Img, Service, ServicesSection as Svc } from "@/lib/types";
 import { Photo } from "@/components/ui/Photo";
 import { LoopVideo } from "@/components/ui/LoopVideo";
 import { NearView } from "@/components/ui/NearView";
@@ -16,8 +16,8 @@ export const groupLabels: Record<Service["group"], string> = {
   tampa: "Tampa services",
 };
 
-export function ServiceCard({ s, index }: { s: Service; index: number }) {
-  const img = animalPhoto(`/services/${s.slug}/`) ?? s.cardImage ?? s.hero.image;
+export function ServiceCard({ s, index, image }: { s: Service; index: number; /** a photo chosen by the page (TTR OS content pages: no photo twice) */ image?: Img }) {
+  const img = image ?? animalPhoto(`/services/${s.slug}/`) ?? s.cardImage ?? s.hero.image;
   return (
     <Link
       href={`/services/${s.slug}/`}

@@ -195,6 +195,8 @@ export type PlacePage = Pick<ServicePlace, "service" | "placeName" | "placeKind"
 };
 
 export type Post = {
+  /** Sanity document id (posts TTR OS writes start with ttr-seo-). */
+  id?: string;
   slug: string;
   title: string;
   excerpt?: string;

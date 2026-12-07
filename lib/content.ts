@@ -12,7 +12,8 @@ import { fallbackLocations } from "@/lib/data/locations";
 import { fallbackPosts } from "@/lib/data/posts";
 import { existingPlacePages, fallbackServicePlaces } from "@/lib/data/service-places";
 import { fallbackTestimonials } from "@/lib/data/testimonials";
-import type { Location, PageContent, PlacePage, Post, Service, ServicePlace, SiteSettings, Testimonial } from "@/lib/types";
+import { isEngineId, withBodyPhotos } from "@/lib/content-page";
+import type { Img, Location, PageContent, PlacePage, Post, Rich, Service, ServicePlace, SiteSettings, Testimonial } from "@/lib/types";
 
 /* ==========================================================================
    Content layer
@@ -93,12 +94,14 @@ export const getPage = cache(async (key: PageKey): Promise<PageContent> => {
 /** Addresses the site's own pages and files use; a CMS page never takes one of these. */
 const reservedPages = new Set(["about-us", "blog", "contact-us", "credits", "how-we-work", "privacy-policy", "service-areas", "services", "sitemap", "terms-of-service", "api", "cms", "llms.txt", "robots.txt", "sitemap.xml"]);
 
-export type CustomPage = PageContent & { slug: string; title: string };
+/** `engine`: only on a page TTR OS wrote (id "ttr-seo-..."), which renders as a content page (components/sections/ContentPageView.tsx, TTR-3659). */
+export type CustomPage = PageContent & { slug: string; title: string; engine?: { body: Rich; image?: Img } };
 
 /** Pages made in the CMS at one address like /reviews/: title, text, optional sections. Nothing is built in; no pages until the CMS has some. */
 export const getCustomPages = cache(async (): Promise<CustomPage[]> => {
-  const cms = await sanityFetch<{ title?: string; path?: string; body?: PageContent["sections"][number][] | unknown[]; sections?: PageContent["sections"]; seo?: Partial<PageContent["seo"]> }[]>(
-    `*[_type == "page" && defined(path)]{ title, path, "body": body${RICH}, "sections": sections[]{ ..., "image": image${IMG}, "style": ${STYLE}, "intro": intro${RICH}, "body": body${RICH}, "outro": outro${RICH}, "text": text${RICH}, cards[]{ ..., "image": image${IMG}, "text": text${RICH} }, "items": select(_type == "faqSection" => items[]->{ question, "answer": answer${RICH} }, items) }, ${SEO} }`,
+  const cms = await sanityFetch<{ _id?: string; title?: string; path?: string; body?: PageContent["sections"][number][] | unknown[]; sections?: PageContent["sections"]; seo?: Partial<PageContent["seo"]>; mainImage?: Img; bodyPhotos?: ({ _key?: string } & Partial<Img>)[] }[]>(
+    // _id, mainImage and bodyPhotos are read only for TTR OS pages (the engine puts its photo in mainImage and inline "image" blocks in the body).
+    `*[_type == "page" && defined(path)]{ _id, title, path, "body": body${RICH}, "mainImage": mainImage${IMG}, "bodyPhotos": body[_type == "image"]{ _key, "src": asset->url, alt, "width": asset->metadata.dimensions.width, "height": asset->metadata.dimensions.height, "name": asset->originalFilename }, "sections": sections[]{ ..., "image": image${IMG}, "style": ${STYLE}, "intro": intro${RICH}, "body": body${RICH}, "outro": outro${RICH}, "text": text${RICH}, cards[]{ ..., "image": image${IMG}, "text": text${RICH} }, "items": select(_type == "faqSection" => items[]->{ question, "answer": answer${RICH} }, items) }, ${SEO} }`,
     {},
     ["page"],
   );
@@ -106,13 +109,21 @@ export const getCustomPages = cache(async (): Promise<CustomPage[]> => {
   for (const d of cms ?? []) {
     const slug = (d.path ?? "").match(/^\/([a-z0-9]+(?:-[a-z0-9]+)*)\/$/)?.[1];
     if (!slug || !d.title || reservedPages.has(slug) || pages.some((p) => p.slug === slug)) continue;
+    const seo = { title: d.seo?.title || `${d.title} | Pro Wildlife Removal`, description: d.seo?.description ?? "", noIndex: d.seo?.noIndex, image: d.seo?.image, schema: d.seo?.schema };
+    // A page TTR OS wrote: its text becomes the content page's sections (TTR-3659). Every other page stays exactly as before.
+    if (isEngineId(d._id)) {
+      const image = d.mainImage?.src ? d.mainImage : undefined;
+      const body = withBodyPhotos(Array.isArray(d.body) ? (d.body as Rich) : [], d.bodyPhotos);
+      pages.push({ slug, title: d.title, hero: { heading: d.title, ...(image ? { image } : {}) }, sections: d.sections ?? [], seo, engine: { body, ...(image ? { image } : {}) } });
+      continue;
+    }
     const text = Array.isArray(d.body) && d.body.length ? [{ _type: "proseSection" as const, _key: "text", body: d.body as never }] : [];
     pages.push({
       slug,
       title: d.title,
       hero: { heading: d.title },
       sections: [...text, ...(d.sections ?? [])],
-      seo: { title: d.seo?.title || `${d.title} | Pro Wildlife Removal`, description: d.seo?.description ?? "", noIndex: d.seo?.noIndex, image: d.seo?.image, schema: d.seo?.schema },
+      seo,
     });
   }
   return relink(hidePlaceholders(pages));
@@ -207,7 +218,7 @@ export async function getLocation(path: string) {
 
 export const getPosts = cache(async (): Promise<Post[]> => {
   const cms = await sanityFetch<Partial<Post>[]>(
-    `*[_type == "post" && defined(slug.current)] | order(date desc){ "slug": slug.current, title, excerpt, date, modified, author, "image": image${IMG}, "body": body${RICH}, "faq": faq[]{ question, "answer": answer${RICH} }, ${SEO} }`,
+    `*[_type == "post" && defined(slug.current)] | order(date desc){ "id": _id, "slug": slug.current, title, excerpt, date, modified, author, "image": image${IMG}, "body": body${RICH}, "faq": faq[]{ question, "answer": answer${RICH} }, ${SEO} }`,
     {},
     ["post"],
   );

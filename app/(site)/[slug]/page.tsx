@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getCustomPage, getCustomPages, getSiteSettings } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { PageView } from "@/components/sections/PageView";
+import { ContentPageView } from "@/components/sections/ContentPageView";
 
 /*
  * Plain pages made in the CMS (document type "page"), at one-segment addresses like /reviews/.
@@ -28,5 +29,8 @@ export default async function CustomPage(props: PageProps<"/[slug]">) {
   const [page, settings] = await Promise.all([getCustomPage(slug), getSiteSettings()]);
   if (!page) notFound();
   const path = `/${slug}/`;
-  return <PageView page={page} settings={settings} path={path} crumbs={[{ label: page.title, href: path }]} />;
+  const crumbs = [{ label: page.title, href: path }];
+  // A page TTR OS wrote (id "ttr-seo-...", drafts too) gets the content page layout (TTR-3659); every other page is unchanged.
+  if (page.engine) return <ContentPageView page={page} settings={settings} path={path} crumbs={crumbs} />;
+  return <PageView page={page} settings={settings} path={path} crumbs={crumbs} />;
 }

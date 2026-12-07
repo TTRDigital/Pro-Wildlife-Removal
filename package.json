@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "seed": "node --experimental-strip-types --no-warnings scripts/seed.ts",
     "backfill-paths": "node --experimental-strip-types --no-warnings scripts/backfill-paths.ts",
-    "test": "node --test --experimental-strip-types --no-warnings tests/*.test.ts"
+    "test": "node --test --experimental-strip-types --no-warnings tests/*.test.ts",
+    "check:content-page": "node --experimental-strip-types --no-warnings scripts/check-content-page.ts"
   },
   "dependencies": {
     "@portabletext/react": "^8.0.1",
