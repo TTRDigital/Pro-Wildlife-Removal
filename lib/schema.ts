@@ -2,6 +2,7 @@ import type { Location, Post, Service, ServicePlace, SiteSettings } from "@/lib/
 import { absoluteUrl, siteUrl } from "@/lib/site";
 import { images } from "@/lib/data/images";
 import { real } from "@/lib/placeholders";
+import { parseCustomSchema } from "@/lib/custom-schema";
 
 /** Counties are administrative areas, cities are cities, and regions like "Central Florida" are plain places. */
 const areaType = (l: Location) => (l.kind === "county" ? "AdministrativeArea" : l.kind === "region" ? "Place" : "City");
@@ -167,14 +168,6 @@ export function webPageSchema(path: string, name: string, description: string | 
  * the generated schema stays in that case. Accepts one object or a list of objects that each have an @type.
  */
 export function customSchema(seo: { schema?: string } | undefined): Record<string, unknown> | Record<string, unknown>[] | null {
-  const text = seo?.schema?.trim();
-  if (!text) return null;
-  try {
-    const v: unknown = JSON.parse(text);
-    const ok = (x: unknown): x is Record<string, unknown> => !!x && typeof x === "object" && !Array.isArray(x) && "@type" in x;
-    if (Array.isArray(v)) return v.length && v.every(ok) ? (noPestControl(v) as Record<string, unknown>[]) : null;
-    return ok(v) ? (noPestControl(v) as Record<string, unknown>) : null;
-  } catch {
-    return null;
-  }
+  const v = parseCustomSchema(seo?.schema);
+  return v ? (noPestControl(v) as Record<string, unknown> | Record<string, unknown>[]) : null;
 }
