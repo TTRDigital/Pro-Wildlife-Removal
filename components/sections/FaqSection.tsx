@@ -9,10 +9,10 @@ import { CtaRow, SectionHeader, SectionShell } from "./SectionShell";
  * without JavaScript and stay readable to search engines. The first one
  * starts open. Adds FAQPage schema.
  */
-export function FaqSection({ section: s }: { section: Faqs }) {
+export function FaqSection({ section: s, id, schema = true }: { section: Faqs; /** the section's anchor */ id?: string; /** false when the page's own JSON-LD already has this FAQPage (TTR OS pages) */ schema?: boolean }) {
   if (!s.items?.length) return null;
   return (
-    <SectionShell tone={s.tone}>
+    <SectionShell tone={s.tone} id={id}>
       <SectionHeader eyebrow={s.eyebrow} heading={s.heading} highlight={s.highlight} intro={s.intro} />
       <div className="mx-auto grid w-full max-w-[860px] gap-3">
         {s.items.map((f, i) => (
@@ -31,13 +31,15 @@ export function FaqSection({ section: s }: { section: Faqs }) {
         ))}
       </div>
       <CtaRow ctas={s.ctas} />
-      <JsonLd
-        data={{
+      {schema ? (
+        <JsonLd
+          data={{
           "@context": "https://schema.org",
           "@type": "FAQPage",
           mainEntity: s.items.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: richText(f.answer) } })),
-        }}
-      />
+          }}
+        />
+      ) : null}
     </SectionShell>
   );
 }

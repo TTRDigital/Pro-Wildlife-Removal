@@ -16,6 +16,8 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { AreasSection } from "@/components/sections/AreasSection";
 import { RatingChip, perks } from "@/components/sections/PageHero";
 import { ReadProgress } from "@/components/ui/ReadProgress";
+import { ContentPageView } from "@/components/sections/ContentPageView";
+import { isEngineId } from "@/lib/content-page";
 
 // Posts not in the build (a new draft opened from a TTR OS preview link) render on request; unknown slugs still 404.
 export const dynamicParams = true;
@@ -56,6 +58,19 @@ export default async function PostPage(props: PageProps<"/blog/[slug]">) {
   const [post, settings, posts, services] = await Promise.all([getPost(slug), getSiteSettings(), getPosts(), getServices()]);
   if (!post) notFound();
   const path = `/blog/${slug}/`;
+  // A post TTR OS wrote (id "ttr-seo-...", drafts too) is laid out like the service pages, through the same view as
+  // TTR OS's new pages (TTR-3659, TTR-3766: no new design). The site's own posts keep this template.
+  if (isEngineId(post.id)) {
+    const image = post.image;
+    return (
+      <ContentPageView
+        page={{ slug: post.slug, title: post.title, hero: { heading: post.title, ...(image ? { image } : {}) }, sections: [], seo: post.seo, engine: { body: post.body, ...(image ? { image } : {}) } }}
+        settings={settings}
+        path={path}
+        crumbs={[{ label: "Blog", href: "/blog/" }, { label: post.title, href: path }]}
+      />
+    );
+  }
   const parts = headings(post).map((name) => ({ name, id: slugify(name) }));
   return (
     <>
