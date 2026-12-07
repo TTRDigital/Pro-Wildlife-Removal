@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CalendarDays, Check, ChevronDown, Tag, UserRound } from "lucide-react";
-import { getPost, getPosts, getServices, getSiteSettings } from "@/lib/content";
+import { getPost, getPosts, getServices, getSiteSettings, getTestimonials } from "@/lib/content";
+import { isTtrPost } from "@/lib/ttr-post";
+import { TtrPost } from "@/components/sections/TtrPost";
 import { relatedLinks } from "@/lib/post-links";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, customSchema, webPageSchema } from "@/lib/schema";
@@ -55,6 +57,8 @@ export default async function PostPage(props: PageProps<"/blog/[slug]">) {
   const { slug } = await props.params;
   const [post, settings, posts, services] = await Promise.all([getPost(slug), getSiteSettings(), getPosts(), getServices()]);
   if (!post) notFound();
+  // Posts TTR OS writes get the content page design (TTR-3659); the site's own posts keep this template.
+  if (isTtrPost(post)) return <TtrPost post={post} posts={posts} services={services} settings={settings} testimonials={await getTestimonials()} />;
   const path = `/blog/${slug}/`;
   const parts = headings(post).map((name) => ({ name, id: slugify(name) }));
   return (
