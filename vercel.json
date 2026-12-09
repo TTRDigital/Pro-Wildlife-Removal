@@ -3,16 +3,41 @@
   "redirects": [
     {
       "source": "/:path((?!cms(?:/|$)|studio(?:/|$)|api/|_next/).*)",
-      "has": [{ "type": "host", "value": "pro-wildlife-removal.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "pro-wildlife-removal.vercel.app"
+        }
+      ],
       "destination": "https://prowildliferemoval.net/:path",
       "statusCode": 301
+    },
+    {
+      "source": "/%3Futm_source%3Dgmb-listing%26utm_medium%3DGBP%26utm_campaign%3Dmaps-listing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/%3Futm_source%3Dgmb-listing%26utm_medium%3DGBP%26utm_campaign%3Dmaps-listing/",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "pro-wildlife-removal.vercel.app" }],
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+      "has": [
+        {
+          "type": "host",
+          "value": "pro-wildlife-removal.vercel.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
