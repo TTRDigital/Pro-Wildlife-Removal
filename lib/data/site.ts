@@ -10,7 +10,7 @@ export const fallbackSettings: Omit<SiteSettings, "phoneHref"> = {
   name: "Pro Wildlife Removal",
   phone: "(844) 264-6254",
   tollFree: "1-844-ANIMAL4",
-  email: "customerservice@prowildliferemoval.net",
+  email: "holmberg.josh@yahoo.com",
   // The client: open 24/7, and no street address anywhere (Oct 25, 2026). The business is described by its service area.
   // Not shown on the site (Kia, Oct 26, 2026); the structured data states 24 hours, every day, in lib/schema.ts.
   hours: [{ label: "Open", value: "24 hours a day, 7 days a week" }],

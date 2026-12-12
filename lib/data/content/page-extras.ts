@@ -113,7 +113,7 @@ export const pageExtras: Record<string, Extra> = {
           ),
           faq(
             "Can I send a message instead of calling?",
-            "Yes. Email customerservice@prowildliferemoval.net with your town and what you've noticed, or call (844) 264-6254. For how a visit goes, see [how we work](/how-we-work/).",
+            "Yes. Email holmberg.josh@yahoo.com with your town and what you've noticed, or call (844) 264-6254. For how a visit goes, see [how we work](/how-we-work/).",
           ),
         ],
       },
