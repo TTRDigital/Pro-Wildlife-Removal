@@ -51,12 +51,16 @@ export async function POST(request: Request) {
   if (!token) return new Response("Seed is off: the env var SANITY_WRITE_TOKEN is not set on this deployment.", { status: 404, headers: { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
   if (!(await allowed(request.headers.get("authorization")))) return reply(403, { ok: false, error: "A TTR OS owner or build_lead key is required." });
 
-  const apply = new URL(request.url).searchParams.get("apply") === "1";
+  const params = new URL(request.url).searchParams;
+  const apply = params.get("apply") === "1";
+  // ?mode=drafts-only: creates drafts.<id> only, never publishes (TTR-4330).
+  const draftsOnly = params.get("mode") === "drafts-only";
   const client = createClient({ projectId, dataset, token, apiVersion, useCdn: false });
   try {
     const result = await runSeed({
       client,
       apply,
+      draftsOnly,
       loadPhoto: async (src) => {
         const file = normalize(join(process.cwd(), "public", src));
         if (!file.startsWith(join(process.cwd(), "public", "images"))) throw new Error("Bad photo path");

@@ -3,6 +3,10 @@
  *
  *   npm run seed            # DRY RUN (default): reports what would be created, writes nothing
  *   npm run seed -- --write # creates only the documents that do not exist yet
+ *   npm run seed -- --write --drafts-only
+ *                           # creates drafts.<id> only, where neither the document nor its draft exists;
+ *                           #   never publishes (TTR-4330, the only mode TTR OS starts)
+ *   npm run seed -- --drafts-only   # dry run of drafts-only: the exact drafts.<id> it would create
  *
  *   npm run seed -- --export seed-export/docs.json
  *                           # EXPORT: no token, no network. Writes every document the seed would create
@@ -50,6 +54,7 @@ if (process.argv.includes("--force")) {
   process.exit(1);
 }
 const apply = process.argv.includes("--write");
+const draftsOnly = process.argv.includes("--drafts-only");
 const token = process.env.SANITY_WRITE_TOKEN;
 if (apply && !token) {
   console.error("Set SANITY_WRITE_TOKEN in .env.local (Editor token from sanity.io/manage > API > Tokens).");
@@ -57,12 +62,15 @@ if (apply && !token) {
 }
 
 const client = createClient({ projectId, dataset, token: apply ? token : undefined, apiVersion: "2025-02-19", useCdn: false });
-console.log(`Seeding ${projectId}/${dataset} (${apply ? "WRITE: creates missing documents only" : "DRY RUN, nothing is written"}).`);
+const what = draftsOnly ? "creates missing documents as drafts only, publishes nothing" : "creates missing documents only";
+console.log(`Seeding ${projectId}/${dataset} (${apply ? `WRITE: ${what}` : `DRY RUN of ${draftsOnly ? "drafts-only" : "add-missing"}, nothing is written`}).`);
 const result = await runSeed({
   client,
   apply,
+  draftsOnly,
   budgetMs: 3_600_000,
   loadPhoto: async (src) => ({ data: readFileSync(join(root, "public", src)), filename: basename(src) }),
 });
 console.log(JSON.stringify(result, null, 2));
+console.log(`${apply ? "Created" : "Would create"} ${result.createIds.length}: ${result.createIds.join(", ") || "nothing"}`);
 if (!apply) console.log("Dry run, nothing written. Run with --write to create the missing documents.");
