@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { getPage, getPosts, getSiteSettings } from "@/lib/content";
+import { getPage, getPageAddition, getPosts, getSiteSettings } from "@/lib/content";
+import { applyAddition } from "@/lib/page-addition";
 import { pageMetadata } from "@/lib/seo";
 import { customSchema, webPageSchema } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site";
@@ -22,7 +23,9 @@ export async function generateMetadata(): Promise<Metadata> {
  * topic buttons (one per animal) over every post as a photo card, the newest one wide.
  */
 export default async function BlogIndex() {
-  const [page, posts, settings] = await Promise.all([getPage("blog"), getPosts(), getSiteSettings()]);
+  const [own, posts, settings, addition] = await Promise.all([getPage("blog"), getPosts(), getSiteSettings(), getPageAddition(PATH)]);
+  // An approved TTR OS change (TTR-4331): this page shows only its H1 from it.
+  const page = applyAddition(own, addition);
   return (
     <>
       <JsonLd data={customSchema(page.seo) ?? webPageSchema(PATH, page.seo.title, page.seo.description, [])} />

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CalendarDays, Check, ChevronDown, Tag, UserRound } from "lucide-react";
-import { getPost, getPosts, getServices, getSiteSettings } from "@/lib/content";
+import { getPageAddition, getPost, getPosts, getServices, getSiteSettings } from "@/lib/content";
+import { applyAdditionToPost } from "@/lib/page-addition";
 import { relatedLinks } from "@/lib/post-links";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, customSchema, webPageSchema } from "@/lib/schema";
@@ -55,11 +56,13 @@ function headings(post: NonNullable<Awaited<ReturnType<typeof getPost>>>) {
  */
 export default async function PostPage(props: PageProps<"/blog/[slug]">) {
   const { slug } = await props.params;
-  const [post, settings, posts, services] = await Promise.all([getPost(slug), getSiteSettings(), getPosts(), getServices()]);
-  if (!post) notFound();
   const path = `/blog/${slug}/`;
+  const [found, settings, posts, services, addition] = await Promise.all([getPost(slug), getSiteSettings(), getPosts(), getServices(), getPageAddition(path)]);
+  if (!found) notFound();
   // A post TTR OS wrote (id "ttr-seo-...", drafts too) is laid out like the service pages, through the same view as
   // TTR OS's new pages (TTR-3659, TTR-3766: no new design). The site's own posts keep this template.
+  // An approved TTR OS change to this post (TTR-4331): its title, first paragraph, sections in the text. Not on TTR OS's own posts.
+  const post = isEngineId(found.id) ? found : applyAdditionToPost(found, addition);
   if (isEngineId(post.id)) {
     const image = post.image;
     return (

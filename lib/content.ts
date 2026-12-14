@@ -13,6 +13,7 @@ import { fallbackPosts } from "@/lib/data/posts";
 import { existingPlacePages, fallbackServicePlaces } from "@/lib/data/service-places";
 import { fallbackTestimonials } from "@/lib/data/testimonials";
 import { isEngineId, withBodyPhotos } from "@/lib/content-page";
+import { PAGE_ADDITION_QUERY, type PageAdditionDoc } from "@/lib/page-addition";
 import type { Img, Location, PageContent, PlacePage, Post, Rich, Service, ServicePlace, SiteSettings, Testimonial } from "@/lib/types";
 
 /* ==========================================================================
@@ -92,7 +93,7 @@ export const getPage = cache(async (key: PageKey): Promise<PageContent> => {
 /* ---------- Plain pages (Sanity type "page") ---------- */
 
 /** Addresses the site's own pages and files use; a CMS page never takes one of these. */
-const reservedPages = new Set(["about-us", "blog", "contact-us", "credits", "how-we-work", "privacy-policy", "service-areas", "services", "sitemap", "terms-of-service", "api", "cms", "llms.txt", "robots.txt", "sitemap.xml"]);
+const reservedPages = new Set(["addition-preview", "about-us", "blog", "contact-us", "credits", "how-we-work", "privacy-policy", "service-areas", "services", "sitemap", "terms-of-service", "api", "cms", "llms.txt", "robots.txt", "sitemap.xml"]);
 
 /** `engine`: only on a page TTR OS wrote (id "ttr-seo-..."), which renders as a content page (components/sections/ContentPageView.tsx, TTR-3659). */
 export type CustomPage = PageContent & { slug: string; title: string; engine?: { body: Rich; image?: Img } };
@@ -229,3 +230,14 @@ export const getPosts = cache(async (): Promise<Post[]> => {
 export async function getPost(slug: string) {
   return (await getPosts()).find((p) => p.slug === slug) ?? null;
 }
+
+/* ---------- Page additions (TTR-4331) ---------- */
+
+/**
+ * The published addition to the page at `path` (lib/page-addition.ts), or null. In a signed TTR OS preview it reads
+ * the draft. Old service-area links in it are swapped like everywhere else. Applied by PageView and the blog post page.
+ */
+export const getPageAddition = cache(async (path: string): Promise<PageAdditionDoc | null> => {
+  const doc = await sanityFetch<PageAdditionDoc>(PAGE_ADDITION_QUERY, { path }, ["pageAddition"]);
+  return doc ? relink(doc) : null;
+});
