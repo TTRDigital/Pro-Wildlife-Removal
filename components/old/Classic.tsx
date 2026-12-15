@@ -442,11 +442,13 @@ function Contact({ s, id, bg, join, settings }: { s: ContactSection; id: string;
             </a>
             {settings.tollFree ? <span className="block text-base">{settings.tollFree}</span> : null}
           </p>
-          <p>
-            <a href={`mailto:${settings.email}`} className="break-all">
-              {settings.email}
-            </a>
-          </p>
+          {settings.email ? (
+            <p>
+              <a href={`mailto:${settings.email}`} className="break-all">
+                {settings.email}
+              </a>
+            </p>
+          ) : null}
           {license ? <p className="text-base">{license}</p> : null}
           {settings.countyLines.length ? (
             <>

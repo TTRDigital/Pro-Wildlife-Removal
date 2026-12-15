@@ -3163,7 +3163,7 @@ const migratedPages = {
   ],
   "seo": {
    "title": "Contact Us | Wildlife Removal Support | Pro Wildlife Removal",
-   "description": "Contact Pro Wildlife Removal for wildlife control services across Central Florida. Call (844) 264-6254 or email us for safe, professional animal removal."
+   "description": "Contact Pro Wildlife Removal for wildlife control services across Central Florida. Call (844) 264-6254 for safe, professional animal removal."
   }
  },
  "privacy": {
