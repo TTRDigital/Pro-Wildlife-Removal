@@ -45,6 +45,22 @@ export async function canReadDrafts(): Promise<boolean> {
  * - Never throws: returns null on any failure so pages fall back to
  *   lib/content.ts defaults and the site keeps working.
  */
+/**
+ * Phone only (Kia, Dec 15, 2026): no email address on the site, whatever the CMS holds, until the customer-service forwarding works (TTR-4417).
+ * The FAQ sentence that sent people to the Yahoo address is swapped for the phone line; any other mention of an address is removed.
+ */
+const REMOVED_SENTENCE = /Email holmberg\.josh@yahoo\.com with your town and what you['\u2019]ve noticed, or call \(844\) 264-6254\./g;
+const REMOVED_EMAIL = /\s*holmberg\.josh@yahoo\.com/gi;
+function scrubRemovedContacts(v: unknown): unknown {
+  if (typeof v === "string") {
+    if (!/holmberg\.josh@yahoo\.com/i.test(v)) return v;
+    return v.replace(REMOVED_SENTENCE, "Calling is the fastest way: (844) 264-6254, any time, day or night. Tell us your town and what you\u2019ve noticed.").replace(REMOVED_EMAIL, "");
+  }
+  if (Array.isArray(v)) return v.map(scrubRemovedContacts);
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, scrubRemovedContacts(x)]));
+  return v;
+}
+
 export async function sanityFetch<T>(
   query: string,
   params: Record<string, unknown> = {},
@@ -70,7 +86,7 @@ export async function sanityFetch<T>(
       return null;
     }
     const json = (await res.json()) as { result?: T };
-    return json.result ?? null;
+    return json.result == null ? null : (scrubRemovedContacts(json.result) as T);
   } catch (error) {
     console.warn("[sanity] fetch failed, using fallbacks", error);
     return null;
