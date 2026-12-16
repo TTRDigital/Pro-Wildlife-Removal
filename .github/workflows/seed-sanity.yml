@@ -4,21 +4,25 @@
 #
 # Before: add an Editor token from sanity.io/manage > 5prlo93h > API > Tokens
 # as the repository secret SANITY_WRITE_TOKEN (Settings > Secrets and
-# variables > Actions). Run dry-run first, then add-missing.
+# variables > Actions). Run dry-run first (it prints the exact ids each mode
+# would create), then drafts-only or add-missing.
+# drafts-only (TTR-4330, the only mode TTR OS starts) creates drafts.<id>
+# where neither the document nor its draft exists, and never publishes: an
+# editor reviews and publishes each draft in /cms.
 # RIGHT AFTER the run: delete the token in Sanity AND delete the GitHub
 # secret. TTR keeps secrets in Vercel or encrypted in TTR OS; this one may
 # only exist for the few minutes of the run.
 #
-# The log shows counts only (photos, documents per type), never content.
+# The log shows counts and document ids only, never content.
 name: Load content into Sanity
 
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "dry-run: check only, write nothing. add-missing: only create what is not in Sanity yet (never deletes or overwrites)."
+        description: "dry-run: check only, write nothing, print the ids each mode would create. drafts-only: create missing documents as unpublished drafts, never publish. add-missing: only create what is not in Sanity yet (never deletes or overwrites)."
         type: choice
-        options: [dry-run, add-missing]
+        options: [dry-run, drafts-only, add-missing]
         default: dry-run
 
 permissions:
@@ -50,8 +54,9 @@ jobs:
             exit 1
           fi
           case "$MODE" in
+            drafts-only) npm run seed -- --write --drafts-only ;;
             add-missing) npm run seed -- --write ;;
-            *) npm run seed ;;
+            *) npm run seed && npm run seed -- --drafts-only ;;
           esac
 
       - name: Reminder

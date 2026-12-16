@@ -2,16 +2,26 @@
  * Plans and writes the seed. Shared by scripts/seed.ts and the protected /api/seed route.
  * Safe by construction: it only ever calls createIfNotExists. It never deletes and never
  * overwrites, and a document that already exists in Sanity (draft or published) is skipped.
+ * drafts-only (TTR-4330, the only mode TTR OS starts) creates drafts.<id> and never publishes a document
+ * (lib/seed/plan.ts; every batch is checked again before it is sent). The photos the drafts use are uploaded as
+ * Sanity assets, which no page shows until a document using them is published.
  */
 import type { SanityClient } from "@sanity/client";
 import { buildSeedDocs, existingQuery, type SeedDoc } from "./build.ts";
+import { assertDraftsOnly, planSeed, type SeedMode } from "./plan.ts";
 
 export type SeedResult = {
   mode: "dry-run" | "apply";
+  /** add-missing (published) or drafts-only (drafts.<id>, never published). */
+  seedMode: SeedMode;
   total: number;
   existing: number;
   toCreate: number;
   byType: Record<string, { total: number; toCreate: number }>;
+  /** The exact ids this run creates (or would create, in a dry run): drafts.<id> in drafts-only. */
+  createIds: string[];
+  /** Skipped because an unpublished draft exists in /cms. */
+  skippedDrafts: string[];
   photos: number;
   created?: number;
   remaining?: number;
@@ -21,23 +31,35 @@ export type SeedResult = {
 
 export type LoadPhoto = (src: string) => Promise<{ data: Buffer | Uint8Array; filename: string }>;
 
-export async function runSeed(opts: { client: SanityClient; apply: boolean; loadPhoto?: LoadPhoto; budgetMs?: number; seeAllDrafts?: boolean }): Promise<SeedResult> {
+export async function runSeed(opts: { client: SanityClient; apply: boolean; draftsOnly?: boolean; loadPhoto?: LoadPhoto; budgetMs?: number; seeAllDrafts?: boolean }): Promise<SeedResult> {
   const { client, apply, loadPhoto, budgetMs = 45_000 } = opts;
+  const seedMode: SeedMode = opts.draftsOnly ? "drafts-only" : "add-missing";
   const started = Date.now();
   const { docs, assets } = await buildSeedDocs();
 
   const ids = docs.map((d) => d._id);
   const found = await client.fetch<string[]>(existingQuery, { ids, drafts: ids.map((i) => `drafts.${i}`) }, { perspective: "raw" });
-  const existing = new Set(found.map((id) => id.replace(/^drafts\./, "")));
-  const toCreate = docs.filter((d) => !existing.has(d._id));
+  const plan = planSeed(docs, found, seedMode);
+  const toCreate = plan.create;
+  const creating = new Set(plan.ids);
 
   const byType: SeedResult["byType"] = {};
   for (const d of docs) {
     const t = (byType[d._type] ??= { total: 0, toCreate: 0 });
     t.total++;
-    if (!existing.has(d._id)) t.toCreate++;
+    if (creating.has(d._id)) t.toCreate++;
   }
-  const result: SeedResult = { mode: apply ? "apply" : "dry-run", total: docs.length, existing: existing.size, toCreate: toCreate.length, byType, photos: Object.keys(assets).length };
+  const result: SeedResult = {
+    mode: apply ? "apply" : "dry-run",
+    seedMode,
+    total: docs.length,
+    existing: plan.skipped.length,
+    toCreate: toCreate.length,
+    byType,
+    createIds: toCreate.map((d) => d._id),
+    skippedDrafts: plan.skipped.filter((x) => x.reason === "draft").map((x) => x.id),
+    photos: Object.keys(assets).length,
+  };
   if (!apply) return result;
   if (!loadPhoto) throw new Error("loadPhoto is required to apply");
 
@@ -72,6 +94,8 @@ export async function runSeed(opts: { client: SanityClient; apply: boolean; load
     if (Date.now() - started > budgetMs + 10_000) break;
     const batch = toCreate.slice(i, i + 15).map(swap).filter((d): d is SeedDoc => d !== null);
     if (!batch.length) continue;
+    // A drafts-only run sends nothing but draft creates.
+    if (seedMode === "drafts-only") assertDraftsOnly(batch.map((d) => ({ createIfNotExists: d })));
     const tx = client.transaction();
     for (const d of batch) tx.createIfNotExists(d);
     await tx.commit({ visibility: "async" });
