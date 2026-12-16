@@ -50,4 +50,5 @@ export const structure: StructureResolver = (S) =>
       S.divider(),
       S.listItem().title("Reviews").icon(MessageSquareQuote).child(S.documentTypeList("testimonial").title("Reviews").defaultOrdering([{ field: "order", direction: "asc" }])),
       S.listItem().title("FAQs").icon(CircleHelp).child(S.documentTypeList("faq").title("FAQs")),
+      S.listItem().title("Page additions (TTR OS)").icon(FileText).child(S.documentTypeList("pageAddition").title("Page additions (TTR OS)").defaultOrdering([{ field: "path", direction: "asc" }])),
     ]);
