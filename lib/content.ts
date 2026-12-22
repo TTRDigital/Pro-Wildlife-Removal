@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import { sanityFetch } from "@/lib/sanity/fetch";
+import { contactHours } from "@/lib/contact-hours";
 import { merge } from "@/lib/merge";
 import { hidePlaceholders } from "@/lib/placeholders";
 import { fallbackSettings } from "@/lib/data/site";
@@ -85,7 +86,8 @@ const retitled: Record<string, string> = {
 
 export const getPage = cache(async (key: PageKey): Promise<PageContent> => {
   const cms = await sanityFetch<Partial<PageContent>>(`*[_id == $id][0]{ ${PAGE} }`, { id: `${key}Page` }, [`${key}Page`]);
-  const page = relink(hidePlaceholders(merge(fallbackPages[key] as PageContent, cms)));
+  const merged = relink(hidePlaceholders(merge(fallbackPages[key] as PageContent, cms)));
+  const page = key === "contact" ? contactHours(merged) : merged;
   const title = page.seo?.title;
   return title && Object.hasOwn(retitled, title) ? { ...page, seo: { ...page.seo, title: retitled[title] } } : page;
 });
