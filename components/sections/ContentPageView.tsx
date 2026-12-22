@@ -10,7 +10,7 @@ import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { Heading } from "@/components/ui/HighlightText";
 import { HeroSlides } from "@/components/ui/HeroSlides";
-import { JsonLd } from "@/components/ui/JsonLd";
+import { JsonLd, PageJsonLd } from "@/components/ui/JsonLd";
 import { RichText } from "@/components/ui/RichText";
 import { CtaSection } from "./CtaSection";
 import { FaqSection } from "./FaqSection";
@@ -71,6 +71,7 @@ export async function ContentPageView({ page, settings, path, crumbs }: { page: 
   // (display: contents, so the layout is untouched). It is in the server HTML.
   return (
     <div data-ttr-design={TTR_DESIGN} className="contents">
+      <PageJsonLd path={path} />
       <JsonLd data={schema} />
       <ContentHero page={page} settings={settings} crumbs={crumbs} slides={slides} />
       <TrustBar section={defaultTrust(settings)} />

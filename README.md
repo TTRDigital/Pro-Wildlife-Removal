@@ -11,6 +11,7 @@ Next.js 16 (App Router, every page prerendered at build time) + Sanity Studio em
 - **Content:** the live site's own text, photos, FAQs and reviews, at the **same URLs** (every page and post in the old `page-sitemap.xml` and `post-sitemap.xml`). Everything is editable in `/cms`; until Sanity has content (or when a field is empty), the site shows the built-in content from `lib/data`, so it never breaks.
 - **Leads:** by phone only (the client's choice, Oct 2026): there are no forms. Every button that used to open the contact page is a tap-to-call link (`lib/cta.ts`), and taps carry `data-track="click_to_call"`. No street address is shown anywhere; the business is described by its service area, open 24/7.
 - **TTR OS:** the tracker (`components/layout/Analytics.tsx`) counts visits by source on every page; the "Suggest a change" bar loads on Vercel previews only; `/api/preview` opens signed draft-preview links from TTR OS.
+- **SEO fields outside the CMS:** `seo/overrides.json` can hold a page's title, description, canonical, structured data and missing alt text, by page address; it wins over the CMS and the built-in content (`lib/seo-overrides.ts`). TTR OS writes it by pull request. To go back to the page's own fields, take its entry out.
 
 ## Pages
 

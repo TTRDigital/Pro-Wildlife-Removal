@@ -3,7 +3,7 @@ import { getPage, getPosts, getSiteSettings } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { customSchema, webPageSchema } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site";
-import { JsonLd } from "@/components/ui/JsonLd";
+import { JsonLd, PageJsonLd } from "@/components/ui/JsonLd";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { PostCard } from "@/components/sections/PostsSection";
@@ -25,6 +25,7 @@ export default async function BlogIndex() {
   const [page, posts, settings] = await Promise.all([getPage("blog"), getPosts(), getSiteSettings()]);
   return (
     <>
+      <PageJsonLd path={PATH} />
       <JsonLd data={customSchema(page.seo) ?? webPageSchema(PATH, page.seo.title, page.seo.description, [])} />
       <JsonLd
         data={{
