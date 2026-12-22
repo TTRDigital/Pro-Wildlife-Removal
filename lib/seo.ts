@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
 import type { Img, Seo } from "@/lib/types";
 import { images } from "@/lib/data/images";
+import { overrideFor } from "@/lib/seo-overrides";
 
 const SITE_NAME = "Pro Wildlife Removal";
 
-/** Title, description, canonical, Open Graph and Twitter tags for a page. Titles are used as written (same as the live site). */
-export function pageMetadata(seo: Seo, path: string, fallbackImage?: Img, type: "website" | "article" = "website"): Metadata {
+/**
+ * Title, description, canonical, Open Graph and Twitter tags for a page. Titles are used as written (same as the live site).
+ * What seo/overrides.json holds for the page wins over the page's own.
+ */
+export function pageMetadata(own: Seo, path: string, fallbackImage?: Img, type: "website" | "article" = "website"): Metadata {
+  const override = overrideFor(path);
+  const seo = { ...own, title: override.title || own.title, description: override.description || own.description };
   const image = seo.image ?? fallbackImage ?? images.ogDefault;
   const og = { url: image.src, width: image.width, height: image.height, alt: image.alt };
-  const canonical = path.endsWith("/") ? path : `${path}/`;
+  const canonical = override.canonical || (path.endsWith("/") ? path : `${path}/`);
   return {
     title: { absolute: seo.title },
     description: seo.description || undefined,
