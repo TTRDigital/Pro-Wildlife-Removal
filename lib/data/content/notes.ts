@@ -11,3 +11,10 @@ export const TRAP_RULES_SOURCE = {
   title: "FWC: Trapping rules (effective Dec 31, 2026: registration and training for most trappers; homeowners using one regular-size cage trap on their own property exempt; offsite release or kill within 12 hours) and Trap types page (24-hour physical checks; remote monitoring; physical check within 12 hours of notification); FWC news release, Feb 2026 (annual registration and training at no cost)",
   url: "https://myfwc.com/wildlifehabitats/wildlife/trapping-rules/",
 };
+
+/**
+ * The one bat that Florida's open season for exclusion doesn't cover. Under eight words, as it stands on every page that
+ * gives those dates: lib/writer-notes.ts adds it after them. UF/IFAS: it "cannot be excluded or removed at any time of the
+ * year" (https://ask.ifas.ufl.edu/publication/UW548).
+ */
+export const BONNETED_BAT = "Florida bonneted bats can never be excluded.";

@@ -2,7 +2,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { hidePlaceholders } from "../lib/placeholders.ts";
-import { PARAGRAPHS, REMOVED, REWORDED, REWRITTEN } from "../lib/writer-notes.ts";
+import { BUTTONS, CARD_LINKS, PARAGRAPHS, REMOVED, REWORDED, REWRITTEN } from "../lib/writer-notes.ts";
+import { BONNETED_BAT } from "../lib/data/content/notes.ts";
 import { fallbackLocations } from "../lib/data/locations.ts";
 import { fallbackPages } from "../lib/data/pages.ts";
 import { fallbackPosts } from "../lib/data/posts.ts";
@@ -22,10 +23,16 @@ function texts(v: unknown): string[] {
   return Object.values(v).flatMap(texts);
 }
 
+const site = hidePlaceholders({ fallbackPages, fallbackServices, fallbackLocations, fallbackServicePlaces, fallbackPosts });
+/** Every paragraph, wherever it stands. */
+function blocks(v: unknown): Block[] {
+  if (!v || typeof v !== "object") return [];
+  return (v as Block)._type === "block" ? [v as Block] : Object.values(v).flatMap(blocks);
+}
+
 const NOTE = /\bSEO\b|keyword|the phrase|site search|’s sitemap|the sitemap|internal (links?|resources?)|meta (title|description)|word count|search relevance|\bsearchers|pillar resource|Reddit search|\[PLACEHOLDER/i;
 
 test("no page or article shows a writer's note", () => {
-  const site = hidePlaceholders({ fallbackPages, fallbackServices, fallbackLocations, fallbackServicePlaces, fallbackPosts });
   assert.deepEqual(texts(site).filter((t) => NOTE.test(t)), []);
 });
 
@@ -38,8 +45,48 @@ test("every bat article gives Florida's dates, and none ties exclusion to the ag
   for (const { slug, all } of posts) assert.doesNotMatch(all, wrong, slug);
 });
 
+test("every paragraph that says when bats can be excluded names the bat that never can", () => {
+  const dated = blocks(site).map(text).filter((t) => /Aug(ust|\.)? 15 (to|and|through) April 15/.test(t));
+  assert.ok(dated.length >= 40, String(dated.length));
+  assert.deepEqual(dated.filter((t) => t.split(/bonneted/i).length !== 2), []);
+  const pages = [...site.fallbackServicePlaces.filter((x) => x.service === "bat-removal"), ...site.fallbackServices.filter((x) => x.slug === "bat-removal")];
+  assert.ok(pages.length >= 11, String(pages.length));
+  for (const page of pages) assert.ok(texts(page.sections.find((x) => x._key === "answer" || x._type === "answerSection")).join(" ").includes(BONNETED_BAT), page.hero.heading);
+});
+
+test("the bonneted bat comes right after the sentence with the dates, once, and only if an editor hasn't named it", () => {
+  const span = (t: string, marks: string[] = []) => ({ text: t, marks });
+  const across = block("", { children: [span("Legal from August 15 to April 15 ("), span("FWC", ["l0"]), span("). Call us.")], markDefs: [{ _key: "l0", href: "https://myfwc.com/" }] });
+  const [out] = hidePlaceholders([across]);
+  assert.equal(text(out), `Legal from August 15 to April 15 (FWC). ${BONNETED_BAT} Call us.`);
+  assert.deepEqual(out.children[1], across.children[1]);
+  assert.deepEqual(hidePlaceholders([out]), [out]);
+  const theirs = [block("Exclude from August 15 to April 15, but never a bonneted bat."), block("August 15 to April 15", { style: "h3" })];
+  assert.deepEqual(hidePlaceholders(theirs), theirs);
+});
+
+test("a table cell is corrected like any other text", () => {
+  const table = { _type: "table", rows: [{ cells: ["Regulatory limits", "Generally permitted year round, but timing related to repairs"] }] };
+  assert.match(hidePlaceholders(table).rows[0].cells[1], /not for bats from April 16 to August 14/);
+  assert.ok(!texts(site).some((t) => t.includes("Generally permitted year round")));
+});
+
+test("a button line without a link gets the link the other buttons have, and an editor's own link stays", () => {
+  for (const line of BUTTONS) assert.deepEqual(hidePlaceholders([block(line)])[0].markDefs?.map((m) => m.href), ["/contact-us/"], line);
+  const linked = block("", { children: [{ text: "Schedule an Inspection", marks: ["l0"] }], markDefs: [{ _key: "l0", href: "/elsewhere/" }] });
+  assert.deepEqual(hidePlaceholders([linked]), [linked]);
+  assert.deepEqual(blocks(site).filter((b) => BUTTONS.has(text(b)) && !b.markDefs?.length), []);
+});
+
+test("a card leads to the animal in its title, and an editor's own link stays", () => {
+  for (const [title, [wrong, right]] of Object.entries(CARD_LINKS)) {
+    assert.equal(hidePlaceholders({ title, href: wrong }).href, right);
+    assert.equal(hidePlaceholders({ title, href: "/blog/" }).href, "/blog/");
+  }
+});
+
 test("no line here adds or takes out the word \"humane\", so a change to that wording fits before or after this one", () => {
-  const lines = [...REWORDED.flat(), ...Object.entries(REWRITTEN).flat(), ...REMOVED, ...PARAGRAPHS];
+  const lines = [...REWORDED.flat(), ...Object.entries(REWRITTEN).flat(), ...REMOVED, ...PARAGRAPHS, ...BUTTONS, BONNETED_BAT];
   assert.deepEqual(lines.filter((line) => /humane/i.test(line)), []);
 });
 
@@ -47,7 +94,7 @@ test("each line is replaced in the middle of a text, and the new text holds no o
   for (const [old, now] of REWORDED) {
     const [out] = hidePlaceholders([block(`Before.${old} After.`)]);
     assert.ok(!text(out).includes(old), old);
-    if (now) assert.ok(text(out).includes(now), old);
+    if (now) assert.ok(text(out).replace(` ${BONNETED_BAT}`, "").includes(now), old);
     assert.equal(hidePlaceholders(now), now, now);
   }
 });
