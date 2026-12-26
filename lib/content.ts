@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { sanityFetch } from "@/lib/sanity/fetch";
 import { merge } from "@/lib/merge";
+import { nameFirst } from "@/lib/home-name";
 import { hidePlaceholders } from "@/lib/placeholders";
 import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages, type PageKey } from "@/lib/data/pages";
@@ -87,6 +88,7 @@ export const getPage = cache(async (key: PageKey): Promise<PageContent> => {
   const cms = await sanityFetch<Partial<PageContent>>(`*[_id == $id][0]{ ${PAGE} }`, { id: `${key}Page` }, [`${key}Page`]);
   const page = relink(hidePlaceholders(merge(fallbackPages[key] as PageContent, cms)));
   const title = page.seo?.title;
+  if (key === "home") return nameFirst(page, fallbackPages.home);
   return title && Object.hasOwn(retitled, title) ? { ...page, seo: { ...page.seo, title: retitled[title] } } : page;
 });
 

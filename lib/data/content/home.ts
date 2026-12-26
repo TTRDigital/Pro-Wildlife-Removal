@@ -5,7 +5,8 @@ import { countyGroups } from "./areas.ts";
 import { TRAP_RULES_2026, TRAP_RULES_SOURCE } from "./notes.ts";
 
 /*
- * Home page. Target search: "wildlife removal Central Florida".
+ * Home page. Target searches: the business's own name, then "wildlife removal Central Florida".
+ * The name comes first in the title, main heading and description; lib/home-name.ts does the same for the copy in Sanity.
  * Blueprint: hero, short answer, animals, how a job works, service area,
  * why Pro Wildlife, reviews, Florida seasons, FAQ, call band.
  * Facts about animals and law come from the sources at the bottom.
@@ -18,8 +19,8 @@ export const home: PageContent = {
   design: "new",
   hero: {
     eyebrow: "WILDLIFE REMOVAL ACROSS CENTRAL FLORIDA",
-    heading: "Wildlife Removal in Central Florida",
-    highlight: "Wildlife Removal",
+    heading: "Pro Wildlife Removal in Central Florida",
+    highlight: "Pro Wildlife Removal",
     text: p(
       "We humanely remove animals from your attic, walls, roof or yard, seal the openings they used to get in, and show you what our inspection found.",
     ),
@@ -209,9 +210,9 @@ export const home: PageContent = {
     },
   ],
   seo: {
-    title: "Wildlife Removal in Central Florida | Pro Wildlife Removal",
+    title: "Pro Wildlife Removal: Wildlife Removal in Central Florida",
     description:
-      "Bat, rat, raccoon, squirrel, snake and opossum removal across 8 Central Florida counties, with every entry point sealed. A free inspection: (844) 264-6254.",
+      "Pro Wildlife Removal gets rats, bats, raccoons and squirrels out of homes in 8 Central Florida counties and seals the way in. Free inspection: (844) 264-6254.",
   },
   sources: [
     { title: "FWC news release: Bat maternity season begins April 16 (April 2026)", url: "https://myfwc.com/news/all-news/bat-maternity-0426/" },

@@ -60,6 +60,9 @@ export function cleanSchema<T extends Record<string, unknown> | Record<string, u
   return noPestControl(noReviews(v)) as T;
 }
 
+/** Other ways the business's name is written, for search engines that look for the business by one of them. */
+const NAME_SPELLINGS = ["Pro Wildlife", "ProWildlife Removal", "Pro WildLife Removal"];
+
 /** The business itself, on every page. No rating and no reviews (TTR-2510). */
 export function businessSchema(s: SiteSettings, locations: Location[] = []) {
   const license = real(s.license);
@@ -68,6 +71,7 @@ export function businessSchema(s: SiteSettings, locations: Location[] = []) {
     "@type": BUSINESS_TYPE,
     "@id": `${siteUrl}/#business`,
     name: s.name,
+    alternateName: NAME_SPELLINGS,
     url: `${siteUrl}/`,
     telephone: s.phone,
     ...(s.email ? { email: s.email } : {}),
