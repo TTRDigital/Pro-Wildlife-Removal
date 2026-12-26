@@ -29,6 +29,20 @@ test("no page or article shows a writer's note", () => {
   assert.deepEqual(texts(site).filter((t) => NOTE.test(t)), []);
 });
 
+test("every bat article gives Florida's dates, and none ties exclusion to the age of the pups", () => {
+  const posts = hidePlaceholders(fallbackPosts).map((post) => ({ slug: post.slug, all: texts(post).join("\n") }));
+  const guides = posts.filter((post) => /\bbats?\b/.test(post.slug.replaceAll("-", " ")) && /exclu/i.test(post.all));
+  assert.ok(guides.length >= 9, String(guides.length));
+  for (const { slug, all } of guides) assert.match(all, /April 16 (to|through|and) August 14|August 15 to April 15/, slug);
+  const wrong = /if (pups|juveniles) are present|pups are old enough|only when pups|pups are fledging|until young have fledged|bat[- ](specific|exclusion) (licens|credential)/i;
+  for (const { slug, all } of posts) assert.doesNotMatch(all, wrong, slug);
+});
+
+test("no line here adds or takes out the word \"humane\", so a change to that wording fits before or after this one", () => {
+  const lines = [...REWORDED.flat(), ...Object.entries(REWRITTEN).flat(), ...REMOVED, ...PARAGRAPHS];
+  assert.deepEqual(lines.filter((line) => /humane/i.test(line)), []);
+});
+
 test("each line is replaced in the middle of a text, and the new text holds no old line", () => {
   for (const [old, now] of REWORDED) {
     const [out] = hidePlaceholders([block(`Before.${old} After.`)]);
@@ -45,7 +59,7 @@ test("a rewritten paragraph keeps its place in a list, and each link in it has a
     assert.equal(out.listItem, "bullet");
     assert.equal(out._key, "k1");
     const targets = (out.markDefs ?? []).map((m) => m._key);
-    for (const c of out.children) for (const m of c.marks ?? []) assert.ok(targets.includes(m), m);
+    for (const c of out.children) for (const m of c.marks ?? []) assert.ok(m === "strong" || targets.includes(m), m);
   }
 });
 

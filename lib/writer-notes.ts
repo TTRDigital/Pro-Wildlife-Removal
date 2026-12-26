@@ -2,7 +2,8 @@ import { p } from "./data/content/pt.ts";
 
 /**
  * Text that was never meant for a visitor (notes on SEO, keywords, internal links and how an article was researched),
- * plus a few statements that were wrong: how safe rat bait is for pets, and the number of counties served.
+ * plus statements that were wrong: how safe rat bait is for pets, the number of counties served, and when Florida allows
+ * bats to be excluded from a building.
  *
  * Sanity holds its own copy of the text and wins over the built-in content (lib/data), and both copies have these lines.
  * So the lists below are applied to whatever a page reads, in hidePlaceholders (lib/placeholders.ts). They match only the
@@ -60,9 +61,47 @@ export const REWORDED: readonly (readonly [old: string, now: string])[] = [
 
   // Rat bait (source below)
   ["These stations are designed to be challenging for rodents to open and are less accessible to non-target animals.", "These stations are built to be hard for young children and dogs to open."],
+
+  // When Florida allows bat exclusion (sources below)
+  ["That affects what you can do, when you can act, and who can legally perform exclusions. Practical consequences include required waiting periods during maternity season, limits on lethal control,", "That affects what you can do and when you can act. Practical consequences include a ban on bat exclusion from April 16 to August 14 without a state permit, a ban on killing bats,"],
+  ["hiring a large pest company that performed exclusion work without proper bat-specific licensure, then returned to find bats had reentered", "hiring a large pest company, then returned to find bats had reentered"],
+  ["hiring experienced, properly credentialed bat professionals.", "hiring people with bat experience."],
+  ["Ask for state or county bat-exclusion credentials and proof of insurance.", "Ask for proof of insurance, and for the FWC permit if anyone offers to exclude bats between April 16 and August 14."],
+  ["hiring a properly credentialed technician,", "hiring a technician who follows the state's bat rules,"],
+  ["That is why professionals use one-way exclusion devices only when the pups are old enough to follow or when law and good practice permit it. Sealing a roost without this timing risks trapping pups and may violate state regulations.", "That is why Florida allows one-way exclusion devices only from August 15 to April 15, unless the state issues a permit. Sealing a roost during maternity season can trap the pups inside."],
+  ["professionals often document emergence, estimate pup age, and plan exclusions for late summer when pups can exit on their own.", "professionals document emergence and plan the exclusion for August 15 or later, when Florida allows it again."],
+  ["Devices are timed to let adults leave while preventing returns, but only when pups can keep up.", "The devices let bats leave and keep them from coming back. In Florida they can't go up from April 16 to August 14 without a state permit."],
+  ["At the same time, several bat species have protected status or local timing restrictions that prohibit exclusion during peak pup dependency.", "At the same time, it's illegal in Florida to kill bats at any time of year, and from April 16 to August 14 it's also illegal to exclude them without a state permit."],
+  ["A qualified technician determines whether pups are present and estimates their age. That assessment guides whether exclusion can happen now or must wait. In many service records one-way exclusions are scheduled only after monitoring shows pups are fledging or when legal windows open.", "A qualified technician identifies the species and checks for pups. The date decides whether exclusion can happen now: from April 16 to August 14 it has to wait, even if no pups are seen, unless the state has issued a permit."],
+  ["Technicians assess pup size and behavior during monitoring to choose the right exclusion date.", "In Florida, exclusion still has to wait until August 15 unless the state has issued a permit, even if the pups can already fly."],
+  ["Several bat species are protected under state and federal guidelines.", "Killing bats is illegal in Florida all year. Excluding them from a building is illegal from April 16 to August 14 without a state permit."],
+  ["Excluding occupied roosts during maternity season", "Excluding occupied roosts during Florida's maternity season, April 16 to August 14,"],
+  ["Excluding a roost during maternity season", "Excluding a roost during Florida's maternity season, April 16 to August 14,"],
+  ["In many cases one-way exclusion devices are scheduled during evening emergence to avoid trapping young inside.", "One-way exclusion devices can go up from August 15 to April 15. For the rest of the year Florida bans them without a state permit, because pups that can't fly yet would be trapped inside."],
+  ["Excluding a colony at the wrong season can be unlawful.", "Excluding a colony from April 16 to August 14 is illegal in Florida without a state permit."],
+  ["professionally excludes an attic after the correct season", "professionally excludes the bats between August 15 and April 15"],
+  ["Exclusion legality and timing may vary by region during maternity season; consult", "In Florida, exclusion has to wait from April 16 to August 14 unless the state issues a permit. For more on bats, consult"],
+  ["Bats are protected in many regions during maternity season, which affects when exclusions can legally occur.", "In Florida, bats can't be excluded from April 16 to August 14 without a state permit."],
+  ["however, exclusion and documentation should still begin so cleanup is scheduled promptly once it is legal.", "however, inspection and documentation can begin right away, so exclusion and cleanup are scheduled promptly once they're legal."],
+  ["If exclusion is done during the permitted season,", "If exclusion is done when Florida allows it, from August 15 to April 15,"],
+  ["Bat colonies often have pups and legal restrictions prevent exclusion during maternity periods in many areas.", "Florida bans bat exclusion from April 16 to August 14 without a state permit, because pups that can't fly yet would be trapped inside."],
+  ["Prioritize sealing all entry points first;", "Prioritize exclusion first, and seal the entry points once the bats are out;"],
+  ["Maternity season concentrates colony size and makes exclusions legally sensitive in many areas. That seasonal timing is one reason professionals sometimes delay exclusion until it is both safe for pups and permitted by local rules.", "Colonies are largest during maternity season, and from April 16 to August 14 Florida bans exclusion without a state permit. That is why the work often has to wait until August 15."],
+  ["Technicians monitor emergence to plan exclusions at legal and effective times.", "Technicians monitor emergence and plan the exclusion for a date between August 15 and April 15, when Florida allows it."],
+  ["risks trapping animals inside and may violate wildlife laws during maternity season.", "can trap them inside, where they die. From April 16 to August 14, even one-way devices are illegal in Florida without a state permit."],
+  ["risks trapping animals and may violate wildlife protections during maternity season.", "can trap them inside, where they die. From April 16 to August 14, even one-way devices are illegal in Florida without a state permit."],
+  ["Because of that seasonality, exclusions must be timed correctly under local wildlife rules.", "That is why Florida bans exclusion from April 16 to August 14 without a state permit."],
+  ["Sealing at the wrong time can trap animals inside and may violate local regulations during maternity periods.", "It can trap them inside, where they die. From April 16 to August 14, even one-way devices are illegal in Florida without a state permit."],
+  ["Some species, especially certain bats and migratory birds, are protected during maternity and nesting seasons and cannot be excluded until young have fledged.", "In Florida, bats can't be excluded from April 16 to August 14 without a state permit, and some migratory birds are protected during nesting season."],
+  ["Legal restrictions sometimes force trapping before exclusion: some bat and migratory bird species cannot be excluded during maternity seasons.", "Bats are different: in Florida they can't be trapped, only excluded, and not from April 16 to August 14 without a state permit."],
 ];
 
 const EPA_BAIT = "https://www.epa.gov/rodenticides/safely-use-rodent-bait-products";
+
+// Florida's rule is 68A-9.010, F.A.C.: no device or material that keeps bats from entering or leaving a roost from April 16
+// through August 14. FWC, the state wildlife agency, explains it on these two pages.
+const FWC_BATS = "https://myfwc.com/conservation/you-conserve/wildlife/bats/";
+const FWC_SEASON = "https://myfwc.com/news/all-news/bat-maternity-0426/";
 
 /** Whole paragraph → its new text, as in pt.ts, so it can carry a link. */
 export const REWRITTEN: Readonly<Record<string, string>> = {
@@ -70,6 +109,29 @@ export const REWRITTEN: Readonly<Record<string, string>> = {
     `They lower the risk, but they don't remove it. EPA says rat and mouse poison can harm children and pets if it's misused, and that bait stations are labeled by how well they protect young children and dogs. Read the label, and only put bait where children and pets can't get to it ([EPA](${EPA_BAIT})).`,
   "While the bait is toxic to rodents, it is typically less toxic to pets due to differences in size and metabolism. However, it’s essential to prevent pets from accessing the bait to avoid potential risks.":
     `Yes. The bait is poison, and it can harm a pet that eats it. A pet can also be poisoned by eating a dead rodent, so EPA says to remove dead rodents promptly and to put bait only where pets can't get to it ([EPA](${EPA_BAIT})).`,
+  // Florida bat laws guide
+  "Do not attempt lethal control unless explicitly authorized: Most bats are not pests that can be killed at will. Federal protections apply to some species and state rules and local ordinances commonly prohibit killing or injuring roosting bats.":
+    `**Don't kill or harm bats:** Killing bats is illegal in Florida, and so is using pesticides or poison to harm, kill or deter them ([FWC](${FWC_BATS})). Federal protections also apply to some species.`,
+  "Maternity season limits exclusions: Excluding bats during maternity months can trap young inside and violate laws or accepted guidance. Trained wildlife professionals use one-way devices and timed exclusions to avoid this problem.":
+    `**No exclusion in maternity season:** From April 16 to August 14, it's illegal to exclude bats from a building without a state permit. Pups that can't fly yet would be trapped inside ([FWC](${FWC_SEASON})).`,
+  "Monitoring window or one-way devices: If pups are present, the technician may install one-way exclusion devices and monitor until juveniles can leave, following state-recommended timing windows.":
+    `**One-way devices:** From August 15 to April 15, the technician can put one-way devices on the openings the bats use. They stay up for at least four nights, with overnight lows forecast at 50°F or above. From April 16 to August 14 this step waits, unless the state has issued a permit ([FWC](${FWC_SEASON})).`,
+  "Timing depends on species, season, and whether pups are present. Professionals often perform inspections and, if juveniles are present, use one-way devices and monitor until offspring are flight-ready. Ask any contractor for their written timing policy and species assessment before work begins.":
+    `It depends on the date. Bats can be excluded from August 15 to April 15. From April 16 to August 14 it's illegal without a state permit, so the work usually waits until August 15. The one-way devices then stay up for at least four nights, with overnight lows forecast at 50°F or above ([FWC](${FWC_SEASON})).`,
+  "Yes, but verify the company holds the appropriate bat exclusion credentials or wildlife-control license required by local and state rules. Reddit reports show homeowners who hired general pest providers later found those crews lacked bat-specific licensing, which increased risk of failed exclusions and damage. Demand documentation and references for bat-specific work.":
+    `Yes, but the company has to follow the state's bat rules. Ask when it will do the exclusion and how long the one-way devices will stay up. If it offers a date between April 16 and August 14, ask to see the FWC permit ([FWC](${FWC_SEASON})). Ask for references for bat work too.`,
+  "Not always. Exclusion is legal when it follows state and federal rules, avoids harming juveniles, and is performed by allowed methods. Illegal exclusion usually involves killing bats or sealing pups inside. Good documentation and use of trained technicians reduce legal exposure.":
+    `It depends on the date. From April 16 to August 14 it's illegal without a state permit. From August 15 to April 15 it's legal, with one-way devices left up for at least four nights and overnight lows forecast at 50°F or above ([FWC](${FWC_SEASON})). Killing bats is illegal all year.`,
+  // Bat maternity season guide
+  "Maternity season typically spans late spring through mid to late summer, with peak pup rearing in June and July in many parts of the United States. Timing varies by species and region, so local guidance matters. During those weeks a maternity colony can balloon in size as adult females roost together and raise pups that cannot fly for several weeks.":
+    `In Florida, bat maternity season runs from April 16 to August 14. In that time it's illegal to exclude bats from a building without a state permit ([FWC](${FWC_SEASON})). A maternity colony can balloon in size as adult females roost together and raise pups that cannot fly for several weeks.`,
+  "Maternity season varies by region and species, but it commonly falls from late spring through mid to late summer. Local wildlife agencies or your wildlife technician can confirm exact timing. Technicians document emergence patterns to determine if pups are present before scheduling exclusions.":
+    `Everywhere in Florida, it's April 16 to August 14. April 15 is the last day to exclude bats without a state permit, and exclusion is legal again from August 15 ([FWC](${FWC_SEASON})). If you live outside Florida, ask your state's wildlife agency.`,
+  "No. Sealing an occupied roost during maternity season risks trapping pups and may violate state regulations. Professionals usually postpone permanent exclusion until pups are able to leave on their own or until a permitted exclusion window arrives.":
+    `No. From April 16 to August 14 it's illegal in Florida to block bats from returning to their roost, and sealing them in can trap the pups. Without a state permit, the exclusion has to wait until August 15 ([FWC](${FWC_SEASON})).`,
+  // Bat guano in the attic
+  "Not always. Exclusion timing must account for local maternity seasons and wildlife protection laws. Your bat removal specialist should follow guidelines from wildlife authorities and organizations such as Bat Conservation International to avoid trapping young bats.":
+    `No. In Florida it's illegal from April 16 to August 14 without a state permit, because pups that can't fly yet would be trapped inside. It's legal from August 15 to April 15 ([FWC](${FWC_SEASON})).`,
   // Its last sentence sent readers to "the Rats library", with no link
   "Different climates and building types expose different weak spots. For example, homes with older brick foundations commonly show gaps at mortar joints that rodents use as runs, while Florida-style homes with elevated foundations often face holes under skirting and around HVAC penetrations. Match your inspection focus to local building materials and age. Our pillar resource on rats, located at the Rats library, summarizes region-specific guidance for homeowners.":
     "Different climates and building types expose different weak spots. For example, homes with older brick foundations commonly show gaps at mortar joints that rodents use as runs, while Florida-style homes with elevated foundations often face holes under skirting and around HVAC penetrations. Match your inspection focus to local building materials and age.",
