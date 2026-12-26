@@ -64,7 +64,7 @@ export const pageExtras: Record<string, Extra> = {
           ),
           faq(
             "How are the animals taken out?",
-            `With traps set to hold the animal without hurting it, then removal from the property. Florida's trapping rules apply. Under FWC rule changes that take effect December 31, 2026, trappers need a no-cost permit with yearly registration and training, and nuisance animals must be relocated or humanely killed off site within 12 hours of the trap check ([FWC](${FWC_TRAP})). Bats are never trapped; see [bat removal](/services/bat-removal/).`,
+            `With traps that hold the animal, then removal from the property. Florida's trapping rules apply. Under FWC rule changes that take effect December 31, 2026, trappers need a no-cost permit with yearly registration and training, and nuisance animals must be relocated or humanely killed off site within 12 hours of the trap check ([FWC](${FWC_TRAP})). Bats are never trapped; see [bat removal](/services/bat-removal/).`,
           ),
           faq(
             "Why is exclusion part of every job?",

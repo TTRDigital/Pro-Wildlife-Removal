@@ -1,6 +1,7 @@
 /**
- * The site says what we do with an animal and leaves out "humane". The word stays in three places only: Florida's
- * rule for putting an animal down, what a cited source says about glue boards, and an organization's name.
+ * The site says what we do with an animal and leaves out "humane" and claims like it ("without causing harm"). The word
+ * stays in three places only: Florida's rule for putting an animal down, what a cited source says about glue boards, and
+ * an organization's name.
  *
  * Sanity holds its own copy of the text and wins over the built-in content (lib/data), so relink (lib/content.ts)
  * passes every string through plainWording. It swaps exactly these old phrases, so an editor's new wording in /cms
@@ -9,12 +10,17 @@
 export const PLAIN_WORDING: readonly (readonly [old: string, plain: string])[] = [
   // Home
   ["We humanely remove animals from your attic", "We remove animals from your attic"],
-  ["Humane, legal methods", "Legal methods"],
+  ["Humane, legal methods", "Follows state law"],
   ["to do humane removal with better customer service", "to offer better customer service"],
   ["Humane methods that follow Florida", "Methods that follow Florida"],
   ["Is your wildlife removal humane?", "How do you remove the animals?"],
-  ["Yes. We use one-way doors that let animals leave", "We use one-way doors that let animals leave"],
+  ["to securely capture the animals without causing harm", "to securely capture the animals"],
+  [
+    "Yes. We use one-way doors that let animals leave and not come back, live traps that are checked at least every 24 hours as Florida law requires, and removal by hand. Mothers and young are kept together. We never use poison on bats, which is illegal in Florida.",
+    "It depends on the animal and on Florida's rules for it. Many are caught in traps, which must be checked at least every 24 hours, and then removed from the property. Florida doesn't allow trapping or poisoning bats, so a one-way door lets them leave and not come back. A mother and her young need to come out together.",
+  ],
   // Services, service areas and places
+  ["With traps set to hold the animal without hurting it, then removal", "With traps that hold the animal, then removal"],
   ["we deliver humane, effective solutions", "we deliver effective solutions"],
   ["expert and humane wildlife removal", "expert wildlife removal"],
   ["Humane wildlife removal and wildlife exclusion for all nine", "Wildlife removal and wildlife exclusion for all nine"],
@@ -51,7 +57,7 @@ export const PLAIN_WORDING: readonly (readonly [old: string, plain: string])[] =
   ["can be unlawful and inhumane and usually results", "can be unlawful and usually results"],
   ["can be unlawful and inhumane.", "can be unlawful."],
   ["Live trapping by a professional or exclusion panels are humane options.", "Live trapping by a professional and exclusion panels are two options."],
-  ["For humane handling guidance see the", "For guidance on handling raccoons see the"],
+  ["For humane handling guidance see the", "For what to do about raccoons, see the"],
   ["covering inspection, humane removal,", "covering inspection, removal,"],
   ["First remove animals humanely while respecting local regulations.", "First remove the animals, following local regulations."],
   ["Professional removal includes humane extraction, cleanup,", "Professional removal includes getting the animals out, cleanup,"],
@@ -86,12 +92,14 @@ export const PLAIN_WORDING: readonly (readonly [old: string, plain: string])[] =
   ["seal entry points humanely", "seal entry points"],
   ["handled safely and humanely", "handled safely"],
   ["local regulations and humane practices", "local regulations"],
-  ["Specialists use humane and effective methods", "Specialists use effective methods"],
+  [
+    "Specialists use humane and effective methods tailored to the specific species, ensuring safe and ethical wildlife management.",
+    "Specialists use effective methods tailored to the specific species.",
+  ],
 ];
 
 /** `text` with each old phrase above replaced; any other text comes back as it is. */
 export function plainWording(text: string): string {
-  if (!/humane|Yes\. We use one-way doors/i.test(text)) return text;
   return PLAIN_WORDING.reduce((t, [old, plain]) => t.replaceAll(old, plain), text);
 }
 

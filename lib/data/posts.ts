@@ -12126,7 +12126,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": ". For guidance on handling raccoons see the ",
+      "text": ". For what to do about raccoons, see the ",
       "marks": []
      },
      {
@@ -41374,7 +41374,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Specialists use effective methods tailored to the specific species, ensuring safe and ethical wildlife management.",
+      "text": " Specialists use effective methods tailored to the specific species.",
       "marks": []
      }
     ],

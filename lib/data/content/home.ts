@@ -34,7 +34,7 @@ export const home: PageContent = {
       text: p(
         "Pro Wildlife Removal removes bats, rats, raccoons, squirrels, snakes, opossums (possums), armadillos, bees and dead animals from homes and businesses in eight counties across Central Florida. We inspect, remove the animals the way Florida law allows and seal the entry points. Call (844) 264-6254.",
       ),
-      points: ["8 counties", "Legal methods", "Entry points sealed"],
+      points: ["8 counties", "Follows state law", "Entry points sealed"],
     },
     {
       _type: "servicesSection",
@@ -58,7 +58,7 @@ export const home: PageContent = {
           number: "1",
           title: "Trapping and Removal",
           text: p(
-            "The trapping and removal process begins with setting up specialized traps to securely capture the animals without causing harm. Once the animals are safely contained, they are promptly removed from the property, ensuring the area is free from wildlife intrusions.",
+            "The trapping and removal process begins with setting up specialized traps to securely capture the animals. Once the animals are safely contained, they are promptly removed from the property, ensuring the area is free from wildlife intrusions.",
           ),
         },
         {
@@ -169,7 +169,7 @@ export const home: PageContent = {
         ),
         faq(
           "How do you remove the animals?",
-          "We use one-way doors that let animals leave and not come back, live traps that are checked at least every 24 hours as Florida law requires, and removal by hand. Mothers and young are kept together. We never use poison on bats, which is illegal in Florida.",
+          "It depends on the animal and on Florida's rules for it. Many are caught in traps, which must be checked at least every 24 hours, and then removed from the property. Florida doesn't allow trapping or poisoning bats, so a one-way door lets them leave and not come back. A mother and her young need to come out together.",
         ),
         faq(
           "Can I trap and move the animal myself?",
