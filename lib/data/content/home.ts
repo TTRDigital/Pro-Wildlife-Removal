@@ -21,7 +21,7 @@ export const home: PageContent = {
     heading: "Wildlife Removal in Central Florida",
     highlight: "Wildlife Removal",
     text: p(
-      "We humanely remove animals from your attic, walls, roof or yard, seal the openings they used to get in, and show you what our inspection found.",
+      "We remove animals from your attic, walls, roof or yard, seal the openings they used to get in, and show you what our inspection found.",
     ),
     image: images.certifiedWildlifeRemovalExpertsInTampaFl,
     badges: ["8 counties", "Removal and sealing"],
@@ -34,7 +34,7 @@ export const home: PageContent = {
       text: p(
         "Pro Wildlife Removal removes bats, rats, raccoons, squirrels, snakes, opossums (possums), armadillos, bees and dead animals from homes and businesses in eight counties across Central Florida. We inspect, remove the animals the way Florida law allows and seal the entry points. Call (844) 264-6254.",
       ),
-      points: ["8 counties", "Humane, legal methods", "Entry points sealed"],
+      points: ["8 counties", "Follows state law", "Entry points sealed"],
     },
     {
       _type: "servicesSection",
@@ -58,7 +58,7 @@ export const home: PageContent = {
           number: "1",
           title: "Trapping and Removal",
           text: p(
-            "The trapping and removal process begins with setting up specialized traps to securely capture the animals without causing harm. Once the animals are safely contained, they are promptly removed from the property, ensuring the area is free from wildlife intrusions.",
+            "The trapping and removal process begins with setting up specialized traps to securely capture the animals. Once the animals are safely contained, they are promptly removed from the property, ensuring the area is free from wildlife intrusions.",
           ),
         },
         {
@@ -94,12 +94,12 @@ export const home: PageContent = {
       heading: "What you can count on",
       body: p(
         "Wildlife work in Florida comes with rules: when bats can be excluded, how often traps must be checked, where a trapped animal may be released. We follow them on every job, and we explain them to you, so you know why a job is done the way it is.",
-        "Josh Holmberg started Pro Wildlife Removal in 2016. He's a sixth-generation Floridian who grew up hiking and catching animals from Clearwater to Cedar Key, and he has worked in wildlife removal for 15 years, including several years with a national wildlife company. He opened his own company to do humane removal with better customer service.",
+        "Josh Holmberg started Pro Wildlife Removal in 2016. He's a sixth-generation Floridian who grew up hiking and catching animals from Clearwater to Cedar Key, and he has worked in wildlife removal for 15 years, including several years with a national wildlife company. He opened his own company to offer better customer service.",
       ),
       checklist: [
         "A free inspection, and the price for your home before any work starts",
         "Wildlife removal only, for all kinds of animals, with no general pest control",
-        "Humane methods that follow Florida Fish and Wildlife Conservation Commission rules",
+        "Methods that follow Florida Fish and Wildlife Conservation Commission rules",
         "Entry points sealed, not just the animal taken away",
         "Founded in 2016 by Josh Holmberg, with 15 years in wildlife removal",
       ],
@@ -168,8 +168,8 @@ export const home: PageContent = {
           "Same-day appointments are often available. For an animal loose inside the living space, a snake in the house or bees near people, tell us when you call so we can treat it as urgent.",
         ),
         faq(
-          "Is your wildlife removal humane?",
-          "Yes. We use one-way doors that let animals leave and not come back, live traps that are checked at least every 24 hours as Florida law requires, and removal by hand. Mothers and young are kept together. We never use poison on bats, which is illegal in Florida.",
+          "How do you remove the animals?",
+          "It depends on the animal and on Florida's rules for it. Many are caught in traps and then removed from the property. Florida requires live traps to be checked at least every 24 hours. It doesn't allow trapping or poisoning bats, so a one-way door lets them leave and not come back.",
         ),
         faq(
           "Can I trap and move the animal myself?",

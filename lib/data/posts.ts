@@ -426,7 +426,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Short monitoring windows and humane exclusion",
+      "text": "Short monitoring windows and exclusion",
       "marks": []
      }
     ],
@@ -502,7 +502,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Unsecured or infrequently checked traps can lead to non-target captures and stressed animals. Professionals know local rules and humane handling.",
+      "text": " Unsecured or infrequently checked traps can lead to non-target captures and stressed animals. Professionals know the local rules.",
       "marks": []
      }
     ],
@@ -711,7 +711,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Local regulations vary by county and municipality. Many areas restrict who may live-trap and relocate wildlife. Unpermitted relocation can be illegal and harmful to the animals. Contact local animal control or a wildlife professional who understands your local rules and humane handling requirements.",
+      "text": "Local regulations vary by county and municipality. Many areas restrict who may live-trap and relocate wildlife. Unpermitted relocation can be illegal and harmful to the animals. Contact local animal control or a wildlife professional who understands your local rules and handling requirements.",
       "marks": []
      }
     ],
@@ -1186,7 +1186,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Experienced technicians follow three distinct steps: confirm occupancy, exclude animals humanely, then remediate contamination and seal entry points, leaving any structural repairs to a contractor. Skipping any step increases the chance of trapped young, unresolved attractants, or incomplete cleanup that causes recurring problems.",
+      "text": "Experienced technicians follow three distinct steps: confirm occupancy, exclude the animals, then remediate contamination and seal entry points, leaving any structural repairs to a contractor. Skipping any step increases the chance of trapped young, unresolved attractants, or incomplete cleanup that causes recurring problems.",
       "marks": []
      }
     ],
@@ -1234,7 +1234,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Step 2: Remove or exclude animals legally and humanely",
+      "text": "Step 2: Remove or exclude animals legally",
       "marks": []
      }
     ],
@@ -1753,7 +1753,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Recognizing the signs of raccoons in your home lets you act before damage and sanitation costs accumulate. Look for droppings, shredded insulation, nocturnal thumping, and damaged soffits or vents. Document evidence, secure attractants, and schedule a professional inspection that separates inspection, humane removal, exclusion work, and sanitation into clear line items. Addressing the problem correctly reduces the chance of repeated visits and costly remediation.",
+      "text": "Recognizing the signs of raccoons in your home lets you act before damage and sanitation costs accumulate. Look for droppings, shredded insulation, nocturnal thumping, and damaged soffits or vents. Document evidence, secure attractants, and schedule a professional inspection that separates inspection, removal, exclusion work, and sanitation into clear line items. Addressing the problem correctly reduces the chance of repeated visits and costly remediation.",
       "marks": []
      }
     ],
@@ -1803,7 +1803,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "This article explains how to confirm an opossum in your attic, the humane and legal removal options, cleanup and sealing priorities, and prevention steps that stop repeat visits.",
+      "text": "This article explains how to confirm an opossum in your attic, the legal removal options, cleanup and sealing priorities, and prevention steps that stop repeat visits.",
       "marks": []
      }
     ],
@@ -2027,7 +2027,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "A wildlife pro does three things you cannot skip: locate and seal the entry point, remove the animal humanely or coordinate with a rehabilitator when needed, and perform or recommend cleanup if contamination exists. That three-step approach is the standard recommended throughout the site’s attic and wildlife posts.",
+      "text": "A wildlife pro does three things you cannot skip: locate and seal the entry point, remove the animal or coordinate with a rehabilitator when needed, and perform or recommend cleanup if contamination exists. That three-step approach is the standard recommended throughout the site’s attic and wildlife posts.",
       "marks": []
      }
     ],
@@ -2069,7 +2069,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Humane removal options and legal caveats",
+      "text": "Removal options and legal caveats",
       "marks": []
      }
     ],
@@ -2081,7 +2081,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Opossums are handled differently depending on state and local laws. In many places, trapping and relocating wildlife requires a permit. Even where relocation is allowed, moving an opossum can reduce its survival chances. That is why humane exclusion and one-way exits paired with monitoring are often safer.",
+      "text": "Opossums are handled differently depending on state and local laws. In many places, trapping and relocating wildlife requires a permit. Even where relocation is allowed, moving an opossum can reduce its survival chances. That is why exclusion and one-way exits paired with monitoring are often safer.",
       "marks": []
      }
     ],
@@ -2156,7 +2156,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "For more on humane options and why DIY can go wrong, read ",
+      "text": "For more on your options and why DIY can go wrong, read ",
       "marks": []
      },
      {
@@ -2534,7 +2534,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "How to Get Rid of Opossums — prevention and humane options",
+      "text": "How to Get Rid of Opossums — prevention and removal options",
       "marks": [
        "l0"
       ]
@@ -2648,7 +2648,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Trapping and relocating wildlife is regulated in many areas and is not recommended without a permit. Relocated opossums often fail to survive in unfamiliar territory. The more humane and effective approach is professional live-capture followed by release by trained personnel or exclusion that allows the animal to leave on its own when allowed by local law.",
+      "text": "Trapping and relocating wildlife is regulated in many areas and is not recommended without a permit. Relocated opossums often fail to survive in unfamiliar territory. The more effective approach is professional live-capture followed by release by trained personnel or exclusion that allows the animal to leave on its own when allowed by local law.",
       "marks": []
      }
     ],
@@ -2768,7 +2768,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Opossums in attics are an unsettling problem, but you can manage and prevent it with the right sequence: confirm signs, follow immediate safety steps, hire a professional for humane removal and exclusion, and complete cleanup and repairs. The site’s sitemap shows many related resources, including guides on opossums under crawl spaces and wildlife cleanup costs that will help you plan the full remediation. If you suspect an infestation, prioritize a professional inspection. Acting quickly reduces damage, health risk, and long-term costs while keeping removal humane and legal.",
+      "text": "Opossums in attics are an unsettling problem, but you can manage and prevent it with the right sequence: confirm signs, follow immediate safety steps, hire a professional for removal and exclusion, and complete cleanup and repairs. The site’s sitemap shows many related resources, including guides on opossums under crawl spaces and wildlife cleanup costs that will help you plan the full remediation. If you suspect an infestation, prioritize a professional inspection. Acting quickly reduces damage, health risk, and long-term costs while keeping removal legal.",
       "marks": []
      }
     ],
@@ -4633,7 +4633,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " explains why colonies suddenly look much larger and why exclusion needs careful timing. Homeowners report seeing steady evening emergence where a single pair of bats years earlier would only appear occasionally. That seasonal concentration changes the legal and humane way professionals remove bats and it changes cleanup needs when pups are present.",
+      "text": " explains why colonies suddenly look much larger and why exclusion needs careful timing. Homeowners report seeing steady evening emergence where a single pair of bats years earlier would only appear occasionally. That seasonal concentration changes how professionals can legally remove bats and it changes cleanup needs when pups are present.",
       "marks": []
      }
     ],
@@ -5344,7 +5344,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " changes the way you approach an attic bat problem. Timing and humane exclusion matter. Watch for evening emergence, document activity, and hire a technician who separates inspection, exclusion, and sanitation in a written scope. That approach reduces legal risk, protects pups, and limits long-term repair and cleanup costs.",
+      "text": " changes the way you approach an attic bat problem. Timing and method matter. Watch for evening emergence, document activity, and hire a technician who separates inspection, exclusion, and sanitation in a written scope. That approach reduces legal risk, protects pups, and limits long-term repair and cleanup costs.",
       "marks": []
      }
     ],
@@ -6484,7 +6484,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Effective removal is a sequence, not a single action. Professionals focus on three parallel goals: remove animals humanely, eliminate attractants and scent cues, and permanently seal every access route. The site’s exclusion and exclusion-vs-trapping guides explain why sealing plus sanitation reduces recurrence more than trapping alone: documented figures for similar attic pests show reinfestation risks drop to roughly ",
+      "text": "Effective removal is a sequence, not a single action. Professionals focus on three parallel goals: remove the animals, eliminate attractants and scent cues, and permanently seal every access route. The site’s exclusion and exclusion-vs-trapping guides explain why sealing plus sanitation reduces recurrence more than trapping alone: documented figures for similar attic pests show reinfestation risks drop to roughly ",
       "marks": []
      },
      {
@@ -6541,7 +6541,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Humane removal timed to biology:",
+      "text": "Removal timed to biology:",
       "marks": [
        "strong"
       ]
@@ -8118,7 +8118,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "No. Blocking an active entry can trap animals inside and create worse contamination or noise problems. If you suspect animals are currently inside, use a professional exclusion service that can humanely remove occupants or install one-way exclusion devices to allow exit before permanent sealing.",
+      "text": "No. Blocking an active entry can trap animals inside and create worse contamination or noise problems. If you suspect animals are currently inside, use a professional exclusion service that can remove the animals or install one-way exclusion devices to allow exit before permanent sealing.",
       "marks": []
      }
     ],
@@ -10766,7 +10766,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Excluding a roost during maternity season can be unlawful and inhumane and usually results in trapped young and continued noise problems.",
+      "text": " Excluding a roost during maternity season can be unlawful and usually results in trapped young and continued noise problems.",
       "marks": []
      }
     ],
@@ -11892,7 +11892,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Start by removing attractants and sealing obvious access points with durable materials once you confirm no dependent young are present. Live trapping by a professional or exclusion panels are humane options. Reddit users frequently reported success by combining food removal with hardware-cloth skirting.",
+      "text": "Start by removing attractants and sealing obvious access points with durable materials once you confirm no dependent young are present. Live trapping by a professional and exclusion panels are two options. Reddit users frequently reported success by combining food removal with hardware-cloth skirting.",
       "marks": []
      }
     ],
@@ -12126,7 +12126,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": ". For humane handling guidance see the ",
+      "text": ". For what to do about raccoons, see the ",
       "marks": []
      },
      {
@@ -12190,7 +12190,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Raccoons under deck and raccoons under porch areas are a common local issue that should be handled with documentation, attractant removal, and the right exclusion approach. Start with a professional inspection to confirm species and breeding status, then combine durable exclusion materials with sanitation to prevent returns. For a local, itemized plan covering inspection, humane removal, exclusion, and cleanup, schedule a documented inspection via our ",
+      "text": "Raccoons under deck and raccoons under porch areas are a common local issue that should be handled with documentation, attractant removal, and the right exclusion approach. Start with a professional inspection to confirm species and breeding status, then combine durable exclusion materials with sanitation to prevent returns. For a local, itemized plan covering inspection, removal, exclusion, and cleanup, schedule a documented inspection via our ",
       "marks": []
      },
      {
@@ -12687,7 +12687,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Effective work is staged. First remove animals humanely while respecting local regulations. Then permanently seal every identified gap. Finally, handle contamination. A reliable provider will itemize these steps and offer a monitoring window to confirm success.",
+      "text": "Effective work is staged. First remove the animals, following local regulations. Then permanently seal every identified gap. Finally, handle contamination. A reliable provider will itemize these steps and offer a monitoring window to confirm success.",
       "marks": []
      }
     ],
@@ -13508,7 +13508,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Professional removal includes humane extraction, cleanup, and exclusion work. For local Central Florida homeowners, a common contact number listed in our resources is (844) 264-6254 for Pro Wildlife Removal, who offer inspection, removal, and follow-up exclusion work.",
+      "text": " Professional removal includes getting the animals out, cleanup, and exclusion work. For local Central Florida homeowners, a common contact number listed in our resources is (844) 264-6254 for Pro Wildlife Removal, who offer inspection, removal, and follow-up exclusion work.",
       "marks": []
      }
     ],
@@ -13534,7 +13534,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Effective raccoon resolution is a three-part process: inspection, removal, and exclusion. Professionals start with a full inspection to find all entry points and to determine whether animals are dependent juveniles or adults. Removal methods respect local wildlife regulations and focus on humane extraction under Florida's release rules.",
+      "text": "Effective raccoon resolution is a three-part process: inspection, removal, and exclusion. Professionals start with a full inspection to find all entry points and to determine whether animals are dependent juveniles or adults. Removal methods respect local wildlife regulations and follow Florida's release rules.",
       "marks": []
      }
     ],
@@ -13920,7 +13920,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Regulations vary by state and locality. Trapping and relocating without a permit is often illegal and may spread disease. Use wildlife professionals who follow local laws and humane practices.",
+      "text": "Regulations vary by state and locality. Trapping and relocating without a permit is often illegal and may spread disease. Use wildlife professionals who follow local laws.",
       "marks": []
      }
     ],
@@ -14738,7 +14738,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Excluding a roost during maternity season can be unlawful and inhumane. It also traps young, which leads to continued noise and mess until the problem is resolved correctly.",
+      "text": " Excluding a roost during maternity season can be unlawful. It also traps young, which leads to continued noise and mess until the problem is resolved correctly.",
       "marks": []
      }
     ],
@@ -16780,7 +16780,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "A standard service begins with an inspection, mapping of activity, humane removal or trapping, sealing of entry points with metal mesh and flashing, sanitation if needed, and a written warranty with follow-up inspections. Ask for itemized bids that separate inspection, exclusion labor, materials, and remediation so you can compare apples to apples.",
+      "text": "A standard service begins with an inspection, mapping of activity, removal or trapping, sealing of entry points with metal mesh and flashing, sanitation if needed, and a written warranty with follow-up inspections. Ask for itemized bids that separate inspection, exclusion labor, materials, and remediation so you can compare apples to apples.",
       "marks": []
      }
     ],
@@ -16828,7 +16828,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Yes. Durable exclusion that seals gaps and screens soffit openings also prevents entry by many other species such as raccoons, squirrels, and bats. However, species-specific behaviors require tailored work for some animals so state wildlife regulations and humane handling rules are followed.",
+      "text": "Yes. Durable exclusion that seals gaps and screens soffit openings also prevents entry by many other species such as raccoons, squirrels, and bats. However, species-specific behaviors require tailored work for some animals so state wildlife regulations and handling rules are followed.",
       "marks": []
      }
     ],
@@ -17426,7 +17426,7 @@ const migratedPosts: Post[] = [
       "_type": "row",
       "cells": [
        "Professional wildlife remediation plus trades",
-       "Exclusion, humane removal, sanitation, and coordinated electrician/HVAC work",
+       "Exclusion, removal, sanitation, and coordinated electrician/HVAC work",
        "Higher upfront cost but reduces long-term risk and recurrence"
       ]
      }
@@ -17528,7 +17528,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Exclude and remove animals humanely:",
+      "text": "Exclude and remove animals:",
       "marks": [
        "strong"
       ]
@@ -21521,14 +21521,14 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Legal and humane issues:",
+      "text": "Legal issues:",
       "marks": [
        "strong"
       ]
      },
      {
       "_type": "span",
-      "text": " Trapping and relocating wildlife is regulated in many states. Check state wildlife guidance or hire professionals who follow legal, humane protocols.",
+      "text": " Trapping and relocating wildlife is regulated in many states. Check state wildlife guidance or hire professionals who follow the law.",
       "marks": []
      }
     ],
@@ -21891,7 +21891,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Humane removal or one-way exclusion timed to avoid leaving young trapped.",
+      "text": "Removal or one-way exclusion timed to avoid leaving young trapped.",
       "marks": []
      }
     ],
@@ -22119,7 +22119,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Do not attempt to seal openings while animals are inside. The safe approach is inspection, humane eviction or trapping by professionals if local law requires trapping, and then exclusion. Professionals use one-way doors where appropriate and verify juveniles have left before permanent sealing. For guidance on humane approaches, see our article on ",
+      "text": "Do not attempt to seal openings while animals are inside. The safe approach is inspection, eviction or trapping by professionals if local law requires trapping, and then exclusion. Professionals use one-way doors where appropriate and verify juveniles have left before permanent sealing. For guidance on your options, see our article on ",
       "marks": []
      },
      {
@@ -22287,7 +22287,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " is a common but solvable problem. Prioritize a professional inspection so technicians can confirm whether young are present, eliminate fleas and contaminants, and seal all entry points correctly. Quick, professional action reduces long-term odor, health, and repair costs and prevents repeat visits. If you want a site-specific estimate and humane removal, contact our team for a timed inspection and an itemized plan.",
+      "text": " is a common but solvable problem. Prioritize a professional inspection so technicians can confirm whether young are present, eliminate fleas and contaminants, and seal all entry points correctly. Quick, professional action reduces long-term odor, health, and repair costs and prevents repeat visits. If you want a site-specific estimate and removal, contact our team for a timed inspection and an itemized plan.",
       "marks": []
      }
     ],
@@ -22389,7 +22389,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Find practical, local solutions when you have opossums under house. Learn inspection steps, costs, prevention, and humane removal options. Schedule a professional inspection today.",
+      "text": " Find practical, local solutions when you have opossums under house. Learn inspection steps, costs, prevention, and removal options. Schedule a professional inspection today.",
       "marks": []
      }
     ],
@@ -22651,7 +22651,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Several bat species are protected under state and federal guidelines. The U.S. Fish and Wildlife Service explains that exclusions during maternity season are restricted in many jurisdictions to avoid separating pups from mothers. Installing a bat house is sometimes proposed as a humane alternative, but community reports show mixed success. One homeowner successfully mounted a bat box in nearby trees and reported bats roosting there, while others found the colony returned to the attic. A wildlife professional can advise on local timing, permitted methods, and good practice that satisfies both legal obligations and conservation goals. For guidance on bat-friendly solutions, Bat Conservation International is a reliable resource.",
+      "text": "Several bat species are protected under state and federal guidelines. The U.S. Fish and Wildlife Service explains that exclusions during maternity season are restricted in many jurisdictions to avoid separating pups from mothers. Installing a bat house is sometimes proposed as an alternative, but community reports show mixed success. One homeowner successfully mounted a bat box in nearby trees and reported bats roosting there, while others found the colony returned to the attic. A wildlife professional can advise on local timing, permitted methods, and good practice that satisfies both legal obligations and conservation goals. For guidance on bat-friendly solutions, Bat Conservation International is a reliable resource.",
       "marks": []
      }
     ],
@@ -22776,7 +22776,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Excluding occupied roosts during maternity season can be unlawful and inhumane.",
+      "text": " Excluding occupied roosts during maternity season can be unlawful.",
       "marks": []
      }
     ],
@@ -23254,7 +23254,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Bat boxes support bat populations and can be part of a humane plan, but they are not a guaranteed alternative to exclusion. Relocation success depends on species, box placement, sun exposure, and proximity to foraging habitat. A combined approach that installs bat boxes and professionally excludes an attic after the correct season is often an effective conservation-minded strategy.",
+      "text": "Bat boxes support bat populations and can be part of the plan, but they are not a guaranteed alternative to exclusion. Relocation success depends on species, box placement, sun exposure, and proximity to foraging habitat. A combined approach that installs bat boxes and professionally excludes an attic after the correct season is often an effective conservation-minded strategy.",
       "marks": []
      }
     ],
@@ -24474,7 +24474,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " The pro documents activity, photographs entry points, and estimates whether pups are likely present. This step is essential to avoid illegal or inhumane exclusions.",
+      "text": " The pro documents activity, photographs entry points, and estimates whether pups are likely present. This step is essential to avoid illegal exclusions.",
       "marks": []
      }
     ],
@@ -25868,7 +25868,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " seal entry points, remove animals humanely or by trained professionals, and clear nests under proper handling rules.",
+      "text": " seal entry points, have trained professionals remove the animals, and clear nests under proper handling rules.",
       "marks": []
      }
     ],
@@ -27614,7 +27614,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " so exclusion and humane eviction are handled correctly.",
+      "text": " so exclusion and eviction are handled correctly.",
       "marks": []
      }
     ],
@@ -27669,7 +27669,7 @@ const migratedPosts: Post[] = [
        "Flying squirrel",
        "Medium",
        "Nesting in insulation, occasional gnaw marks",
-       "Humane exclusion, seal cavities, attic cleanup if contaminated"
+       "Exclusion, seal cavities, attic cleanup if contaminated"
       ]
      },
      {
@@ -27742,7 +27742,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Prevention and humane exclusion: practical steps that work",
+      "text": "Prevention and exclusion: practical steps that work",
       "marks": []
      }
     ],
@@ -28020,7 +28020,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "How do I humanely evict a flying squirrel from my attic?",
+      "text": "How do I get a flying squirrel out of my attic?",
       "marks": []
      }
     ],
@@ -28032,7 +28032,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Humane eviction typically uses a combination of inspection, timing to avoid trapping young, and one-way exclusion devices. Professionals confirm no dependent young remain before sealing. Do not block exits while young are present because that forces animals into living spaces or leads to death inside walls.",
+      "text": "Eviction typically uses a combination of inspection, timing to avoid trapping young, and one-way exclusion devices. Professionals confirm no dependent young remain before sealing. Do not block exits while young are present because that forces animals into living spaces or leads to death inside walls.",
       "marks": []
      }
     ],
@@ -28080,7 +28080,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Flying squirrels are wild native mammals. Relocation and handling rules vary by county and by whether the animal is injured or orphaned. Professionals know local regulations and humane practices. Contact a wildlife control specialist before attempting live capture or relocation.",
+      "text": "Flying squirrels are wild native mammals. Relocation and handling rules vary by county and by whether the animal is injured or orphaned. Professionals know the local regulations. Contact a wildlife control specialist before attempting live capture or relocation.",
       "marks": []
      }
     ],
@@ -28116,7 +28116,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " to get a humane exclusion plan tailored to your property.",
+      "text": " to get an exclusion plan tailored to your property.",
       "marks": []
      }
     ],
@@ -29083,7 +29083,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " so you know whether you need humane removal, exclusion, or remediation plus contractor repairs.",
+      "text": " so you know whether you need removal, exclusion, or remediation plus contractor repairs.",
       "marks": []
      }
     ],
@@ -30120,7 +30120,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Raccoons in soffits are a common but preventable cause of home damage. A reliable approach pairs prompt, humane removal with durable exclusion, followed by soffit or roof pocket repairs by a contractor. Addressing the problem early reduces the chance of insulation contamination, secondary pest outbreaks, and costly structural or electrical repairs. If you see signs of entry, contact our team via the ",
+      "text": "Raccoons in soffits are a common but preventable cause of home damage. A reliable approach pairs prompt removal with durable exclusion, followed by soffit or roof pocket repairs by a contractor. Addressing the problem early reduces the chance of insulation contamination, secondary pest outbreaks, and costly structural or electrical repairs. If you see signs of entry, contact our team via the ",
       "marks": []
      },
      {
@@ -36829,7 +36829,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Homeowner threads show a recurring pattern. Small rodent problems sometimes respond to DIY traps and sealing. Larger problems, raccoon families, or evidence of contamination require professional removal. One homeowner trapped a raccoon on the roof while another tried pipe traps that were moved several feet; professionals were the only ones who retrieved animals safely and sealed entry points. Professionals bring legal compliance, humane handling, thorough exclusion and proper sanitation.",
+      "text": "Homeowner threads show a recurring pattern. Small rodent problems sometimes respond to DIY traps and sealing. Larger problems, raccoon families, or evidence of contamination require professional removal. One homeowner trapped a raccoon on the roof while another tried pipe traps that were moved several feet; professionals were the only ones who retrieved animals safely and sealed entry points. Professionals bring legal compliance, thorough exclusion and proper sanitation.",
       "marks": []
      }
     ],
@@ -37109,7 +37109,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " comes down to listening to the noise pattern, inspecting droppings and damage, and considering secondary signs like fleas or matted insulation. Community reports confirm that heavy, intermittent thumping and torn insulation usually point to raccoons, while constant scratching and small pellet droppings point to rats. When in doubt, get a professional inspection. If you want an expert assessment and a humane, code-compliant plan, schedule an inspection through our ",
+      "text": " comes down to listening to the noise pattern, inspecting droppings and damage, and considering secondary signs like fleas or matted insulation. Community reports confirm that heavy, intermittent thumping and torn insulation usually point to raccoons, while constant scratching and small pellet droppings point to rats. When in doubt, get a professional inspection. If you want an expert assessment and a code-compliant plan, schedule an inspection through our ",
       "marks": []
      },
      {
@@ -37762,7 +37762,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Call a qualified bat-exclusion professional to verify active roosts and seal entry points humanely.",
+      "text": "Call a qualified bat-exclusion professional to verify active roosts and seal entry points.",
       "marks": []
      }
     ],
@@ -40275,7 +40275,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Each of these animals poses distinct risks, from structural damage to health hazards. Identifying the type of wildlife causing problems is the first step toward an effective solution. Calling a wildlife control professional helps make sure the issue is handled safely and humanely.",
+      "text": "Each of these animals poses distinct risks, from structural damage to health hazards. Identifying the type of wildlife causing problems is the first step toward an effective solution. Calling a wildlife control professional helps make sure the issue is handled safely.",
       "marks": []
      }
     ],
@@ -41303,7 +41303,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Relying on professional wildlife control helps make sure the infestation is handled according to local regulations and humane practices.",
+      "text": "Relying on professional wildlife control helps make sure the infestation is handled according to local regulations.",
       "marks": []
      }
     ],
@@ -41374,7 +41374,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Specialists use humane and effective methods tailored to the specific species, ensuring safe and ethical wildlife management.",
+      "text": " Specialists use effective methods tailored to the specific species.",
       "marks": []
      }
     ],
@@ -49171,7 +49171,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Crafting your own repellents can prove valuable in deterring opossums from your vicinity. A concoction of garlic and chili pepper, when strategically sprayed around potential entry points, can create an odor barrier that discourages their presence. These natural ingredients are environmentally friendly and can help as much as chemical repellents to dissuade opossums from approaching your property without causing harm to the opossums and other animals.",
+      "text": "Crafting your own repellents can prove valuable in deterring opossums from your vicinity. A concoction of garlic and chili pepper, when strategically sprayed around potential entry points, can create an odor barrier that discourages their presence. These natural ingredients are environmentally friendly and can help as much as chemical repellents to dissuade opossums from approaching your property.",
       "marks": []
      }
     ],
