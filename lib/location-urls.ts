@@ -112,3 +112,18 @@ export function areaRedirects(): [string, string][] {
   for (const c of ["orange-county", "sarasota-county", "lake-county", "sumter-county"]) pairs.push([`/${HUB}/${c}/`, `/${HUB}/`]);
   return pairs;
 }
+
+/**
+ * Old addresses that Google still lists as pages of their own (Search Console, Dec 26, 2026): it last read them before
+ * the move on Oct 27, so it hasn't met their redirects. For the temporary sitemap at /sitemap-moved.xml, with slashes.
+ */
+export const unreadAreas = [
+  "wildlife-removal-clearwater-fl",
+  "wildlife-removal-hillsborough-county",
+  "wildlife-removal-new-port-richey",
+  "wildlife-removal-dunedin",
+  "wildlife-removal-pinellas-park",
+  "rat-removal-services-winter-haven-fl",
+  "wildlife-removal-in-lecanto-fl",
+  "rat-removal-services-hudson-fl",
+].map((page) => `/${OLD}${page}/`);

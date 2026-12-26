@@ -24,6 +24,7 @@ Next.js 16 (App Router, every page prerendered at build time) + Sanity Studio em
 | `/blog/`, `/blog/<slug>/` | Blog index and 59 posts |
 | `/privacy-policy/`, `/terms-of-service/`, `/sitemap/` | Legal pages and the HTML sitemap |
 | `/sitemap.xml`, `/robots.txt` | Generated at build time |
+| `/sitemap-moved.xml` | Temporary list of old service-area addresses for Google to re-read; remove by the end of April 2027 |
 | `/cms` | Sanity Studio |
 
 `/about-us/service-area/tampa/` is listed in the old sitemap but the live site already 301-redirects it to the Tampa page; the new site keeps that redirect. Other old links and WordPress leftovers redirect too (`redirects()` in `next.config.ts`, which also sets the security headers and CSP).

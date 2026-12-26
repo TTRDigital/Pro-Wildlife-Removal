@@ -7,6 +7,7 @@ export const dynamic = "force-static";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [{ userAgent: "*", allow: "/", disallow: ["/cms/", "/api/"] }],
-    sitemap: absoluteUrl("/sitemap.xml"),
+    // The second one is temporary: see app/sitemap-moved.xml/route.ts.
+    sitemap: [absoluteUrl("/sitemap.xml"), absoluteUrl("/sitemap-moved.xml")],
   };
 }
