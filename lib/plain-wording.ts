@@ -4,8 +4,8 @@
  * an organization's name.
  *
  * Sanity holds its own copy of the text and wins over the built-in content (lib/data), so relink (lib/content.ts)
- * passes every string through plainWording. It swaps exactly these old phrases, so an editor's new wording in /cms
- * is left as it is. Once the text in Sanity is changed too, this file can go.
+ * passes every string through plainWording and every FAQ item through plainFaq. They swap exactly these old phrases,
+ * so an editor's new wording in /cms is left as it is. Once the text in Sanity is changed too, this file can go.
  */
 export const PLAIN_WORDING: readonly (readonly [old: string, plain: string])[] = [
   // Home
@@ -13,12 +13,7 @@ export const PLAIN_WORDING: readonly (readonly [old: string, plain: string])[] =
   ["Humane, legal methods", "Follows state law"],
   ["to do humane removal with better customer service", "to offer better customer service"],
   ["Humane methods that follow Florida", "Methods that follow Florida"],
-  ["Is your wildlife removal humane?", "How do you remove the animals?"],
   ["to securely capture the animals without causing harm", "to securely capture the animals"],
-  [
-    "Yes. We use one-way doors that let animals leave and not come back, live traps that are checked at least every 24 hours as Florida law requires, and removal by hand. Mothers and young are kept together. We never use poison on bats, which is illegal in Florida.",
-    "It depends on the animal and on Florida's rules for it. Many are caught in traps, which must be checked at least every 24 hours, and then removed from the property. Florida doesn't allow trapping or poisoning bats, so a one-way door lets them leave and not come back. A mother and her young need to come out together.",
-  ],
   // Services, service areas and places
   ["With traps set to hold the animal without hurting it, then removal", "With traps that hold the animal, then removal"],
   ["we deliver humane, effective solutions", "we deliver effective solutions"],
@@ -34,6 +29,7 @@ export const PLAIN_WORDING: readonly (readonly [old: string, plain: string])[] =
   ],
   ["We remove it humanely, young included,", "We remove it, young included,"],
   // Blog
+  ["to dissuade opossums from approaching your property without causing harm to the opossums and other animals", "to dissuade opossums from approaching your property"],
   ["monitoring windows and humane exclusion", "monitoring windows and exclusion"],
   ["Professionals know local rules and humane handling.", "Professionals know the local rules."],
   ["local rules and humane handling requirements", "local rules and handling requirements"],
@@ -101,6 +97,28 @@ export const PLAIN_WORDING: readonly (readonly [old: string, plain: string])[] =
 /** `text` with each old phrase above replaced; any other text comes back as it is. */
 export function plainWording(text: string): string {
   return PLAIN_WORDING.reduce((t, [old, plain]) => t.replaceAll(old, plain), text);
+}
+
+/** The home page question about "humane" and its answer. */
+export const PLAIN_FAQ = {
+  question: { old: "Is your wildlife removal humane?", plain: "How do you remove the animals?" },
+  answer: {
+    old: "Yes. We use one-way doors that let animals leave and not come back, live traps that are checked at least every 24 hours as Florida law requires, and removal by hand. Mothers and young are kept together. We never use poison on bats, which is illegal in Florida.",
+    plain: "It depends on the animal and on Florida's rules for it. Many are caught in traps and then removed from the property. Florida requires live traps to be checked at least every 24 hours. It doesn't allow trapping or poisoning bats, so a one-way door lets them leave and not come back.",
+  },
+} as const;
+
+/**
+ * An FAQ item with that question and answer replaced together. If either one has been edited in /cms, both stay as they
+ * are, so the new question never stands over an old answer. Any other object comes back as it is.
+ */
+export function plainFaq<T extends object>(item: T): T {
+  const { question, answer } = PLAIN_FAQ;
+  if (!("question" in item && "answer" in item) || item.question !== question.old) return item;
+  const text = JSON.stringify(item.answer);
+  const old = JSON.stringify(answer.old);
+  if (!text.includes(old)) return item;
+  return { ...item, question: question.plain, answer: JSON.parse(text.replace(old, () => JSON.stringify(answer.plain))) };
 }
 
 /** Where the word stays (see the top of this file). */

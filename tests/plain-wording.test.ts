@@ -1,7 +1,7 @@
 // "Humane" stays out of the site's text, in the built-in content and in the copy Sanity holds.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { PLAIN_WORDING, plainWording, saysHumane } from "../lib/plain-wording.ts";
+import { PLAIN_FAQ, PLAIN_WORDING, plainFaq, plainWording, saysHumane } from "../lib/plain-wording.ts";
 import { fallbackLocations } from "../lib/data/locations.ts";
 import { fallbackPages } from "../lib/data/pages.ts";
 import { fallbackPosts } from "../lib/data/posts.ts";
@@ -41,4 +41,17 @@ test("Florida's rule, sources, names and an editor's own words stay as they are"
     assert.equal(saysHumane(s), false, s);
   }
   assert.equal(plainWording("Our humane promise, in an editor's words."), "Our humane promise, in an editor's words.");
+});
+
+test("the home question and its answer change together or not at all", () => {
+  const { question, answer } = PLAIN_FAQ;
+  const item = (q: string, ...paragraphs: string[]) => ({ question: q, answer: paragraphs.map((text) => ({ _type: "block", children: [{ _type: "span", text }] })) });
+  assert.deepEqual(plainFaq(item(question.old, answer.old)), item(question.plain, answer.plain));
+  assert.deepEqual(plainFaq(item(question.old, answer.old, "Call us.")), item(question.plain, answer.plain, "Call us."));
+  for (const edited of [item(question.old, "Yes. An editor's own answer."), item("An editor's own question?", answer.old), { question: question.old }]) {
+    assert.deepEqual(plainFaq(edited), edited);
+  }
+  assert.ok(!saysHumane(answer.plain) && !saysHumane(question.plain));
+  const home = fallbackPages.home.sections.flatMap((s) => ("items" in s ? (s.items as object[]) : [])).find((i) => "question" in i && i.question === question.plain);
+  assert.ok(JSON.stringify(home).includes(JSON.stringify(answer.plain)), "the built-in home page has the same pair");
 });

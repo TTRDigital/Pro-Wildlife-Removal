@@ -8,7 +8,7 @@ import { fallbackPages, type PageKey } from "@/lib/data/pages";
 import { fallbackServices } from "@/lib/data/services";
 import { movedServices } from "@/lib/service-urls";
 import { areaPath, foldedAreas, relinkAreas } from "@/lib/location-urls";
-import { plainWording } from "@/lib/plain-wording";
+import { plainFaq, plainWording } from "@/lib/plain-wording";
 import { fallbackLocations } from "@/lib/data/locations";
 import { fallbackPosts } from "@/lib/data/posts";
 import { existingPlacePages, fallbackServicePlaces } from "@/lib/data/service-places";
@@ -162,7 +162,7 @@ const unfilledLinks: Record<string, string> = {
 function relink<T>(v: T): T {
   if (typeof v === "string") return plainWording(relinkAreas(Object.hasOwn(unfilledLinks, v) ? unfilledLinks[v] : v)) as T;
   if (Array.isArray(v)) return v.map(relink) as T;
-  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, relink(x)])) as T;
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(plainFaq(v)).map(([k, x]) => [k, relink(x)])) as T;
   return v;
 }
 

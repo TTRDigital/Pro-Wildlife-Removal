@@ -169,7 +169,7 @@ export const home: PageContent = {
         ),
         faq(
           "How do you remove the animals?",
-          "It depends on the animal and on Florida's rules for it. Many are caught in traps, which must be checked at least every 24 hours, and then removed from the property. Florida doesn't allow trapping or poisoning bats, so a one-way door lets them leave and not come back. A mother and her young need to come out together.",
+          "It depends on the animal and on Florida's rules for it. Many are caught in traps and then removed from the property. Florida requires live traps to be checked at least every 24 hours. It doesn't allow trapping or poisoning bats, so a one-way door lets them leave and not come back.",
         ),
         faq(
           "Can I trap and move the animal myself?",

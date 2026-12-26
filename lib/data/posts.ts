@@ -49171,7 +49171,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Crafting your own repellents can prove valuable in deterring opossums from your vicinity. A concoction of garlic and chili pepper, when strategically sprayed around potential entry points, can create an odor barrier that discourages their presence. These natural ingredients are environmentally friendly and can help as much as chemical repellents to dissuade opossums from approaching your property without causing harm to the opossums and other animals.",
+      "text": "Crafting your own repellents can prove valuable in deterring opossums from your vicinity. A concoction of garlic and chili pepper, when strategically sprayed around potential entry points, can create an odor barrier that discourages their presence. These natural ingredients are environmentally friendly and can help as much as chemical repellents to dissuade opossums from approaching your property.",
       "marks": []
      }
     ],
