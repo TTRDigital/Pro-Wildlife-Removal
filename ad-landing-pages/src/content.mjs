@@ -222,7 +222,13 @@ export const pages = [
     },
     reviews: null,
     urgency: { h2: "Wildlife Damage Gets Worse Every Day It's Ignored", p: 'Book your free inspection today.', cta: 'Get My FREE Inspection' },
-    contact: { p: 'Professional wildlife removal is only a phone call away.', label: 'Call Us Today', areasHeading: 'Service Areas:', areas: 'Serving Pasco, Pinellas, Hernando, Hillsborough, Citrus, and Sumter counties', img: 'wildlife-contact.jpg', alt: 'Friendly Technician' },
+    contact: {
+      p: 'Professional wildlife removal is only a phone call away.',
+      label: 'Call Us Today',
+      areasHeading: 'Service Areas:',
+      areas: 'Serving Pasco, Pinellas, Hernando, Hillsborough, Citrus, and Sumter counties',
+      img: 'wildlife-contact.jpg', alt: 'Friendly Technician',
+    },
   },
 ];
 
