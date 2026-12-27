@@ -148,11 +148,11 @@ export const beeRemoval: Service = {
       eyebrow: "Bee-proofing",
       heading: "Keeping the next swarm out",
       body: p(
-        "UF/IFAS says Florida's swarm season runs from March to July, when swarms are out looking for a cavity with a small opening. These are the fixes it recommends.",
+        "UF/IFAS says Florida's swarm season runs from March to July, when swarms are out looking for a cavity with a small opening. These are the fixes it recommends. Two openings should never be screened: the dryer vent, where trapped lint can catch fire, and any gas exhaust pipe, where a blockage can send carbon monoxide indoors.",
       ),
       checklist: [
         "Gaps of 1/8 inch or more caulked with 100% silicone",
-        "Vents, drains, downspouts and plumbing covered with 1/8-inch hardware cloth or insect screen",
+        "Attic and crawl space vents, drains, downspouts and plumbing covered with 1/8-inch hardware cloth or insect screen",
         "Water meter covers and holes in siding closed",
         "Old comb removed so it can't melt or draw pests",
         "A weekly look around the house from March to July",

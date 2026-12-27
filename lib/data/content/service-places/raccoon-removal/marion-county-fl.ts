@@ -61,7 +61,7 @@ export const raccoonRemovalMarionCounty = servicePlacePage({
     ),
     faq(
       "Can I move a trapped raccoon to the Ocala National Forest?",
-      "Not without written permission. FWC says public land can't be a release site without the land manager's written permission. Any trapped raccoon must be released or euthanized within 24 hours, and an off-site release needs 40 or more contiguous acres in the county and the owner's written permission.",
+      "Not without written permission. FWC says public land can't be a release site without the land manager's written permission. A raccoon taken off your property must be released or euthanized within 12 hours of the trap check (24 before December 31, 2026), and an off-site release needs 40 or more contiguous acres in the county and the owner's written permission.",
     ),
     faq(
       "Why do my garbage cans draw raccoons?",

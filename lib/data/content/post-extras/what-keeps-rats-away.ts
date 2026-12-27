@@ -29,7 +29,7 @@ export const extra_whatKeepsRatsAway: PostExtra = {
     ),
     faq(
       "Is chicken wire strong enough to cover vents against rats?",
-      "No. UC IPM says never to use lightweight chicken wire because rats can pass through its openings. For vent covers it calls for galvanized expanded metal or galvanized wire cloth with 1/2-inch mesh.",
+      "No. UC IPM says never to use lightweight chicken wire because rats can pass through its openings. For vent covers it calls for galvanized expanded metal or galvanized wire cloth with 1/2-inch mesh. That goes for attic and crawl space vents. A dryer vent or a gas water heater's exhaust pipe should never be screened, because a blocked one can start a fire or send carbon monoxide indoors.",
     ),
     faq(
       "Can a dripping hose or wet lawn draw rats to a yard?",

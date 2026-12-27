@@ -18,19 +18,19 @@ export const whoToCallForBatRemoval: Post = {
   image: images.batRemovalBlogImage,
   body: rich(
     p(
-      "**The short answer:** it depends. One bat flying in a room can usually be let out a window. If it may have touched anyone, call your county health department first. A hurt bat goes to a wildlife rehabilitator, and a colony in the attic has to be removed by exclusion, which a wildlife removal company can do: (844) 264-6254.",
+      "**The short answer:** it depends. One bat flying in a room can usually be let out a window, but the CDC says to call your county health department first. A hurt bat goes to a wildlife rehabilitator, and a colony in the attic has to be removed by exclusion, which a wildlife removal company can do: (844) 264-6254.",
     ),
     h3("Who to call, by situation"),
     table(
       ["What happened", "Who to call", "Source"],
-      ["One bat flying in the house, no contact with anyone", "Nobody, usually: let it out (steps below)", "FWC"],
-      ["A bat bit, scratched or may have touched someone", "Your county health department, before letting the bat go", "CDC"],
+      ["One bat flying in the house: it touched no person or pet, and nobody was asleep or a child alone in the room", "Your county health department first, the CDC says. If they agree, let it out (steps below)", "FWC"],
+      ["A bat bit, scratched or may have touched a person or pet, or was in a room with someone asleep or a child alone", "Your county health department right away. Don't let the bat go", "CDC"],
       ["A bat on the ground, hurt or sick", "A wildlife rehabilitator on FWC's county list, or an FWC regional office", "FWC"],
       ["Bats living in the attic, walls or under roof tiles", "A wildlife removal company or your FWC regional office, for an exclusion within FWC's rules", "FWC"],
     ),
     h3("One bat in the room"),
     p(
-      `FWC says a single bat inside can be removed at any time of year, and that one bat doesn't mean a colony is moving in ([FWC](${FWC_BATS})). Its steps:`,
+      `FWC says a single bat inside can be removed at any time of year, and that one bat doesn't mean a colony is moving in ([FWC](${FWC_BATS})). The CDC says to talk with a public health expert before you let the bat go, so call your county health department first. FWC's steps:`,
     ),
     ul(
       "Stay calm. A flying bat is looking for a way out, not attacking.",
@@ -41,7 +41,7 @@ export const whoToCallForBatRemoval: Post = {
     p("FWC is clear: never handle a bat with bare hands, because it may bite to protect itself."),
     h3("If anyone may have touched it"),
     p(
-      `The CDC says bat bites can be tiny enough that you don't know you were bitten. If you think there was contact, talk to your health department, and don't release the bat until you've spoken with a public health expert, because it may need rabies testing ([CDC](${CDC})). If someone was bitten or scratched, wash the wound with soap and water and get medical help right away.`,
+      `The CDC says bat bites can be tiny enough that you don't know you were bitten. If you think there was contact, or the bat was in a room with someone asleep or a child alone, talk to your health department, and don't release the bat until you've spoken with a public health expert, because it may need rabies testing ([CDC](${CDC})). If someone was bitten or scratched, wash the wound with soap and water and get medical help right away.`,
     ),
     h3("A hurt or grounded bat"),
     p(
@@ -56,7 +56,7 @@ export const whoToCallForBatRemoval: Post = {
   faq: [
     faq(
       "There's a bat in my house. Who do I call?",
-      "If nobody touched it, you can usually let it out by opening a window in the room, as FWC describes. If it may have touched anyone, call your county health department first.",
+      "Your county health department. The CDC says to talk with a public health expert before you let a bat go, because a bite can be too small to notice. If it touched no person or pet, and nobody was asleep or a child alone in the room, you can then usually let it out by opening a window, as FWC describes.",
     ),
     faq(
       "Does animal control remove bats?",

@@ -385,7 +385,7 @@ const migratedPages = {
         "children": [
          {
           "_type": "span",
-          "text": "Using bait stations, snap traps, and live traps, we implement targeted trapping methods without relying on harmful chemicals.",
+          "text": "We use bait stations, snap traps, and live traps, placed where the animals travel. The bait in a bait station is poison, so keep children and pets away from it.",
           "marks": []
          }
         ],
@@ -1128,7 +1128,7 @@ const migratedPages = {
         "children": [
          {
           "_type": "span",
-          "text": "Absolutely. We use safe wildlife removal methods that do not involve harmful poisons or toxic chemicals. Our approach is eco-friendly and pet-friendly, ensuring the safety of your family while effectively removing unwanted animals.",
+          "text": "Tell us about your children and pets before work starts, and keep them away from any trap or bait station. We lean on trapping and sealing rather than poison. Rat bait is poison, and the EPA says it can harm children and pets if it's misused.",
           "marks": []
          }
         ],

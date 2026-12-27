@@ -79,7 +79,7 @@ export const batsInAttic: Service = {
           ["When", "What's allowed", "What to do"],
           ["August 15 to April 15", "Exclusion with one-way devices", "Book the exclusion. Devices stay up at least four nights with lows forecast at 50°F or warmer."],
           ["April 16 to August 14", "No exclusion without an FWC permit (maternity season)", "Get the inspection done, close gaps the bats don't use, and book the first legal date."],
-          ["Any time", "Removing one bat from the living space", "Close it into one room and open a window. If anyone may have touched it, call the county health department first."],
+          ["Any time", "Removing one bat from the living space", "Call the county health department before you let it go. If it touched no person or pet, and nobody was asleep or a child alone in the room, you can usually then close it into one room and open a window."],
         ),
         p("Killing, poisoning, trapping or relocating bats isn't allowed at any time of year. More in our [bat maternity season guide](/blog/bat-maternity-season-guide/)."),
       ),

@@ -154,7 +154,7 @@ export const opossumsInAttic: Service = {
       cards: [
         { number: "1", title: "Find the den", text: p("Locate where it sleeps and every gap it uses.") },
         { number: "2", title: "Get it out", text: p("Wait for it to leave at night, or live-trap it if it won't.") },
-        { number: "3", title: "Close the gaps", text: p("Sturdy wire mesh over vents, openings and torn screens.") },
+        { number: "3", title: "Close the gaps", text: p("Sturdy wire mesh over attic vents, openings and torn screens.") },
         { number: "4", title: "Show you the den", text: p("Droppings, nesting and soiled insulation pointed out.", "[PLACEHOLDER: ask the client: how long a typical opossum job takes]") },
       ],
     },
@@ -168,7 +168,7 @@ export const opossumsInAttic: Service = {
         "FWC is direct about it: removing one or more opossums doesn't stop others from using the same spot. So the job ends with a closed-up house. If you clear the den area yourself, wear gloves, bag droppings and nesting rather than sweeping them, and wash your hands after. Insulation the opossum soiled is easier to take out than to clean.",
       ),
       checklist: [
-        "Vents, gaps and torn screens blocked with wire mesh",
+        "Attic vents, gaps and torn screens blocked with wire mesh",
         "Trash secured and pet food brought in at night",
         "Fallen fruit and bird seed cleaned up",
       ],
@@ -203,7 +203,7 @@ export const opossumsInAttic: Service = {
         ),
         faq(
           "How do I keep opossums out of my attic and crawl space?",
-          "Once you're sure none are inside, repair screens and block vents and gaps with sturdy wire mesh, as FWC recommends. Bring pet food in at night and secure trash and fallen fruit.",
+          "Once you're sure none are inside, repair screens and cover attic vents, crawl space vents and gaps with sturdy wire mesh, as FWC recommends. Keep mesh off the dryer vent, where it traps lint and can start a fire, and off any gas exhaust pipe, where it can send carbon monoxide indoors. Bring pet food in at night and secure trash and fallen fruit.",
         ),
         faq(
           "Do opossums do any good?",

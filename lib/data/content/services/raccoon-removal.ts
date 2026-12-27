@@ -141,7 +141,7 @@ export const raccoonRemoval: Service = {
       heading: "Florida's raccoon rules, in plain words",
       body: rich(
         ul(
-          "**A trap can't sit for days.** Florida requires every trap to be inspected at least once every 24 hours, and an animal caught alive has to be released legally or humanely put down within 24 hours of capture or inspection.",
+          "**A trap can't sit for days.** Florida requires every trap to be inspected at least once every 24 hours. An animal taken off the property has to be released legally or put down within 12 hours of that check (24 before December 31, 2026).",
           "**Three legal outcomes, and only three.** Under Florida's nuisance wildlife rule (68A-9.010), a trapped raccoon may be released on the same property, released on at least 40 contiguous acres in the same county with the landowner's written permission, or humanely put down.",
           "**No park drop-offs.** Letting a raccoon go in a park, or on any land without the owner's written permission, is illegal. FWC's roundworm page goes further and says not to relocate raccoons at all.",
           TRAP_RULES_2026,
@@ -232,7 +232,7 @@ export const raccoonRemoval: Service = {
         ),
         faq(
           "How do I clean up raccoon droppings in my yard?",
-          "FWC and the CDC both advise wearing gloves, removing the droppings promptly and burning or burying them, or bagging them for the landfill. The CDC suggests boiling water or a propane flame-gun on decks and patios. Wash your hands afterwards. For an attic latrine, call us.",
+          "Keep children and pets away. The CDC advises disposable gloves, rubber boots or shoe covers, and a light mist of water to keep dust down. Bury the droppings or bag them for the landfill. Most chemicals don't kill roundworm eggs, but heat does, so pour boiling water carefully over decks and patios. Then wash your hands well. For an attic latrine, call us.",
         ),
         faq(
           "How do I keep raccoons from coming back?",
