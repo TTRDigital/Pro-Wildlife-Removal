@@ -2259,7 +2259,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " close gaps at soffits, vents, and roof edges with durable screening. Rotted soffits or damaged roof flashing go to a contractor for repair. Proper materials and techniques prevent re-entry.",
+      "text": " close gaps at soffits, attic vents, and roof edges with durable screening. Rotted soffits or damaged roof flashing go to a contractor for repair. Proper materials and techniques prevent re-entry.",
       "marks": []
      }
     ],
@@ -8022,7 +8022,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "First make sure no animals are inside: shutting bats in, for one, is illegal. Then seal entry points at the roofline and soffits, and cover attic vents, using durable hardware cloth and metal flashing. If insulation is contaminated, removal is often required. Temporary exclusion plus targeted cleanup can work short-term, but contaminated insulation usually needs replacement to remove health risks from droppings and parasites.",
+      "text": "First make sure no animals are inside. Shutting bats in is illegal. Then seal entry points at the roofline and soffits, and cover attic vents, using durable hardware cloth and metal flashing. If insulation is contaminated, removal is often required. Temporary exclusion plus targeted cleanup can work short-term, but contaminated insulation usually needs replacement to remove health risks from droppings and parasites.",
       "marks": []
      }
     ],
@@ -16164,7 +16164,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " install rodent-proof materials at soffits, vents, foundation gaps, and utility penetrations.",
+      "text": " install rodent-proof materials at soffits, attic vents, foundation gaps, and utility penetrations.",
       "marks": []
      }
     ],
@@ -18628,7 +18628,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Focus on ground-level exclusion, fill burrows, install rodent-proof skirting, and secure exterior doors and vents. Traps placed on runways near walls are effective.",
+      "text": " Focus on ground-level exclusion, fill burrows, install rodent-proof skirting, and secure exterior doors and crawl space vents. Traps placed on runways near walls are effective.",
       "marks": []
      }
     ],
@@ -31938,7 +31938,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Sealing entry points is necessary but not sufficient if animals are still active inside. Exclusion plus trapping or proofed one-way devices are typical. After activity stops, permanent sealing of roofline gaps and vents prevents re-entry.",
+      "text": "Sealing entry points is necessary but not sufficient if animals are still active inside. Exclusion plus trapping or proofed one-way devices are typical. After activity stops, sealing roofline gaps and screening attic vents prevents re-entry.",
       "marks": []
      }
     ],
@@ -39948,7 +39948,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "After the wildlife is removed, the next critical step is preventing future intrusions. The removal team will seal the identified entry points to make it harder for them to return to the house. This may involve covering holes, adding protective mesh around vents and chimneys, and securing areas where animals could easily enter.",
+      "text": "After the wildlife is removed, the next critical step is preventing future intrusions. The removal team will seal the identified entry points to make it harder for them to return to the house. This may involve covering holes, adding protective mesh around attic vents and chimneys, and securing areas where animals could easily enter.",
       "marks": []
      }
     ],
