@@ -30,7 +30,7 @@ export const raccoonTrapping: Post = {
     h3("What Florida allows"),
     table(
       ["Rule", "What it means for you"],
-      ["Legal traps", "Live (cage) traps. You can set one regular-size cage trap on your own property without an FWC permit. From December 31, 2026, more than one takes FWC's free permit and training. Don't use snares or steel traps: they have their own permits and limits."],
+      ["Legal traps", "Live (cage) traps. You can set one regular-size cage trap on your own property without an FWC permit. From December 31, 2026, more than one needs FWC's free permit and training. Don't use snares or steel traps: they have their own permits and limits."],
       ["Checking", "At least once every 24 hours."],
       ["After capture", "Release on the spot or euthanasia when you check the trap. If the raccoon is taken off the property, the limit is 12 hours from the trap check (24 before December 31, 2026)."],
       ["Where to release", "On the property where it was caught, or on 40+ contiguous acres in the same county with the owner's written permission. Not on public or private land without written permission."],
@@ -54,7 +54,7 @@ export const raccoonTrapping: Post = {
       "**2. Plan the outcome.** Have permission for a release site, or a humane euthanasia plan, before you set the trap.",
       "**3. Set the trap** on the raccoon's path, baited, somewhere you can see it.",
       "**4. Check it at least every 24 hours.** Release any other animal on the spot.",
-      "**5. Act when you check the trap.** Release the raccoon on the spot or have it put down. If you take it off your property, you have 12 hours from the trap check (24 before December 31, 2026). When you know it's in there, go within 12 hours.",
+      "**5. Act when you check the trap.** Release the raccoon on the spot or have it put down, but if it has bitten or scratched a person or pet, leave it in the trap and call the county health department first. If you take it off your property, you have 12 hours from the trap check (24 before December 31, 2026). When you know it's in there, go within 12 hours.",
       "**6. Close the entry and clean up.** Seal the hole with strong material, cap the chimney if needed, and clean up any latrine with care (see Safety below).",
     ),
     h3("Mistakes to avoid"),

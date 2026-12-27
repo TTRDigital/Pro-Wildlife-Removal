@@ -385,7 +385,7 @@ const migratedPages = {
         "children": [
          {
           "_type": "span",
-          "text": "We use bait stations, snap traps, and live traps, placed where the animals travel. The bait in a bait station is poison, so keep children and pets away from it.",
+          "text": "We use bait stations, snap traps, and live traps, placed where the animals travel. The bait in a bait station is rat poison, so keep children and pets away from it.",
           "marks": []
          }
         ],

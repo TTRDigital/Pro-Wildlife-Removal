@@ -39,7 +39,7 @@ export const deadAnimalSmell: Post = {
       "Don't sweep or vacuum droppings, urine or nesting material. Wipe them up with paper towels after soaking.",
       "Wash your hands with soap and warm water after you take the gloves off.",
     ),
-    p("If the animal is behind drywall, it may mean cutting a small access hole where the smell is strongest. Wires and pipes can run behind the wall, so switch off the power to that area at the breaker and cut with care, or have a professional do it. In a house built before 1978, have the wall checked for lead paint and asbestos before anyone cuts."),
+    p("If the animal is behind drywall, it may mean cutting a small access hole where the smell is strongest. Before anyone cuts, have the wall checked for lead paint if the house was built before 1978, and for asbestos in any older house. Wires and pipes can run behind the wall too, so switch off the power to that area at the breaker and cut with care, or have a professional do it."),
     h3("Why waiting it out isn't a plan"),
     p(
       `Removing the carcass matters for more than the smell. UF/IFAS advises removing dead rodents promptly so pets and wildlife don't eat a poisoned animal ([UF/IFAS](${PI284})). And a dead animal in the wall means there's a way in that's still open. Our [rats in the walls](/blog/rats-in-the-walls-florida/) guide covers finding it.`,

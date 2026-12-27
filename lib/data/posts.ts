@@ -2355,7 +2355,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " screen attic vents, seal gaps in soffits, and use heavy gauge hardware cloth on exposed crawlspaces. Small openings invite not only opossums but also rodents and snakes. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": " screen attic vents, seal gaps in soffits, and use heavy gauge hardware cloth on exposed crawlspaces. Small openings invite not only opossums but also rodents and snakes. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -3266,7 +3266,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": "Screen attic vents, and seal soffit gaps and openings larger than 0.3 inches. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. See our article on ",
+      "text": "Screen attic vents, and seal soffit gaps and openings larger than 0.3 inches. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. See our article on ",
       "marks": []
      },
      {
@@ -3326,7 +3326,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": "Once the population is removed, have an electrician repair any chewed wiring before you wet anything near it. Then air the attic out for 30 minutes, put on gloves, soak droppings with disinfectant for 5 minutes and wipe them up. Never sweep or vacuum them (CDC). Bag contaminated insulation, disinfect surfaces, and have a contractor repair any structural damage.",
+      "text": "Once the population is removed, look at the insulation from the hatch before anyone goes in. If it's loose and pebble-like, stay out and don't disturb it: it can be vermiculite, which may contain asbestos (EPA), so call an asbestos professional. Leave piles of droppings to a professional too. Otherwise, have an electrician repair any chewed wiring before you wet anything near it, air the attic out for 30 minutes, stay out of it meanwhile, put on gloves, soak droppings with disinfectant for 5 minutes and wipe them up. Never sweep or vacuum them (CDC). Bag contaminated insulation, disinfect surfaces, and have a contractor repair any structural damage.",
       "marks": []
      }
     ],
@@ -4463,7 +4463,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Yes for small, ground-level gaps you can use heavy-gauge hardware cloth or steel mesh to cover crawl space vents and foundation openings. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. Do not seal roofline gaps or soffits unless you are certain no animals are inside. Passive sealing when animals remain inside creates trapped animals and a worse cleanup problem.",
+      "text": "Yes, once you're sure no animals are inside. For small, ground-level gaps, you can use heavy-gauge hardware cloth or steel mesh to cover crawl space vents and foundation openings. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. Do not seal roofline gaps or soffits unless you are certain no animals are inside. Passive sealing when animals remain inside creates trapped animals and a worse cleanup problem.",
       "marks": []
      }
     ],
@@ -7485,7 +7485,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Use 1/4 inch to 1/2 inch heavy-gauge hardware cloth for attic vents and soffits. Steel mesh prevents most rodents and birds from squeezing through. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": " Use 1/4 inch heavy-gauge hardware cloth for attic vents and soffits. Steel mesh prevents most rodents and birds from squeezing through. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -8142,7 +8142,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Wildlife proofing your home protects safety, reduces recurring repair costs, and preserves indoor air quality. Prioritize identifying access points, protecting vulnerable wiring with conduit or armored cable, and removing attractants in your yard. If you find chewed wiring or contaminated insulation, coordinate exclusion with licensed electricians and remediation pros so you do the job once and do it right. Start by sealing obvious roofline gaps and trimming branches; then schedule a professional inspection if damage or contamination is significant.",
+      "text": "Wildlife proofing your home protects safety, reduces recurring repair costs, and preserves indoor air quality. Prioritize identifying access points, protecting vulnerable wiring with conduit or armored cable, and removing attractants in your yard. If you find chewed wiring or contaminated insulation, coordinate exclusion with licensed electricians and remediation pros so you do the job once and do it right. Start by trimming branches and checking that no animals are inside; then seal obvious roofline gaps, and schedule a professional inspection if damage or contamination is significant.",
       "marks": []
      }
     ],
@@ -9078,7 +9078,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Pack edge gaps with copper mesh and then seal with an exterior-grade caulk or mortar. For attic vents and soffits use stainless steel hardware cloth with 1/4 inch openings. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. Avoid plastic or foam products that rats can chew through over time.",
+      "text": "Pack edge gaps with copper mesh and then seal with an exterior-grade caulk or mortar. For attic vents and soffits use stainless steel hardware cloth with 1/4 inch openings. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. Avoid plastic or foam products that rats can chew through over time.",
       "marks": []
      }
     ],
@@ -9908,7 +9908,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " with metal screens and cap chimneys to eliminate direct entry corridors. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": " with metal screens, and have a chimney professional fit a proper cap on any chimney, to eliminate direct entry corridors. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -15574,7 +15574,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "After exclusion, air the attic out for 30 minutes and put on gloves. Soak droppings with disinfectant for 5 minutes and wipe them up; never sweep or vacuum them (CDC). Keep liquid away from chewed wires. Then bag contaminated insulation and sanitize attic spaces. Replace insulation where necessary; failing to do this is a frequent reason homeowners need repeat visits during summer months.",
+      "text": "After exclusion, look at the insulation from the hatch. If it's loose and pebble-like, stay out and don't disturb it: it can be vermiculite, which may contain asbestos (EPA), so call an asbestos professional. Leave piles of droppings to a professional too. Otherwise, have an electrician repair any chewed wiring before you wet anything near it, air the attic out for 30 minutes, stay out of it meanwhile, and put on gloves. Soak droppings with disinfectant for 5 minutes and wipe them up; never sweep or vacuum them (CDC). Then bag contaminated insulation and sanitize attic spaces. Replace insulation where necessary; failing to do this is a frequent reason homeowners need repeat visits during summer months.",
       "marks": []
      }
     ],
@@ -15846,7 +15846,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Install professional-grade mesh over attic vents and metal flashing around roof penetrations. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": "Install professional-grade mesh over attic vents and metal flashing around roof penetrations. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -17673,7 +17673,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " use stainless-steel mesh on attic vents, and metal flashing and closed-cell materials along rooflines. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": " use stainless-steel mesh on attic vents, and metal flashing and closed-cell materials along rooflines. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -18735,7 +18735,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Remove ground-level clutter and seal gaps larger than 0.3 inches around foundations and pipes, and screen attic vents. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": "Remove ground-level clutter and seal gaps larger than 0.3 inches around foundations and pipes, and screen attic vents. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -19349,7 +19349,7 @@ const migratedPosts: Post[] = [
        "Damaged attic or ridge vent screens, or a broken dryer vent flap",
        "1/2 inch or larger",
        "Enter into crawl spaces and ducts, contaminate HVAC systems",
-       "Attic and ridge vents: metal screens, secured with metal flashing. Dryer vent: a hood with a flap that closes, never a screen, because a screen traps lint and can start a fire"
+       "Attic and ridge vents: metal screens, secured with metal flashing. Dryer vent: a hood with a flap that closes, never a screen, because a screen traps lint and can start a fire. Never cover a gas exhaust pipe"
       ]
      },
      {
@@ -26855,7 +26855,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Cover attic vents with steel mesh, and close soffit and roofline gaps with steel mesh or metal flashing. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": " Cover attic vents with steel mesh, and close soffit and roofline gaps with steel mesh or metal flashing. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -27780,7 +27780,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Inspect vents, soffits, and eaves for gaps the size of a quarter or larger. Flying squirrels can squeeze through small openings. Seal openings with hardware cloth or metal flashing after confirming no animals are inside. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": "Inspect vents, soffits, and eaves for gaps the size of a quarter or larger. Flying squirrels can squeeze through small openings. Seal openings with hardware cloth or metal flashing after confirming no animals are inside. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -32849,7 +32849,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Cover attic vents and broken soffit openings with heavy-gauge metal screens. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": "Cover attic vents and broken soffit openings with heavy-gauge metal screens. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -33834,7 +33834,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Good exclusion uses durable materials appropriate to the site. That typically means stainless-steel mesh for attic and crawl space vents, metal flashing at roofline penetrations, chimney caps with welded screens, and properly fastened soffit closures. Avoid lightweight or glued solutions that animals can dislodge. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. When insulation has been contaminated, removal and replacement are often safer than covering it up. For guidance on hazardous material cleanup and mold, review EPA recommendations on mold cleanup: ",
+      "text": "Good exclusion uses durable materials appropriate to the site. That typically means stainless-steel mesh for attic and crawl space vents, metal flashing at roofline penetrations, chimney caps with welded screens (fitted by a chimney professional), and properly fastened soffit closures. Avoid lightweight or glued solutions that animals can dislodge. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. When insulation has been contaminated, removal and replacement are often safer than covering it up. For guidance on hazardous material cleanup and mold, review EPA recommendations on mold cleanup: ",
       "marks": []
      },
      {
@@ -39948,7 +39948,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "After the wildlife is removed, the next critical step is preventing future intrusions. The removal team will seal the identified entry points to make it harder for them to return to the house. This may involve covering holes, adding protective mesh around attic vents and chimneys, and securing areas where animals could easily enter.",
+      "text": "After the wildlife is removed, the next critical step is preventing future intrusions. The removal team will seal the identified entry points to make it harder for them to return to the house. This may involve covering holes, adding mesh over attic vents and proper caps on chimneys, and securing areas where animals could easily enter.",
       "marks": []
      }
     ],
@@ -42809,7 +42809,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Physical barriers are another powerful way to keep rats out. Install hardware cloth or wire mesh over open attic and crawl space vents, and use metal flashing around the base of your home to prevent rats from chewing through. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater or furnace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors.",
+      "text": "Physical barriers are another powerful way to keep rats out. Install hardware cloth or wire mesh over open attic and crawl space vents, and use metal flashing around the base of your home to prevent rats from chewing through. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -45469,7 +45469,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Inspect and seal any gaps, cracks, or openings in your foundation, siding, and roof. Use materials like heavy-gauge hardware cloth, metal flashing, or caulk to ensure these areas are secure and inaccessible to nuisance wildlife.",
+      "text": "Inspect and seal any gaps, cracks, or openings in your foundation, siding, and roof. First make sure no animals are inside: shutting bats in is illegal in Florida. Use materials like heavy-gauge hardware cloth, metal flashing, or caulk to ensure these areas are secure and inaccessible to nuisance wildlife.",
       "marks": []
      }
     ],
@@ -49146,7 +49146,7 @@ const migratedPosts: Post[] = [
      {
       "_type": "span",
       "_key": "k1",
-      "text": "Live traps work well for opossums. Bait them with fruit, canned cat food, or peanut butter. Decide what you'll do with the animal before you set the trap. Florida requires traps to be checked at least every 24 hours, and any other animal caught by mistake has to be let go on the spot. A trapped opossum can only be released where it was caught, released on 40 or more connected acres in the same county with the landowner's written permission, or put down. Do it when you check the trap, or within 12 hours of that check if you take it off your property. Once you know that it's caught, go within 12 hours. Don't handle it, because opossums can bite. See our guide to ",
+      "text": "Live traps work well for opossums. You can set one regular-size cage trap on your own property without an FWC permit. From December 31, 2026, more than one needs FWC's free permit and training. Bait the trap with fruit, canned cat food, or peanut butter. Decide what you'll do with the animal before you set the trap. Florida requires traps to be checked at least every 24 hours, and any other native animal caught by mistake has to be let go on the spot. A trapped opossum can only be released where it was caught, released on 40 or more connected acres in the same county with the landowner's written permission, or put down. Do it when you check the trap, or within 12 hours of that check if you take it off your property. Once you know that it's caught, go within 12 hours. Don't handle it, because opossums can bite. If it has bitten or scratched a person or pet, leave it in the trap and call your county health department before you do anything with it. Wash the wound with soap and running water for 15 minutes and see a doctor right away, or a veterinarian for a pet. See our guide to ",
       "marks": []
      },
      {

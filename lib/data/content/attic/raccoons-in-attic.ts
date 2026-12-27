@@ -149,7 +149,7 @@ export const raccoonsInAttic: Service = {
       eyebrow: "After the raccoons",
       heading: "Raccoon latrines: what to know",
       body: p(
-        "With the raccoons out and the entry sealed, the latrine is what's left. The CDC says raccoon roundworm eggs aren't infectious the moment they're passed, and advises removing droppings promptly, before they become infectious. So the latrine comes out first. FWC says to wear gloves, and the CDC adds shoe covers and an N95 respirator in a confined space. In an attic, that means misting lightly to keep dust down, then bagging the droppings and the soiled insulation around them. Never use a torch there.",
+        "With the raccoons out and the entry sealed, the latrine is what's left. The CDC says raccoon roundworm eggs aren't infectious the moment they're passed, and advises removing droppings promptly, before they become infectious. So the latrine comes out first. FWC says to wear gloves, and the CDC adds shoe covers and an N95 respirator in a confined space. In an attic, look at the insulation first. If it's loose and pebble-like, stay out and don't disturb it: it can be vermiculite, which may contain asbestos (EPA), so call an asbestos professional. Otherwise, it means misting lightly to keep dust down, then bagging the droppings and the soiled insulation around them. Never use a torch there.",
       ),
       checklist: [
         "Latrine located in the inspection",
