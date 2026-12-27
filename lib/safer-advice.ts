@@ -51,6 +51,9 @@ export const SAFER: readonly (readonly [old: string, now: string])[] = [
   ["adding protective mesh around vents and chimneys", "adding protective mesh around attic vents and chimneys"],
   ["secure exterior doors and vents.", "secure exterior doors and crawl space vents."],
   ["permanent sealing of roofline gaps and vents prevents re-entry", "sealing roofline gaps and screening attic vents prevents re-entry"],
+  ["Unscreened vents,", "Unscreened attic vents,"],
+  ["Replace plastic vent screens with stainless steel options", "Replace plastic attic vent screens with stainless steel options"],
+  ["repairing exterior screens and blocking vents with wire mesh", "repairing exterior screens and covering attic and crawl space vents with wire mesh"],
   ["Basic exclusion: sealing vents, small gaps", "Basic exclusion: screening attic vents, sealing small gaps"],
   [" Sealing vents, covering gaps", " Screening attic vents, covering gaps"],
   ["DIY vent plugs and mesh", "DIY mesh over attic vents"],
@@ -124,7 +127,9 @@ export const SAFER: readonly (readonly [old: string, now: string])[] = [
   ["Dampen the Area", "Soak the Droppings"],
   [": Lightly mist the droppings with a disinfectant solution to minimize the spread of particles.", ": Spray them with an EPA-registered disinfectant until very wet, and let it soak for 5 minutes or as long as the label says. Never sweep or vacuum them."],
   ["Open doors and windows and leave the area for a while before you go in.", "Open doors and windows for 30 minutes, and stay out of the area during that time."],
-  ["Dampen the droppings and the surrounding area with a household disinfectant or a cleaning solution", "Spray the droppings and the area around them until very wet with an EPA-registered disinfectant, and let it soak for 5 minutes or as long as the label says"],
+  // The words of an article that only Sanity has, whole and, should its last words change, in part
+  ["Dampen the droppings and the surrounding area with a household disinfectant or a cleaning solution, and let it soak before you wipe.", "Spray the droppings and the area around them until very wet with an EPA-registered disinfectant. Let it soak for 5 minutes, or as long as the label says, before you wipe."],
+  ["Dampen the droppings and the surrounding area with a household disinfectant or a cleaning solution", "Spray the droppings and the area around them until very wet with an EPA-registered disinfectant"],
   ["After exclusion, remove contaminated insulation and sanitize attic spaces.", "After exclusion, air the attic out for 30 minutes and put on gloves. Soak droppings with disinfectant for 5 minutes and wipe them up; never sweep or vacuum them (CDC). Keep liquid away from chewed wires. Then bag contaminated insulation and sanitize attic spaces."],
   ["Once the population is removed, remove contaminated insulation, disinfect surfaces, and have an electrician or contractor repair any wiring or structural damage.", "Once the population is removed, have an electrician repair any chewed wiring before you wet anything near it. Then air the attic out for 30 minutes, put on gloves, soak droppings with disinfectant for 5 minutes and wipe them up. Never sweep or vacuum them (CDC). Bag contaminated insulation, disinfect surfaces, and have a contractor repair any structural damage."],
 
@@ -140,10 +145,10 @@ export const SAFER: readonly (readonly [old: string, now: string])[] = [
   [" Laws regarding live traps and relocating opossums vary by location, so it’s important to research and adhere to local regulations. If unsure, consult a wildlife removal expert.", " In Florida, a homeowner can live-trap a nuisance opossum, but it can only be released where it was caught, or on 40 or more connected acres in the same county with the landowner's written permission. Parks are off limits without written permission."],
   ["Many bat species, migratory birds, and some reptiles are protected and cannot be removed during maternity or breeding seasons.", `In Florida, ${BAT_SEASON}. Most wild birds are protected all year, and ${BIRDS}. Some reptiles are protected too.`],
   ["Some species, especially certain bats and migratory birds, are protected during maternity and nesting seasons and cannot be excluded until young have fledged.", `In Florida, ${BAT_SEASON}, and ${BIRDS}.`],
+  ["Bats and some bird species have protected seasons when exclusions are restricted.", `In Florida, ${BAT_SEASON}, and ${BIRDS}.`],
   // The same two paragraphs as lib/writer-notes.ts may have left them
   ["Migratory birds and some reptiles are protected too, and cannot be removed during breeding seasons.", `Most wild birds are protected all year, and ${BIRDS}. Some reptiles are protected too.`],
   ["and some migratory birds are protected during nesting season.", `and ${BIRDS}.`],
-  ["Bats and some bird species have protected seasons when exclusions are restricted.", `In Florida, ${BAT_SEASON}, and ${BIRDS}.`],
 
   // Covering a hole in the soffit: only once it's empty
   [" Use removable metal flashing or rigid mesh to cover openings while you confirm no animals are present. Make these repairs reversible so they do not trap wildlife.", " First make sure nothing is using the opening. Then cover it with removable metal flashing or rigid mesh. If you're not sure, or bats or young animals may be inside, leave it open and get an inspection. Shutting bats in is illegal in Florida, and from April 16 to August 14 even a one-way device needs a state permit."],

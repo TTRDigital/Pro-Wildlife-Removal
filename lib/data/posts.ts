@@ -7306,7 +7306,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Unscreened vents, faulty chimney caps, and torn ridge vents.",
+      "text": "Unscreened attic vents, faulty chimney caps, and torn ridge vents.",
       "marks": []
      }
     ],
@@ -9744,7 +9744,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Replace plastic vent screens with stainless steel options and add metal kick-out flashing where rooflines meet walls to remove gaps animals use.",
+      "text": " Replace plastic attic vent screens with stainless steel options and add metal kick-out flashing where rooflines meet walls to remove gaps animals use.",
       "marks": []
      }
     ],

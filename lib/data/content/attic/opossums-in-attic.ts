@@ -95,7 +95,7 @@ export const opossumsInAttic: Service = {
       body: rich(
         p("UF/IFAS says opossums don't dig their own dens. They move into spaces other animals made or that people left open, and an attic or crawl space with a gap qualifies."),
         ul(
-          "**Torn screens and vents.** FWC's advice to keep opossums out starts with repairing exterior screens and blocking vents with wire mesh, because that's how they get in.",
+          "**Torn screens and vents.** FWC's advice to keep opossums out starts with repairing exterior screens and covering attic and crawl space vents with wire mesh, because that's how they get in.",
           "**Soiled insulation.** Droppings, urine and nesting build up where the opossum sleeps.",
           "**Smell.** A frightened opossum can give off a foul odor while playing dead, and a den area smells too.",
         ),
