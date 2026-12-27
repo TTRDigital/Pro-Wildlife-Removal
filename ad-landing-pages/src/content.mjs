@@ -196,6 +196,7 @@ export const pages = [
       badge: 'Pasco, Pinellas, Hernando, Hillsborough, Citrus & Sumter counties',
       h1: ['Local', 'Wildlife Removal'],
       sub: 'We remove raccoons, squirrels, rats, bats and other wildlife, then seal the way in.',
+      note: 'We’re a private company, not county animal control. We don’t take dogs or cats.',
       chips: [['clock', 'Same-day visits often available'], ['check', 'Free Inspection']],
       img: 'wildlife-hero.jpg', alt: 'Pro Wildlife Removal Trucks',
     },
