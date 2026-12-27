@@ -192,7 +192,14 @@ export const pages = [
     tel: 'tel:+17278556766',
     topbar: 'Serving Pasco, Pinellas, Hernando, Hillsborough, Citrus, and Sumter counties',
     headerLabel: 'Free Inspection',
-    hero: { badge: 'Insured', h1: ['Local', 'Wildlife Removal'], sub: 'Free inspection. Entry points sealed.', chips: [['clock', 'Prompt Scheduling'], ['check', 'Free Inspection']], img: 'wildlife-hero.jpg', alt: 'Pro Wildlife Removal Trucks' },
+    hero: {
+      badge: 'Pasco, Pinellas, Hernando, Hillsborough, Citrus & Sumter counties',
+      h1: ['Local', 'Wildlife Removal'],
+      sub: 'We remove raccoons, squirrels, rats, bats and other wildlife, then seal the way in.',
+      note: 'We’re a private company, not county animal control. Stray dog or cat? Call your county.',
+      chips: [['clock', 'Same-day visits often available'], ['check', 'Free Inspection']],
+      img: 'wildlife-hero.jpg', alt: 'Pro Wildlife Removal Trucks',
+    },
     trust: [
       { icon: 'shield', t: 'Insured' },
       { icon: 'clock', t: 'Prompt Scheduling', s: 'Same-day appointments often available' },
