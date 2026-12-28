@@ -111,7 +111,9 @@ function cityTarget(source: string, fallback: string) {
 
 const nextConfig: NextConfig = {
   // app/global-not-found.tsx serves unmatched URLs, so the 404 page's header and footer aren't embedded in every page (TTR-2516).
-  experimental: { globalNotFound: true },
+  // inlineCss (TTR-5655): the site's CSS (about 23 KB) goes in the page instead of two files that hold up the first paint
+  // (PageSpeed render-blocking on the blog and town pages). Same styles.
+  experimental: { globalNotFound: true, inlineCss: true },
   // /about-us/ with the slash, like the old WordPress URLs.
   trailingSlash: true,
   // The temporary /api/seed route reads the original photos from public/images.
