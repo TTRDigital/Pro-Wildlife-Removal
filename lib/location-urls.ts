@@ -98,8 +98,11 @@ export function areaPath(path: string): string {
 /** Old URLs in text: an old service-area link (relative or on our domain) anywhere in a string. */
 const OLD_LINK = /(?<![\w.-])((?:https?:\/\/(?:www\.)?prowildliferemoval\.net)?)\/(about-us\/service-area(?:\/[a-z0-9-]+)*|rat-removal-new-port-richey|rat-removal-trinity)\/?(?=[#?"')\]\s]|$)/g;
 
-/** A string with every old service-area link swapped for its new URL. */
-export const relinkAreas = (s: string) => s.replace(OLD_LINK, (_, host: string, path: string) => `${host}/${areaPath(path)}/`);
+/** One of our own links copied out of a Google page: google.com/url stops visitors at a "Redirect Notice" before it opens ours. */
+const VIA_GOOGLE = /^https?:\/\/(?:www\.)?google\.com\/url\?q=https?:\/\/(?:www\.)?prowildliferemoval\.net(\/[^&]*).*$/;
+
+/** A string with every old service-area link swapped for its new URL; a link to us through Google goes straight to our page. */
+export const relinkAreas = (s: string) => s.replace(VIA_GOOGLE, "$1").replace(OLD_LINK, (_, host: string, path: string) => `${host}/${areaPath(path)}/`);
 
 /** Written but held back (not on the site, never on the old one): no redirect until they launch. */
 const held = new Set(["manatee-county-fl", "osceola-county-fl", "carrollwood-fl", "town-n-country-fl", "dunnellon-fl"].map((s) => `${OLD}wildlife-removal-${s}`));
