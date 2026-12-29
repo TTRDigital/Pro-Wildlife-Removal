@@ -88,3 +88,4 @@ If your shell has another project's `NEXT_PUBLIC_SANITY_PROJECT_ID`, unset it fo
 - `next.config.ts`: redirects of old URLs, security headers and CSP. `app/api/preview`: draft preview for TTR OS. `app/api/revalidate`: signed refresh after a Sanity publish.
 - `components/sections/PageView.tsx` draws a page in its design: `components/old/Classic.tsx` (old site), `components/old/Refresh.tsx` (2025 template) or `components/sections/*` (bat-removal design).
 - `sanity/schemaTypes`: CMS schema.
+
