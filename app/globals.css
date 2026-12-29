@@ -167,6 +167,14 @@
       padding-block: 6rem;
     }
   }
+  /* Speed (TTR-6051): a content section below the first screen is laid out and painted only when it comes near the screen. Every content
+     section (.section) starts well below the hero, which is never one, so nothing in the first screen changes. "auto 900px" keeps the
+     section's real height once it has been drawn (the page doesn't jump), and 900px stands in before that. Anchor links and the
+     browser's find still reach the words inside: content-visibility: auto keeps them in the page. */
+  main > .section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
 
   .eyebrow {
     font-family: var(--font-sans);
