@@ -7,7 +7,8 @@
 // A second pass scans the visible text of EVERY rendered page (old migrated pages and posts too)
 // for claims that must never render: "voted the best", "fully licensed", flat-rate or transparent
 // pricing, prices ("$" + digit), 24/7, round-the-clock or after-hours service, moles or ducks, any guarantee
-// or "best" that isn't negated, and licensed/insured/certified claims (third-party trades and rehabbers aside).
+// or "best" that isn't negated, licensed/insured/certified claims (third-party trades and rehabbers aside), and
+// "humane" outside Florida's rule for putting an animal down (lib/plain-wording.ts).
 // "24 hours a day" may appear once per page, and only inside an FAQ answer (Kia, Oct 26).
 import { fileURLToPath } from "node:url";
 import path from "node:path";
@@ -23,6 +24,7 @@ const { fallbackLocations } = await import(repo + "/lib/data/locations.ts");
 const { fallbackPosts } = await import(repo + "/lib/data/posts.ts");
 const { fallbackServicePlaces } = await import(repo + "/lib/data/service-places.ts");
 const { TRAP_RULES_2026 } = await import(repo + "/lib/data/content/notes.ts");
+const { saysHumane } = await import(repo + "/lib/plain-wording.ts");
 
 const txt = (r) => (r || []).map((b) => (b.children || []).map((c) => c.text).join("")).join("\n");
 const shared = new Set(TRAP_RULES_2026.replace(/\*\*/g, "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").split(/(?<=[.!?])\s+/).map((x) => x.trim()));
@@ -115,6 +117,7 @@ for (const [key, obj] of rendered) {
   for (const m of t.matchAll(/\b(licensed|insured|certified)\b/gi)) if (!negated(t, m.index) && !THIRD_PARTY.test(t.slice(m.index + m[0].length, m.index + m[0].length + 40))) hits.push(m[0].toLowerCase());
   for (const m of body.matchAll(LOUD_24)) hits.push(`${m[0]} (outside an FAQ answer)`);
   if ((answers.match(LOUD_24) || []).length > 1) hits.push("24 hours more than once");
+  if (saysHumane(t)) hits.push("humane");
   if (!hits.length) continue;
   errors += hits.length;
   swept++;

@@ -836,7 +836,7 @@ const migratedPages = {
       "children": [
        {
         "_type": "span",
-        "text": "When it comes to protecting your property from wildlife intrusions, you need a team you can trust. Choose Pro Wildlife Removal for experienced, local wildlife control in Central Florida. With decades of experience, local knowledge, and a customer-first approach, we deliver humane, effective solutions tailored to your needs:",
+        "text": "When it comes to protecting your property from wildlife intrusions, you need a team you can trust. Choose Pro Wildlife Removal for experienced, local wildlife control in Central Florida. With decades of experience, local knowledge, and a customer-first approach, we deliver effective solutions tailored to your needs:",
         "marks": []
        }
       ],
@@ -1305,7 +1305,7 @@ const migratedPages = {
       "children": [
        {
         "_type": "span",
-        "text": "At Pro Wildlife Removal, we specialize in providing expert and humane wildlife removal in Central Florida. With over 15 years of experience, we’ve assisted Central Florida homeowners and businesses in resolving even very challenging animal intrusions. Whether it’s raccoons invading your attic or snakes in your garden, our team offers safe, effective, and long-lasting solutions. Restore peace of mind and protect your property today—contact us for a free wildlife inspection!",
+        "text": "At Pro Wildlife Removal, we specialize in providing expert wildlife removal in Central Florida. With over 15 years of experience, we’ve assisted Central Florida homeowners and businesses in resolving even very challenging animal intrusions. Whether it’s raccoons invading your attic or snakes in your garden, our team offers safe, effective, and long-lasting solutions. Restore peace of mind and protect your property today—contact us for a free wildlife inspection!",
         "marks": []
        }
       ],

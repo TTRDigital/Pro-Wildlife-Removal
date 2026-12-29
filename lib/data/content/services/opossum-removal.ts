@@ -27,7 +27,7 @@ export const opossumRemoval: Service = {
     eyebrow: "OPOSSUM REMOVAL",
     heading: "Opossum Removal in Central Florida",
     highlight: "Opossum Removal",
-    text: p("An opossum (possum) living under the house, in the crawl space or in the attic? We remove it humanely, young included, and close the way in."),
+    text: p("An opossum (possum) living under the house, in the crawl space or in the attic? We remove it, young included, and close the way in."),
     image: images.opossumRemoval4,
     badges: ["Under houses, decks and sheds", "Openings closed with mesh"],
   },
@@ -223,7 +223,7 @@ export const opossumRemoval: Service = {
   seo: {
     title: "Opossum Removal in Central Florida | Pro Wildlife Removal",
     description:
-      "Opossum under the house, deck or in the attic? Humane removal with mother and young together and openings sealed, across Central Florida. (844) 264-6254.",
+      "Opossum under the house, deck or in the attic? We remove mother and young together and seal the openings, all across Central Florida. Call (844) 264-6254.",
   },
   sources: [
     { title: "FWC: Living with Opossums (only marsupial; mostly nocturnal, daytime activity normal; hiss, drool, growl, play dead with foul smell; don't pick up; scavengers, partly immune to snake venom, eat ticks; secure trash, pet food, seed, fruit, chickens; close access points, wire mesh, motion sprinkler; EPM in horses; 68A-9.010 nuisance take; 24-hour checks; release on site or 40+ acres same county with written permission, or humanely kill; steel trap permit; Gun and Light at Night Permit; removing one doesn't stop others)", url: FLYER },

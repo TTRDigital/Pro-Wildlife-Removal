@@ -265,7 +265,7 @@ export const raccoonRemoval: Service = {
   seo: {
     title: "Raccoon Removal in Central Florida | Pro Wildlife Removal",
     description:
-      "Raccoon in the attic or soffit? Humane removal with mother and young kept together, plus every entry sealed, anywhere in Central Florida. (844) 264-6254.",
+      "Raccoon in the attic or soffit? We remove mother and young together and seal every opening they used, anywhere in Central Florida. Call (844) 264-6254.",
   },
   sources: [
     { title: "UF/IFAS EDIS WEC-34 (UW033): Northern Raccoon (births in Florida generally March and April; litters 3-4, up to 7; dens in attics, crawl spaces, under mobile homes and decks; open chimneys are common entry points; fewer than 1 in 200 wild raccoons exposed to rabies)", url: "https://ask.ifas.ufl.edu/publication/UW033" },
