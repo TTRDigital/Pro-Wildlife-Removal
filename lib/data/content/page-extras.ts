@@ -113,7 +113,7 @@ export const pageExtras: Record<string, Extra> = {
           ),
           faq(
             "Can I send a message instead of calling?",
-            "Calling is the fastest way: (844) 264-6254, any time, day or night. Tell us your town and what you've noticed. For how a visit goes, see [how we work](/how-we-work/).",
+            "Not at the moment. We take every request by phone, so we can ask the right questions and book your inspection on the same call. Call (844) 264-6254 and tell us your town and what you've noticed. For how a visit goes, see [how we work](/how-we-work/).",
           ),
         ],
       },
