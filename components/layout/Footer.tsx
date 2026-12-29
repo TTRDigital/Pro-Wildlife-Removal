@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { AnimatedLogo } from "@/components/ui/AnimatedLogo";
 import { Mail, Phone } from "lucide-react";
 import type { Service, SiteSettings } from "@/lib/types";

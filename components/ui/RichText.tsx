@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { PortableText, type PortableTextComponents } from "@portabletext/react";
 import type { Rich, RichImage, RichTable } from "@/lib/types";
 import { slugify } from "@/lib/text";

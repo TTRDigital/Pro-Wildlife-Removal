@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { getSiteSettings } from "@/lib/content";
 import { Button } from "@/components/ui/Button";
 
