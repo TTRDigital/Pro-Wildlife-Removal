@@ -1,5 +1,24 @@
 @import "tailwindcss";
 
+/* Fallback faces for the web fonts (TTR-6051, lib/fonts.ts): the overrides next/font computes for Arial, which
+   Liberation Sans and Arimo match exactly, so text keeps its line breaks when the web font swaps in. */
+@font-face {
+  font-family: "Open Sans Fallback";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"), local("Arimo");
+  ascent-override: 101.65%;
+  descent-override: 27.86%;
+  line-gap-override: 0%;
+  size-adjust: 105.15%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"), local("Arimo");
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
 /* ==========================================================================
    Pro Wildlife Removal design tokens
    Taken from the bat-removal page (the client's new design): navy #0E2A47,
