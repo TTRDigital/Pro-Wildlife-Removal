@@ -1,6 +1,6 @@
 import type { Cta, Hero, PageContent, SiteSettings } from "@/lib/types";
-import { getAddition, getLocations, getPosts, getServices, getTestimonials } from "@/lib/content";
-import { withAddition } from "@/lib/page-addition";
+import { getLocations, getPageAddition, getPosts, getServices, getTestimonials } from "@/lib/content";
+import { applyAddition, type PageAdditionDoc } from "@/lib/page-addition";
 import { callCtas } from "@/lib/cta";
 import { customSchema, webPageSchema } from "@/lib/schema";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
@@ -44,6 +44,7 @@ export async function PageView({
   primary,
   closing = true,
   map,
+  addition,
 }: {
   page: PageContent;
   settings: SiteSettings;
@@ -53,9 +54,11 @@ export async function PageView({
   closing?: boolean;
   /** A county or city page: its map, just before the closing band (Kia). */
   map?: MapPlace;
+  /** Only the preview-only page (app/(site)/addition-preview) passes one; every other page reads its own by path. */
+  addition?: PageAdditionDoc | null;
 }) {
-  // A published page addition from TTR OS for this address (TTR-5655): its H1, opening sentence and sections. None: unchanged.
-  page = withAddition(page, await getAddition(path));
+  // An approved TTR OS change to this page (TTR-4331, lib/page-addition.ts): none until one is published.
+  page = applyAddition(page, addition === undefined ? await getPageAddition(path) : addition);
   // Every page uses the new design now (Kia, Oct 26); the old ones stay only as code until they are removed.
   const design = "new" as PageContent["design"];
   const topic = pageAnimal(path);

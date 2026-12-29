@@ -28,7 +28,6 @@ export const structure: StructureResolver = (S) =>
               singleton(S, "termsPage", "Terms of service", Scale),
               singleton(S, "sitemapPage", "Sitemap", FileText),
               S.listItem().title("Other pages (one address)").icon(File).child(S.documentTypeList("page").title("Other pages")),
-              S.listItem().title("Page additions (TTR OS)").icon(File).child(S.documentTypeList("pageAddition").title("Page additions")),
             ]),
         ),
       S.listItem()
@@ -51,4 +50,5 @@ export const structure: StructureResolver = (S) =>
       S.divider(),
       S.listItem().title("Reviews").icon(MessageSquareQuote).child(S.documentTypeList("testimonial").title("Reviews").defaultOrdering([{ field: "order", direction: "asc" }])),
       S.listItem().title("FAQs").icon(CircleHelp).child(S.documentTypeList("faq").title("FAQs")),
+      S.listItem().title("Page additions (TTR OS)").icon(FileText).child(S.documentTypeList("pageAddition").title("Page additions (TTR OS)").defaultOrdering([{ field: "path", direction: "asc" }])),
     ]);
