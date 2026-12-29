@@ -13,6 +13,7 @@ import { fallbackPosts } from "@/lib/data/posts";
 import { existingPlacePages, fallbackServicePlaces } from "@/lib/data/service-places";
 import { fallbackTestimonials } from "@/lib/data/testimonials";
 import { isEngineId, withBodyPhotos } from "@/lib/content-page";
+import { cleanAddition, normPath, type PageAddition } from "@/lib/page-addition";
 import type { Img, Location, PageContent, PlacePage, Post, Rich, Service, ServicePlace, SiteSettings, Testimonial } from "@/lib/types";
 
 /* ==========================================================================
@@ -229,4 +230,19 @@ export const getPosts = cache(async (): Promise<Post[]> => {
 
 export async function getPost(slug: string) {
   return (await getPosts()).find((p) => p.slug === slug) ?? null;
+}
+
+/**
+ * Additions to built-in pages (type "pageAddition", written by TTR OS after Kia approves a page change; TTR-5655). There is no
+ * built-in copy: with none, or with Sanity unreachable, every page renders exactly as before. Published only for visitors;
+ * a signed TTR OS preview reads the drafts (lib/sanity/fetch.ts).
+ */
+export const getAdditions = cache(async (): Promise<PageAddition[]> => {
+  const cms = await sanityFetch<unknown[]>(`*[_type == "pageAddition"] | order(_updatedAt desc){ path, h1, firstSentence, leadSentence, "sections": sections[]{ _key, heading, "body": body${RICH}, bullets } }`, {}, ["pageAddition"]);
+  return (cms ?? []).map(cleanAddition).filter((a): a is PageAddition => !!a);
+});
+/** The newest addition for a page's address, or null. */
+export async function getAddition(path: string): Promise<PageAddition | null> {
+  const p = normPath(path);
+  return (await getAdditions()).find((a) => a.path === p) ?? null;
 }

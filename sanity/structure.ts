@@ -28,6 +28,7 @@ export const structure: StructureResolver = (S) =>
               singleton(S, "termsPage", "Terms of service", Scale),
               singleton(S, "sitemapPage", "Sitemap", FileText),
               S.listItem().title("Other pages (one address)").icon(File).child(S.documentTypeList("page").title("Other pages")),
+              S.listItem().title("Page additions (TTR OS)").icon(File).child(S.documentTypeList("pageAddition").title("Page additions")),
             ]),
         ),
       S.listItem()
