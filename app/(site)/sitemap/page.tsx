@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { getLocations, getPage, getPosts, getServices } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { customSchema, webPageSchema } from "@/lib/schema";

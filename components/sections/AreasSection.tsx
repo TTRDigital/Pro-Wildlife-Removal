@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { MapPin } from "lucide-react";
 import type { AreasSection as Areas } from "@/lib/types";
 import { AreaMap, CityMarquee } from "@/components/lazy";
