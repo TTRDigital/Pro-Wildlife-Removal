@@ -97,7 +97,7 @@ export const pageExtras: Record<string, Extra> = {
         items: [
           faq(
             "How soon can someone come out?",
-            "Same-day appointments are often available across our [service area](/service-areas/). Call (844) 264-6254.",
+            "Same-day appointments are often available across our [service area](/service-areas/). We take calls 24 hours a day at (844) 264-6254.",
           ),
           faq(
             "What should I tell you when I call?",
