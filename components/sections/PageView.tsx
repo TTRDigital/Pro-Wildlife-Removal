@@ -1,5 +1,6 @@
 import type { Cta, Hero, PageContent, SiteSettings } from "@/lib/types";
-import { getLocations, getPosts, getServices, getTestimonials } from "@/lib/content";
+import { getAddition, getLocations, getPosts, getServices, getTestimonials } from "@/lib/content";
+import { withAddition } from "@/lib/page-addition";
 import { callCtas } from "@/lib/cta";
 import { customSchema, webPageSchema } from "@/lib/schema";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
@@ -53,6 +54,8 @@ export async function PageView({
   /** A county or city page: its map, just before the closing band (Kia). */
   map?: MapPlace;
 }) {
+  // A published page addition from TTR OS for this address (TTR-5655): its H1, opening sentence and sections. None: unchanged.
+  page = withAddition(page, await getAddition(path));
   // Every page uses the new design now (Kia, Oct 26); the old ones stay only as code until they are removed.
   const design = "new" as PageContent["design"];
   const topic = pageAnimal(path);
