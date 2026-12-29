@@ -1034,6 +1034,17 @@ a:focus-visible .logo-live .logo-lid {
     transform: scale(1.1) translate3d(-1.5%, -1%, 0);
   }
 }
+
+/* Speed (TTR-5655): the looping decorations wait, paused on their first frame, until the page has loaded
+   (lib/reveal-script.ts sets <html data-live> on window load, when the browser is idle). Until then the browser
+   doesn't redraw them every frame while it is still loading and drawing the page. The page looks the same. */
+html:not([data-live]) :is(.live-dot, .call-shine, .step-track, .marquee-row, .map-glow, .map-ping, .phone-ring, .tag-nudge, .tile-fade, .icon-bob, .logo-lid, .logo-glance, .logo-bat-fly, .logo-bat-fly-2, .logo-bat-fly-3, .bat-wing-r, .bat-wing-l, .logo-live, .logo-smoke),
+html:not([data-live]) :is(.live-dot, .call-shine, .step-track)::before,
+html:not([data-live]) :is(.live-dot, .call-pulse, .step-track)::after,
+html:not([data-live]) :is(.photo-live, .hero-pan, .photo-look, .post-shot) img {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .live-dot::after,
   .call-pulse::after,
