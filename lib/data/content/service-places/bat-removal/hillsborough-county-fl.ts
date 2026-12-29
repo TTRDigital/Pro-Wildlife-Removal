@@ -1,3 +1,4 @@
+import { BONNETED_BAT } from "../../notes.ts";
 import { faq, p } from "../../pt.ts";
 import { servicePlacePage } from "../build.ts";
 
@@ -23,7 +24,7 @@ export const batRemovalHillsboroughCounty = servicePlacePage({
   heroText: "Bats under the tiles or behind a soffit in Brandon, Riverview, Plant City or anywhere else in Hillsborough County? We find their way in, let them fly out when the law allows and close up behind them. Call (844) 264-6254.",
   answerHeading: "Who removes bats from homes in Hillsborough County?",
   answer:
-    "The City of Tampa's listing for Hillsborough County Animal Services says wildlife on private property needs private removal services. For bats, Pro Wildlife Removal finds every gap they use, fits one-way exits outside FWC's April 16 to August 14 maternity season, then seals the openings once the bats are gone. Call (844) 264-6254.",
+    `The City of Tampa's listing for Hillsborough County Animal Services says wildlife on private property needs private removal services. For bats, Pro Wildlife Removal finds every gap they use, fits one-way exits outside FWC's April 16 to August 14 maternity season, then seals the openings once the bats are gone. ${BONNETED_BAT} Call (844) 264-6254.`,
   points: ["Call (844) 264-6254", "County: private property is yours", "Four rabid bats in the 2025 table"],
   localHeading: "Rabid bat records and cases in Hillsborough County",
   localIntro: "These facts about bats in Hillsborough come from the state health department, DOH-Hillsborough and news reports of local rabid bat cases, labeled as news.",
@@ -53,7 +54,7 @@ export const batRemovalHillsboroughCounty = servicePlacePage({
     ),
     faq(
       "Can bats be removed from a Hillsborough home in summer?",
-      "Exclusion isn't allowed during FWC's maternity season, April 16 through August 14, without an FWC permit. After it ends, one-way devices go up for at least four nights with lows forecast at 50°F or above.",
+      `Exclusion isn't allowed during FWC's maternity season, April 16 through August 14, without an FWC permit. After it ends, one-way devices go up for at least four nights with lows forecast at 50°F or above. ${BONNETED_BAT}`,
     ),
     faq(
       "Has Hillsborough County had rabid bats lately?",
@@ -90,6 +91,7 @@ export const batRemovalHillsboroughCounty = servicePlacePage({
     { title: "News, Tampa Bay 28 (ABC Action News), March 2018: Person exposed to rabid bat in Hillsborough County (1300 block of N. Westshore Blvd; in the grass on its back; one person exposed)", url: "https://www.tampabay28.com/news/region-hillsborough/person-exposed-to-rabid-bat-in-hillsborough-co" },
     { title: "FWC news release, April 6, 2026 (maternity season April 16 to Aug 14; exclusion devices at least four nights, lows forecast 50°F or above)", url: "https://myfwc.com/news/all-news/bat-maternity-0426/" },
     { title: "FWC: Bats in buildings (no exclusion during maternity season without a permit)", url: "https://myfwc.com/conservation/you-conserve/wildlife/bats/bats-in-buildings/" },
+    { title: "UF/IFAS EDIS UW548: Has Your House Gone Batty? Facts about Bats (bonneted bat can't be excluded or removed at any time of year)", url: "https://ask.ifas.ufl.edu/publication/UW548" },
   ],
   clientQuestions: ["A real Google review from a Hillsborough County bat job (TTR-723), and real Hillsborough bat job photos."],
 });

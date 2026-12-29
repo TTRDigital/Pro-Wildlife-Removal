@@ -1,3 +1,4 @@
+import { BONNETED_BAT } from "../../notes.ts";
 import { faq, p } from "../../pt.ts";
 import { servicePlacePage } from "../build.ts";
 
@@ -23,7 +24,7 @@ export const batRemovalPolkCounty = servicePlacePage({
   heroText: "Bats roosting in a Polk County roofline, attic or soffit? We find every gap they use, let them fly out through one-way devices when the law allows, and seal the house behind them. Call (844) 264-6254.",
   answerHeading: "Who removes bats from a house in Polk County?",
   answer:
-    "Bats in a Polk County home need a private wildlife company: the Sheriff's Office says Animal Control doesn't take nuisance wildlife calls. Pro Wildlife Removal finds where bats enter, fits one-way exclusion devices outside FWC's April 16 to August 14 maternity season, then seals the gaps. Call (844) 264-6254.",
+    `Bats in a Polk County home need a private wildlife company: the Sheriff's Office says Animal Control doesn't take nuisance wildlife calls. Pro Wildlife Removal finds where bats enter, fits one-way exclusion devices outside FWC's April 16 to August 14 maternity season, then seals the gaps. ${BONNETED_BAT} Call (844) 264-6254.`,
   points: ["Call (844) 264-6254", "Rabid bats in Lakeland and Lake Wales", "No exclusions Apr 16 to Aug 14 without a permit"],
   localHeading: "Polk's rabid bats, from Lake Wales to Lakeland",
   localIntro: "These facts about bats in Polk come from the state health department, the Sheriff's Office and FWC.",
@@ -53,7 +54,7 @@ export const batRemovalPolkCounty = servicePlacePage({
     ),
     faq(
       "Can bats be removed from a Polk County home in summer?",
-      "Not by exclusion. FWC's maternity season runs April 16 through August 14, and exclusion isn't allowed during it without an FWC permit. Outside it, one-way devices must stay up at least four nights with lows forecast at 50°F or warmer.",
+      `Not by exclusion. FWC's maternity season runs April 16 through August 14, and exclusion isn't allowed during it without an FWC permit. Outside it, one-way devices must stay up at least four nights with lows forecast at 50°F or warmer. ${BONNETED_BAT}`,
     ),
     faq(
       "Did Polk County have rabid bats in 2026?",
@@ -96,6 +97,7 @@ export const batRemovalPolkCounty = servicePlacePage({
     { title: "FWC: Bats in buildings (bat house not a substitute for exclusion; never handle a bat with bare hands)", url: FWC_BUILDINGS },
     { title: "UF/IFAS EDIS WEC246 (UW290): Effective bat houses for Florida (put houses up several weeks before an eviction)", url: "https://ask.ifas.ufl.edu/uw290" },
     { title: "UF/IFAS Gardening Solutions: Bat houses (12 to 15 feet up, south or southeast side of a freestanding pole)", url: "https://gardeningsolutions.ifas.ufl.edu/design/gardening-with-wildlife/bat-houses/" },
+    { title: "UF/IFAS EDIS UW548: Has Your House Gone Batty? Facts about Bats (bonneted bat can't be excluded or removed at any time of year)", url: "https://ask.ifas.ufl.edu/publication/UW548" },
   ],
   clientQuestions: ["A real Google review from a Polk County bat job (TTR-723), and real Polk bat job photos."],
 });

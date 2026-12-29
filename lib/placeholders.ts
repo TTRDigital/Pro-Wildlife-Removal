@@ -1,3 +1,5 @@
+import { withoutWriterNotes } from "./writer-notes.ts";
+
 /**
  * Placeholders look like [PLACEHOLDER: license number]. Any field that still
  * contains one is hidden on the site, so the live site only shows real
@@ -18,13 +20,15 @@ const GONE = Symbol("placeholder");
 /**
  * Page content with every placeholder taken out (unless previewing placeholders):
  * a Portable Text block or a list string that contains one is dropped, a plain
- * string field becomes undefined, and an FAQ item left with no answer is dropped.
+ * string field becomes undefined, and an FAQ item left with no answer or a card
+ * left with no text is dropped.
  * Writers mark open questions inline as [PLACEHOLDER: ask the client: ...], so
  * this keeps them off the live site and out of the FAQ schema.
+ * Other notes that writers left in the text go too (lib/writer-notes.ts).
  */
 export function hidePlaceholders<T>(value: T): T {
   if (showPlaceholders) return value;
-  const out = strip(value);
+  const out = strip(withoutWriterNotes(value));
   return (out === GONE ? undefined : out) as T;
 }
 
@@ -40,5 +44,6 @@ function strip(v: unknown): unknown {
     res[k] = s === GONE ? undefined : s;
   }
   if ("question" in res && Array.isArray(res.answer) && res.answer.length === 0) return GONE;
+  if ("title" in res && Array.isArray(res.text) && res.text.length === 0 && Array.isArray(o.text) && o.text.length > 0) return GONE;
   return res;
 }
