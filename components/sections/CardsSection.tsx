@@ -1,5 +1,5 @@
 import Link from "@/components/ui/Link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/ui/lucide";
 import type { Card, CardsSection as Cards } from "@/lib/types";
 import { Icon } from "@/components/ui/Icon";
 import type { IconName } from "@/lib/icons";

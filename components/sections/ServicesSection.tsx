@@ -1,5 +1,5 @@
 import Link from "@/components/ui/Link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/ui/lucide";
 import type { Img, Service, ServicesSection as Svc } from "@/lib/types";
 import { Photo } from "@/components/ui/Photo";
 import { LoopVideo } from "@/components/ui/LoopVideo";

@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { Check, ChevronDown, UserRound } from "lucide-react";
+import { Check, ChevronDown, UserRound } from "@/components/ui/lucide";
 import type { CustomPage } from "@/lib/content";
 import { getServices } from "@/lib/content";
 import { imgKey, type Img, type SiteSettings, type Tone } from "@/lib/types";

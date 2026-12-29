@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { CalendarDays, Check, ChevronDown, Tag, UserRound } from "lucide-react";
+import { CalendarDays, Check, ChevronDown, Tag, UserRound } from "@/components/ui/lucide";
 import { getPageAddition, getPost, getPosts, getServices, getSiteSettings } from "@/lib/content";
 import { applyAdditionToPost } from "@/lib/page-addition";
 import { relatedLinks } from "@/lib/post-links";

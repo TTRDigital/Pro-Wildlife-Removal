@@ -1,4 +1,4 @@
-import { Phone } from "lucide-react";
+import { Phone } from "@/components/ui/lucide";
 import { chatWidgetId } from "@/lib/chat";
 
 /** Call bar fixed to the bottom on phones, on every page: "Free Inspection, Call Now" beside a big orange call button (as on the client-approved landing pages). Leaves room for the chat bubble when the chat is on. */
