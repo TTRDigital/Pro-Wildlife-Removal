@@ -1,60 +1,97 @@
-// TTR-5655: TTR OS carries its approved page fixes on the built-in pages through a page addition (Alpha's contract).
+// TTR-4331: page additions render inside the site's own templates, and change nothing until one is published.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cleanAddition, normPath, withAddition } from "../lib/page-addition.ts";
-import type { PageContent } from "../lib/types.ts";
+import { applyAddition, applyAdditionToPost, closingStart, hasAddition, mapSections, replaceAcrossSpans, type PageAdditionDoc } from "../lib/page-addition.ts";
+import { emptyAddition, fixtureAddition } from "../lib/page-addition-fixture.ts";
+import { fallbackPages } from "../lib/data/pages.ts";
+import { fallbackServices } from "../lib/data/services.ts";
+import { fallbackLocations } from "../lib/data/locations.ts";
+import { fallbackPosts } from "../lib/data/posts.ts";
+import type { PageContent, Post, Rich } from "../lib/types.ts";
 
-const span = (text: string, marks: string[] = []) => ({ _type: "span", _key: `s${text.length}`, text, marks });
-const block = (key: string, ...children: ReturnType<typeof span>[]) => ({ _type: "block", _key: key, style: "normal", markDefs: [], children });
-const page = (): PageContent => ({
-  hero: { heading: "Bat Removal in Tampa", highlight: "Tampa", text: [block("h1", span("We remove bats safely."))] as never },
-  sections: [
-    { _type: "answerSection", _key: "a", heading: "How it works", text: [block("a1", span("Bats leave through one-way doors. "), span("Then we seal.", ["strong"]))] as never },
-    { _type: "proseSection", _key: "p", heading: "Signs", body: [block("p1", span("Droppings by the eaves."))] as never },
-    { _type: "faqSection", _key: "f", items: [] },
-    { _type: "ctaSection", _key: "c" },
-  ],
-  seo: { title: "Bat Removal Tampa", description: "Bat removal in Tampa." },
-} as unknown as PageContent);
-const text = (rich: unknown) => (rich as { children: { text: string }[] }[]).map((b) => b.children.map((c) => c.text).join("")).join("|");
+const all: [string, PageContent][] = [
+  ...Object.entries(fallbackPages as Record<string, PageContent>),
+  ...fallbackServices.map((s) => [`/services/${s.slug}/`, s] as [string, PageContent]),
+  ...fallbackLocations.map((l) => [`/${l.path}/`, l] as [string, PageContent]),
+];
+const plain = (r: Rich | undefined) => JSON.stringify(r ?? []).match(/"text":"((?:[^"\\]|\\.)*)"/g)?.map((m) => JSON.parse(m.slice(7))).join("") ?? "";
+const raccoon = fallbackServices.find((s) => s.slug === "raccoon-removal")!;
 
-test("addresses are matched with or without slashes", () => {
-  assert.equal(normPath("services/bat-removal/tampa-fl"), "/services/bat-removal/tampa-fl/");
-  assert.equal(normPath("/"), "/");
-  assert.equal(normPath(""), "");
+test("no addition, or one with nothing approved in it, changes nothing on any page or post", () => {
+  assert.equal(hasAddition(emptyAddition), false);
+  assert.equal(hasAddition(null), false);
+  for (const [key, page] of all) {
+    assert.equal(applyAddition(page, null), page, key);
+    assert.equal(applyAddition(page, emptyAddition), page, key);
+  }
+  for (const post of fallbackPosts) assert.equal(applyAdditionToPost(post, emptyAddition), post, post.slug);
 });
 
-test("no addition, or one that changes nothing: the page is exactly as it was", () => {
-  const p = page();
-  assert.equal(withAddition(p, null), p);
-  assert.equal(cleanAddition({ path: "/x/" }), null);
-  assert.equal(cleanAddition({ path: "/x/", firstSentence: { from: "a" } }), null, "a sentence change needs both from and to");
+test("the test addition on the raccoon page: H1, one sentence, sections before the closing ones", () => {
+  const page = applyAddition(raccoon, fixtureAddition);
+  assert.equal(page.hero.heading, "Raccoon Removal in Tampa Bay and Central Florida");
+  assert.equal(page.hero.highlight, undefined);
+  assert.match(plain(page.hero.text), /We remove the raccoons humanely, babies included/);
+  assert.doesNotMatch(plain(page.hero.text), /We get the raccoons out/);
+  const added = page.sections.filter((s) => s._key.startsWith("add-"));
+  assert.deepEqual(added.map((s) => s._type), ["proseSection", "cardsSection"]);
+  const at = page.sections.indexOf(added[0]);
+  assert.equal(at, closingStart(raccoon.sections), "before the closing questions and call to action");
+  assert.deepEqual(page.sections.slice(at + added.length).map((s) => s._type), raccoon.sections.slice(at).map((s) => s._type));
+  assert.deepEqual(page.sections.filter((s) => !s._key.startsWith("add-")), raccoon.sections, "the page's own sections unchanged");
+  assert.ok(added.every((s) => "tone" in s && (s.tone === "white" || s.tone === "tint")));
 });
 
-test("the H1 is replaced; the blue words stay only when the new heading has them; SEO fields are never touched", () => {
-  const p = withAddition(page(), cleanAddition({ path: "/services/bat-removal/tampa-fl/", h1: "Bat Removal Tampa FL" }));
-  assert.equal(p.hero.heading, "Bat Removal Tampa FL");
-  assert.equal(p.hero.highlight, "Tampa");
-  assert.equal(withAddition(page(), cleanAddition({ path: "/x/", h1: "Safe Bat Exclusion" })).hero.highlight, undefined);
-  assert.deepEqual(p.seo, page().seo);
+test("first sentence: across bold and link spans; a stale one changes nothing", () => {
+  const kids = [
+    { _type: "span", _key: "a", text: "We remove ", marks: [] },
+    { _type: "span", _key: "b", text: "raccoons", marks: ["strong"] },
+    { _type: "span", _key: "c", text: " in Tampa.", marks: ["l1"] },
+  ];
+  assert.deepEqual(replaceAcrossSpans(kids, "remove raccoons in", "trap raccoons in")!.map((k) => [k.text, k.marks]), [["We ", []], ["trap raccoons in", []], [" Tampa.", ["l1"]]]);
+  assert.deepEqual(replaceAcrossSpans(kids, "raccoons", "opossums")!.map((k) => k.text), ["We remove ", "opossums", " in Tampa."]);
+  for (const [key, page] of all) {
+    const stale = applyAddition(page, { _id: "a", firstSentence: { from: "words that are on no page at all", to: "X" } });
+    assert.deepEqual(stale.hero, { ...page.hero }, key);
+    assert.deepEqual(stale.sections, page.sections, key);
+  }
 });
 
-test("one opening sentence changed where it is found (marks kept), a lead sentence in front", () => {
-  const a = withAddition(page(), cleanAddition({ path: "/x/", firstSentence: { from: "We remove bats safely.", to: "We remove bats safely in Tampa." } }));
-  assert.equal(text(a.hero.text), "We remove bats safely in Tampa.");
-  const b = withAddition(page(), cleanAddition({ path: "/x/", firstSentence: { from: "one-way doors", to: "one-way exclusion doors" } }));
-  assert.equal(text((b.sections[0] as { text: unknown }).text), "Bats leave through one-way exclusion doors. Then we seal.");
-  assert.deepEqual(((b.sections[0] as { text: { children: { marks: string[] }[] }[] }).text[0].children[1].marks), ["strong"], "the other span keeps its marks");
-  const c = withAddition(page(), cleanAddition({ path: "/x/", firstSentence: { from: "not on the page", to: "x" } }));
-  assert.equal(text(c.hero.text), "We remove bats safely.", "not found: nothing changes");
-  const d = withAddition(page(), cleanAddition({ path: "/x/", leadSentence: "Pro Wildlife Removal handles bats in Tampa." }));
-  assert.equal(text(d.hero.text), "Pro Wildlife Removal handles bats in Tampa. We remove bats safely.");
+test("lead sentence: in front of the opening words, under the H1 or in the first section with words", () => {
+  for (const [key, page] of all) {
+    const out = applyAddition(page, { _id: "a", leadSentence: "A new first sentence." });
+    const where = [out.hero.text, ...out.sections.flatMap((s) => ["intro", "text", "body"].map((f) => (s as unknown as Record<string, Rich>)[f]))];
+    // The blog list and the HTML sitemap have no opening words: nothing changes there.
+    const none = key === "blog" || key === "sitemap";
+    assert.equal(where.filter((r) => plain(r).includes("A new first sentence. ")).length, none ? 0 : 1, key);
+    if (none) assert.deepEqual(out.sections, page.sections, key);
+  }
 });
 
-test("added sections go before the closing questions and call band, as the site's own prose sections", () => {
-  const p = withAddition(page(), cleanAddition({ path: "/x/", sections: [{ _key: "k1", heading: "Bat season in Tampa", body: [block("b", span("Florida protects bats April 15 to August 15."))], bullets: ["No exclusion in the pup season"] }] }));
-  assert.deepEqual(p.sections.map((s) => s._type), ["answerSection", "proseSection", "proseSection", "faqSection", "ctaSection"]);
-  const added = p.sections[2] as { heading: string; body: unknown };
-  assert.equal(added.heading, "Bat season in Tampa");
-  assert.equal(text(added.body), "Florida protects bats April 15 to August 15.|No exclusion in the pup season");
+test("sections: text, bullets, photo and cards in the site's own section types", () => {
+  const s = mapSections([
+    { heading: "" },
+    { _key: "a", heading: "With a photo", bullets: ["One"], image: { src: "https://cdn.sanity.io/x.jpg", alt: "A raccoon" } },
+    { _key: "b", heading: "Only cards", cards: [{ title: "Card", href: "javascript:alert(1)" }] },
+  ]);
+  assert.deepEqual(s.map((x) => x._type), ["splitSection", "cardsSection"]);
+  assert.equal((s[1] as { cards: { href?: string }[] }).cards[0].href, undefined, "only site or https links");
+});
+
+test("blog post: title is the H1, sections join the text before a closing call", () => {
+  const post: Post = {
+    slug: "x",
+    title: "Old",
+    seo: { title: "t", description: "d" },
+    body: [
+      { _type: "block", _key: "by", style: "normal", markDefs: [], children: [{ _type: "span", _key: "s", text: "By Pro Wildlife", marks: ["em"] }] },
+      { _type: "block", _key: "p", style: "normal", markDefs: [], children: [{ _type: "span", _key: "s", text: "Opening.", marks: [] }] },
+      { _type: "block", _key: "h", style: "h2", markDefs: [], children: [{ _type: "span", _key: "s", text: "Need help?", marks: [] }] },
+      { _type: "block", _key: "c", style: "normal", markDefs: [], children: [{ _type: "span", _key: "s", text: "Call us for a free inspection.", marks: [] }] },
+    ] as unknown as Rich,
+  };
+  const out = applyAdditionToPost(post, { _id: "a", h1: "New", leadSentence: "Lead.", sections: [{ heading: "Added", bullets: ["x"] }] } as PageAdditionDoc);
+  assert.equal(out.title, "New");
+  const texts = (out.body as unknown as { children?: { text: string }[] }[]).map((b) => (b.children ?? []).map((c) => c.text).join(""));
+  assert.deepEqual(texts, ["By Pro Wildlife", "Lead. Opening.", "Added", "x", "Need help?", "Call us for a free inspection."]);
 });
