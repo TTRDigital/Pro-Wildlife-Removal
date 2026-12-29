@@ -6,6 +6,7 @@ import { hidePlaceholders } from "@/lib/placeholders";
 import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages, type PageKey } from "@/lib/data/pages";
 import { fallbackServices } from "@/lib/data/services";
+import { withKeepOpenNote } from "@/lib/keep-open";
 import { movedServices } from "@/lib/service-urls";
 import { areaPath, foldedAreas, relinkAreas } from "@/lib/location-urls";
 import { fallbackLocations } from "@/lib/data/locations";
@@ -174,7 +175,7 @@ export const getServices = cache(async (): Promise<Service[]> => {
   );
   const list = mergeList(fallbackServices, cms, (s) => s.slug, (c): Service => ({ slug: c.slug ?? "", title: c.title ?? "", group: "removal", animal: "", order: 99, hero: { heading: c.title ?? "" }, sections: [], seo: { title: c.title ?? "", description: "" } }));
   // One page per animal: retired copies stay out of the site, menus and sitemap (they 301, see next.config.ts).
-  return relink(hidePlaceholders(list.filter((s) => !(s.slug in movedServices)).sort((a, b) => a.order - b.order)));
+  return relink(hidePlaceholders(list.filter((s) => !(s.slug in movedServices)).map(withKeepOpenNote).sort((a, b) => a.order - b.order)));
 });
 
 export async function getService(slug: string) {
@@ -225,7 +226,7 @@ export const getPosts = cache(async (): Promise<Post[]> => {
     ["post"],
   );
   const list = mergeList(fallbackPosts, cms, (p) => p.slug, (c): Post => ({ slug: c.slug ?? "", title: c.title ?? "", body: [], seo: { title: c.title ?? "", description: "" } }));
-  return relink(hidePlaceholders(list.sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""))));
+  return relink(hidePlaceholders(list.map(withKeepOpenNote).sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""))));
 });
 
 export async function getPost(slug: string) {
