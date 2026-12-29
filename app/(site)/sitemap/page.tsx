@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getLocations, getPage, getPosts, getServices } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { customSchema, webPageSchema } from "@/lib/schema";
-import { JsonLd } from "@/components/ui/JsonLd";
+import { JsonLd, PageJsonLd } from "@/components/ui/JsonLd";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { groupLabels } from "@/components/sections/ServicesSection";
 
@@ -47,6 +47,7 @@ export default async function SitemapPage() {
   ];
   return (
     <>
+      <PageJsonLd path={PATH} />
       <JsonLd data={customSchema(page.seo) ?? webPageSchema(PATH, page.seo.title, page.seo.description, [])} />
       <section className="relative overflow-hidden bg-tint">
         <div aria-hidden="true" className="pointer-events-none absolute -top-40 -right-40 h-[520px] w-[520px] rounded-full bg-[radial-gradient(closest-side,rgb(30_155_240/0.18),transparent)]" />

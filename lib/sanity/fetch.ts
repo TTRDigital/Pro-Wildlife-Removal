@@ -1,6 +1,7 @@
 import "server-only";
 
 import { draftMode } from "next/headers";
+import { fillMissingAlt } from "@/lib/seo-overrides";
 import { apiVersion, dataset, projectId } from "@/sanity/env";
 import { SANITY_TAG } from "@/lib/revalidate";
 
@@ -86,7 +87,7 @@ export async function sanityFetch<T>(
       return null;
     }
     const json = (await res.json()) as { result?: T };
-    return json.result == null ? null : (scrubRemovedContacts(json.result) as T);
+    return json.result == null ? null : fillMissingAlt(scrubRemovedContacts(json.result) as T);
   } catch (error) {
     console.warn("[sanity] fetch failed, using fallbacks", error);
     return null;

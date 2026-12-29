@@ -3,7 +3,7 @@ import { getLocations, getPosts, getServices, getTestimonials } from "@/lib/cont
 import { callCtas } from "@/lib/cta";
 import { customSchema, webPageSchema } from "@/lib/schema";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
-import { JsonLd } from "@/components/ui/JsonLd";
+import { JsonLd, PageJsonLd } from "@/components/ui/JsonLd";
 import { ClassicHero, ClassicSections, classicHeroBg, type ClassicData } from "@/components/old/Classic";
 import { RefreshHero, RefreshSections } from "@/components/old/Refresh";
 import { sectionIds, sectionName } from "@/components/old/theme";
@@ -64,7 +64,12 @@ export async function PageView({
     const name = sectionName(s);
     return name ? [{ name, id: ids[i] }] : [];
   });
-  const schema = <JsonLd data={customSchema(page.seo) ?? webPageSchema(path, page.seo.title, page.seo.description, parts)} />;
+  const schema = (
+    <>
+      <PageJsonLd path={path} />
+      <JsonLd data={customSchema(page.seo) ?? webPageSchema(path, page.seo.title, page.seo.description, parts)} />
+    </>
+  );
 
   // With a map: the page's own closing band (its last section, if a call band) comes after the map.
   const last = page.sections.at(-1);

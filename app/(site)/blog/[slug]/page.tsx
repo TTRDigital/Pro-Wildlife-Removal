@@ -6,7 +6,7 @@ import { relatedLinks } from "@/lib/post-links";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, customSchema, webPageSchema } from "@/lib/schema";
 import { formatDate, slugify } from "@/lib/text";
-import { JsonLd } from "@/components/ui/JsonLd";
+import { JsonLd, PageJsonLd } from "@/components/ui/JsonLd";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { RichText } from "@/components/ui/RichText";
 import { Photo } from "@/components/ui/Photo";
@@ -74,6 +74,7 @@ export default async function PostPage(props: PageProps<"/blog/[slug]">) {
   const parts = headings(post).map((name) => ({ name, id: slugify(name) }));
   return (
     <>
+      <PageJsonLd path={path} />
       {customSchema(post.seo) ? (
         <JsonLd data={customSchema(post.seo)!} />
       ) : (
