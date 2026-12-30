@@ -3,7 +3,7 @@
 import Link from "@/components/ui/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, Menu, Phone, X } from "lucide-react";
+import { ChevronDown, Menu, Phone, X } from "@/components/ui/lucide";
 import type { Img } from "@/lib/types";
 import { AnimatedLogo } from "@/components/ui/AnimatedLogo";
 import { afterPaint } from "@/lib/after-paint";

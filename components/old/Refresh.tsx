@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { Phone, Plus, Sparkle } from "lucide-react";
+import { Phone, Plus, Sparkle } from "@/components/ui/lucide";
 import type {
   AreasSection,
   BgKey,

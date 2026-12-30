@@ -1,4 +1,4 @@
-import { BadgeCheck, Bug, Clock, Leaf, MapPin, Phone, Search, ShieldCheck, SprayCan, Star, Users, Wrench, type LucideIcon } from "lucide-react";
+import { BadgeCheck, Bug, Clock, Leaf, MapPin, Phone, Search, ShieldCheck, SprayCan, Star, Users, Wrench, type LucideIcon } from "@/components/ui/lucide";
 import type { IconName } from "@/lib/icons";
 
 /* Line icons from the bat-removal page (24px grid, 2px stroke). */

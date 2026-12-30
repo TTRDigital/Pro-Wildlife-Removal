@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ChevronUp } from "lucide-react";
+import { ChevronUp } from "@/components/ui/lucide";
 import { chatWidgetId } from "@/lib/chat";
 import { afterPaint } from "@/lib/after-paint";
 

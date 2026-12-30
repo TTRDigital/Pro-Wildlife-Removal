@@ -1,4 +1,4 @@
-import { HelpCircle } from "lucide-react";
+import { HelpCircle } from "@/components/ui/lucide";
 import type { AnswerSection as Answer } from "@/lib/types";
 import type { IconName } from "@/lib/icons";
 import { images } from "@/lib/data/images";

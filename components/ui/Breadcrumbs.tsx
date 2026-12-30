@@ -1,5 +1,5 @@
 import Link from "@/components/ui/Link";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight } from "@/components/ui/lucide";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { absoluteUrl } from "@/lib/site";
 
