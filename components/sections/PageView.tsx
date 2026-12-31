@@ -1,9 +1,10 @@
 import type { Cta, Hero, PageContent, SiteSettings } from "@/lib/types";
-import { getLocations, getPosts, getServices, getTestimonials } from "@/lib/content";
+import { getLocations, getPageAddition, getPosts, getServices, getTestimonials } from "@/lib/content";
+import { applyAddition, type PageAdditionDoc } from "@/lib/page-addition";
 import { callCtas } from "@/lib/cta";
 import { customSchema, webPageSchema } from "@/lib/schema";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
-import { JsonLd } from "@/components/ui/JsonLd";
+import { JsonLd, PageJsonLd } from "@/components/ui/JsonLd";
 import { ClassicHero, ClassicSections, classicHeroBg, type ClassicData } from "@/components/old/Classic";
 import { RefreshHero, RefreshSections } from "@/components/old/Refresh";
 import { sectionIds, sectionName } from "@/components/old/theme";
@@ -43,6 +44,7 @@ export async function PageView({
   primary,
   closing = true,
   map,
+  addition,
 }: {
   page: PageContent;
   settings: SiteSettings;
@@ -52,7 +54,11 @@ export async function PageView({
   closing?: boolean;
   /** A county or city page: its map, just before the closing band (Kia). */
   map?: MapPlace;
+  /** Only the preview-only page (app/(site)/addition-preview) passes one; every other page reads its own by path. */
+  addition?: PageAdditionDoc | null;
 }) {
+  // An approved TTR OS change to this page (TTR-4331, lib/page-addition.ts): none until one is published.
+  page = applyAddition(page, addition === undefined ? await getPageAddition(path) : addition);
   // Every page uses the new design now (Kia, Oct 26); the old ones stay only as code until they are removed.
   const design = "new" as PageContent["design"];
   const topic = pageAnimal(path);
@@ -64,7 +70,12 @@ export async function PageView({
     const name = sectionName(s);
     return name ? [{ name, id: ids[i] }] : [];
   });
-  const schema = <JsonLd data={customSchema(page.seo) ?? webPageSchema(path, page.seo.title, page.seo.description, parts)} />;
+  const schema = (
+    <>
+      <PageJsonLd path={path} />
+      <JsonLd data={customSchema(page.seo) ?? webPageSchema(path, page.seo.title, page.seo.description, parts)} />
+    </>
+  );
 
   // With a map: the page's own closing band (its last section, if a call band) comes after the map.
   const last = page.sections.at(-1);

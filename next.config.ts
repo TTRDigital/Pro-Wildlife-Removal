@@ -111,7 +111,9 @@ function cityTarget(source: string, fallback: string) {
 
 const nextConfig: NextConfig = {
   // app/global-not-found.tsx serves unmatched URLs, so the 404 page's header and footer aren't embedded in every page (TTR-2516).
-  experimental: { globalNotFound: true },
+  // inlineCss (TTR-5655): the site's CSS (about 23 KB) goes in the page instead of two files that hold up the first paint
+  // (PageSpeed render-blocking on the blog and town pages). Same styles.
+  experimental: { globalNotFound: true, inlineCss: true },
   // /about-us/ with the slash, like the old WordPress URLs.
   trailingSlash: true,
   // The temporary /api/seed route reads the original photos from public/images.
@@ -151,6 +153,8 @@ const nextConfig: NextConfig = {
       { source: "/((?!cms).*)", headers: [{ key: "Content-Security-Policy", value: csp }] },
       { source: "/_img/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=2592000" }] },
       { source: "/images/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=2592000" }] },
+      // The icon sprite (scripts/build-icon-sprite.mjs) is asked for with its content hash in the query, so a new set is a new URL.
+      { source: "/icons.svg", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       // Sanity image URLs name the file by its content hash and the size in the query, so they never change:
       // browsers keep them a year, and Vercel's CDN keeps its copy instead of asking Sanity each time.
       {

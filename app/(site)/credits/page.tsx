@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getSiteSettings } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { PageJsonLd } from "@/components/ui/JsonLd";
 import { CtaSection } from "@/components/sections/CtaSection";
 import { clipCredits, soundCredits, type ClipCredit } from "@/lib/data/credits";
 
@@ -23,6 +24,7 @@ export default async function Credits() {
   const settings = await getSiteSettings();
   return (
     <>
+      <PageJsonLd path={PATH} />
       <section className="bg-tint pt-6 pb-10 md:pb-12">
         <div className="wrap">
           <Breadcrumbs

@@ -1,6 +1,6 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
-import { Phone } from "lucide-react";
+import { Phone } from "@/components/ui/lucide";
 
 type Variant = "primary" | "outline" | "light" | "outline-light";
 

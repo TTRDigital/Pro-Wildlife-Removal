@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { useState } from "react";
 import type { AreasSection } from "@/lib/types";
 import { floridaCounties, floridaMap } from "@/lib/data/floridaMap";

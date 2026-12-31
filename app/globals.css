@@ -1,5 +1,78 @@
 @import "tailwindcss";
 
+/* Fallback faces for the web fonts (TTR-6051, lib/fonts.ts): the overrides next/font computes for Arial, which
+   Liberation Sans and Arimo match exactly, so text keeps its line breaks when the web font swaps in. */
+@font-face {
+  font-family: "Open Sans Fallback";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"), local("Arimo");
+  font-weight: 100 500;
+  ascent-override: 101.65%;
+  descent-override: 27.86%;
+  line-gap-override: 0%;
+  size-adjust: 105.15%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"), local("Arimo");
+  font-weight: 100 500;
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+/* Bold fallbacks (TTR-6051): without them every bold weight showed as fake-bold regular glyphs, which keep the
+   regular width, while Inter and Open Sans get wider as they get bolder. On phones the snake-removal banner's
+   badges then fit on one row in the fallback and took two once Inter loaded, moving the photo below (CLS 0.124).
+   These use Arial Bold (or Liberation Sans Bold / Arimo Bold, same metrics), sized to each weight's average width;
+   ascent and descent are rescaled so line heights stay the same. Nothing changes once the web fonts are in, except a
+   character the web fonts don't have (the "→" in the step rail's swipe hint), which now shows in real Arial Bold instead
+   of Arial thickened by the browser. */
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold");
+  font-weight: 600;
+  ascent-override: 95.17%;
+  descent-override: 23.69%;
+  line-gap-override: 0%;
+  size-adjust: 101.8%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold");
+  font-weight: 700;
+  ascent-override: 94.24%;
+  descent-override: 23.46%;
+  line-gap-override: 0%;
+  size-adjust: 102.8%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold");
+  font-weight: 800 900;
+  ascent-override: 93.15%;
+  descent-override: 23.19%;
+  line-gap-override: 0%;
+  size-adjust: 104.0%;
+}
+@font-face {
+  font-family: "Open Sans Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold");
+  font-weight: 600;
+  ascent-override: 107.1%;
+  descent-override: 29.36%;
+  line-gap-override: 0%;
+  size-adjust: 99.8%;
+}
+@font-face {
+  font-family: "Open Sans Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold");
+  font-weight: 700 900;
+  ascent-override: 103.98%;
+  descent-override: 28.5%;
+  line-gap-override: 0%;
+  size-adjust: 102.8%;
+}
+
 /* ==========================================================================
    Pro Wildlife Removal design tokens
    Taken from the bat-removal page (the client's new design): navy #0E2A47,
@@ -147,6 +220,14 @@
     .section {
       padding-block: 6rem;
     }
+  }
+  /* Speed (TTR-6051): a content section below the first screen is laid out and painted only when it comes near the screen. Every content
+     section (.section) starts well below the hero, which is never one, so nothing in the first screen changes. "auto 900px" keeps the
+     section's real height once it has been drawn (the page doesn't jump), and 900px stands in before that. Anchor links and the
+     browser's find still reach the words inside: content-visibility: auto keeps them in the page. */
+  main > .section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
   }
 
   .eyebrow {
@@ -389,30 +470,6 @@
 .rt-key {
   color: var(--color-navy);
   font-weight: 600;
-}
-.o-rich .rt-table,
-.r-rich .rt-table {
-  border-radius: 0;
-}
-.o-rich .rt-head {
-  background: transparent;
-  color: inherit;
-  font-family: var(--font-old);
-  text-transform: uppercase;
-}
-.o-rich .rt-key {
-  color: inherit;
-  font-weight: 600;
-}
-.o-post .rt-table,
-.o-post .rt-table tbody tr {
-  border-color: rgb(255 255 255 / 0.25);
-}
-.o-post .rt-head,
-.o-post td {
-  color: #b9c2cb;
-  font-family: var(--font-old);
-  font-weight: 400;
 }
 
 /* ---------- Motion: call pulse, live dot, living photos ---------- */
@@ -1058,6 +1115,17 @@ a:focus-visible .logo-live .logo-lid {
     transform: scale(1.1) translate3d(-1.5%, -1%, 0);
   }
 }
+
+/* Speed (TTR-5655): the looping decorations wait, paused on their first frame, until the page has loaded
+   (lib/reveal-script.ts sets <html data-live> on window load, when the browser is idle). Until then the browser
+   doesn't redraw them every frame while it is still loading and drawing the page. The page looks the same. */
+html:not([data-live]) :is(.live-dot, .call-shine, .step-track, .marquee-row, .map-glow, .map-ping, .phone-ring, .tag-nudge, .tile-fade, .icon-bob, .logo-lid, .logo-glance, .logo-bat-fly, .logo-bat-fly-2, .logo-bat-fly-3, .bat-wing-r, .bat-wing-l, .logo-live, .logo-smoke),
+html:not([data-live]) :is(.live-dot, .call-shine, .step-track)::before,
+html:not([data-live]) :is(.live-dot, .call-pulse, .step-track)::after,
+html:not([data-live]) :is(.photo-live, .hero-pan, .photo-look, .post-shot) img {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .live-dot::after,
   .call-pulse::after,
@@ -1102,356 +1170,5 @@ html[data-reveal-ready] [data-reveal]:not([data-in]) {
   transition-delay: calc(var(--i, 0) * 60ms);
 }
 
-/* ==========================================================================
-   Old theme (2019 Elementor site): used by most pages
-   Each section sets --bg, --h, --t, --l, --lu, --d, --f (components/old/theme.ts).
-   ========================================================================== */
-@layer components {
-  .o-wrap {
-    width: 100%;
-    max-width: 1140px;
-    margin-inline: auto;
-    padding-inline: 20px;
-  }
-  .o-sec {
-    display: flow-root;
-    position: relative;
-    background: var(--bg);
-    color: var(--t);
-    font-family: var(--font-sans);
-    font-size: 1.125rem;
-    line-height: 1.8;
-    padding-block: 3.75rem;
-  }
-  @media (min-width: 1025px) {
-    .o-sec {
-      padding-block: 6.25rem;
-    }
-  }
-  .o-sec.o-join {
-    padding-top: 0;
-  }
-  .o-h2,
-  .o-h1 {
-    font-family: var(--font-old);
-    color: var(--h);
-    text-transform: uppercase;
-    text-wrap: balance;
-  }
-  .o-h2 {
-    font-size: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem);
-    font-weight: 600;
-    line-height: 1.15;
-  }
-  .o-h1 {
-    font-size: clamp(2rem, 1.2rem + 2.6vw, 2.5rem);
-    font-weight: 600;
-    line-height: 1.15;
-  }
-  .o-h3 {
-    font-family: var(--font-old);
-    color: var(--h);
-    font-size: clamp(1.375rem, 1.1rem + 0.8vw, 1.875rem);
-    font-weight: 600;
-    line-height: 1.25;
-  }
-  .o-bar {
-    display: block;
-    width: 175px;
-    height: 10px;
-    margin-block: 1.75rem 2.25rem;
-    background: var(--d);
-  }
-  @media (min-width: 768px) {
-    .o-bar {
-      width: 270px;
-    }
-  }
-  .o-center {
-    text-align: center;
-  }
-  .o-center .o-bar {
-    margin-inline: auto;
-  }
-  .o-rich {
-    color: var(--t);
-  }
-  .o-rich > * + * {
-    margin-top: 0.9em;
-  }
-  .o-rich a {
-    color: var(--l);
-    text-decoration: var(--lu);
-    text-underline-offset: 3px;
-  }
-  .o-rich a:hover {
-    text-decoration: underline;
-  }
-  .o-rich strong {
-    font-weight: 700;
-  }
-  .o-rich h3,
-  .o-rich h4 {
-    font-family: var(--font-old);
-    color: var(--h);
-    font-weight: 600;
-    line-height: 1.3;
-  }
-  .o-rich h3 {
-    margin-top: 1.4em;
-    font-size: 1.375rem;
-  }
-  .o-rich h4 {
-    margin-top: 1.2em;
-    font-size: 1.125rem;
-  }
-  .o-rich h3 + *,
-  .o-rich h4 + * {
-    margin-top: 0.4em;
-  }
-  .o-rich ul {
-    list-style: disc;
-    padding-left: 1.4em;
-  }
-  .o-rich ol {
-    list-style: decimal;
-    padding-left: 1.4em;
-  }
-  .o-rich li + li {
-    margin-top: 0.3em;
-  }
-  .o-rich table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 1rem;
-  }
-  .o-rich th,
-  .o-rich td {
-    border: 1px solid rgb(128 128 128 / 0.35);
-    padding: 10px;
-    text-align: left;
-    vertical-align: top;
-  }
-  .o-frame {
-    border: 5px solid var(--f);
-  }
-  /* Orange phone button with white border (Roboto 900, underlined). */
-  .o-btn {
-    display: inline-block;
-    border: 3px solid #fff;
-    background: #ce6802;
-    color: #fff;
-    font-family: var(--font-old);
-    font-size: clamp(1.625rem, 1.1rem + 1.4vw, 2.25rem);
-    font-weight: 900;
-    line-height: 1.2;
-    padding: 0.55em 1.35em;
-    text-align: center;
-    text-decoration: underline;
-    text-underline-offset: 5px;
-    text-decoration-thickness: 3px;
-    transition: background-color 0.2s;
-  }
-  .o-btn:hover {
-    background: #b25800;
-  }
-  /* Image box (home services): 10px #181C47 border, centred navy title, centred text. */
-  .o-box {
-    border: 10px solid var(--color-box);
-    text-align: center;
-  }
-  /* Title-bar box (trapping / services on navy): blue title strip, 3px blue border. */
-  .o-tbox {
-    border: 3px solid var(--color-old-blue);
-  }
-  .o-tbar {
-    background: var(--color-old-blue);
-    color: #fff;
-    font-family: var(--font-old);
-    font-weight: 400;
-    line-height: 1.2;
-    text-align: center;
-  }
-  /* Review tabs */
-  .o-tab {
-    color: var(--h);
-  }
-  .o-tab[aria-selected="true"] {
-    background: var(--color-beige);
-    color: #333;
-  }
-}
-
-/* ==========================================================================
-   2025 template (the "-control" pages, services and service-area hubs)
-   Cal Sans headings, Righteous / Nunito card titles, DM Sans and Open Sans
-   text in slate, #519DCE pill buttons, #E3F5FF chips and boxes, 20px radii.
-   ========================================================================== */
-@layer components {
-  .r-wrap {
-    width: 100%;
-    max-width: 1340px;
-    margin-inline: auto;
-    padding-inline: 20px;
-  }
-  .r-sec {
-    position: relative;
-    background: var(--bg);
-    color: var(--t);
-    font-family: var(--font-sans);
-    font-size: 1rem;
-    line-height: 1.75;
-    padding-block: 3.5rem;
-  }
-  @media (min-width: 1025px) {
-    .r-sec {
-      padding-block: 5rem;
-    }
-  }
-  .r-h1,
-  .r-h2 {
-    font-family: var(--font-cal-sans);
-    font-weight: 400;
-    color: var(--h);
-    text-wrap: balance;
-  }
-  .r-h1 {
-    font-size: clamp(2.125rem, 1.3rem + 2.6vw, 3.625rem);
-    line-height: 1.2;
-  }
-  .r-h2 {
-    font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.375rem);
-    line-height: 1.3;
-  }
-  .r-h3 {
-    font-family: var(--font-nu);
-    font-weight: 700;
-    color: #222;
-    font-size: 1.25rem;
-    line-height: 1.35;
-  }
-  .r-chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    border-radius: 9999px;
-    background: #e3f5ff;
-    color: #2f7fb3;
-    font-family: var(--font-dms);
-    font-size: 0.9375rem;
-    font-weight: 500;
-    line-height: 1.2;
-    padding: 0.55rem 1rem;
-  }
-  .r-chip-dark {
-    background: rgb(255 255 255 / 0.14);
-    color: #fff;
-  }
-  .r-pill {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 44px;
-    border-radius: 33px;
-    background: #519dce;
-    color: #fff;
-    font-family: var(--font-dms);
-    font-size: 1.0625rem;
-    font-weight: 700;
-    line-height: 1.2;
-    padding: 0.7rem 1.75rem;
-    transition: background-color 0.2s;
-  }
-  .r-pill:hover {
-    background: #3a86b8;
-  }
-  .r-rich {
-    color: var(--t);
-    font-family: var(--font-sans);
-  }
-  .r-rich > * + * {
-    margin-top: 0.85em;
-  }
-  .r-rich a {
-    color: #2f7fb3;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .r-sec[data-dark] .r-rich a {
-    color: #fff;
-  }
-  .r-rich strong {
-    font-weight: 700;
-    color: inherit;
-  }
-  .r-rich h3,
-  .r-rich h4 {
-    font-family: var(--font-nu);
-    font-weight: 700;
-    color: var(--h);
-    line-height: 1.35;
-  }
-  .r-rich h3 {
-    margin-top: 1.3em;
-    font-size: 1.25rem;
-  }
-  .r-rich h4 {
-    margin-top: 1.1em;
-    font-size: 1.0625rem;
-  }
-  .r-rich ul {
-    list-style: disc;
-    padding-left: 1.3em;
-  }
-  .r-rich ol {
-    list-style: decimal;
-    padding-left: 1.3em;
-  }
-  .r-rich li + li {
-    margin-top: 0.25em;
-  }
-  .r-card {
-    border: 1px solid #e6ebf0;
-    border-radius: 20px;
-    background: #fff;
-    box-shadow: 0 4px 22px rgb(0 0 0 / 0.07);
-  }
-}
-
-/* Blog posts in the old theme: navy page, orange headings and links, beige text. */
-@layer components {
-  .o-post {
-    --t: #ebe7e4;
-    --h: #ff6600;
-    --l: #ff6600;
-    --lu: underline;
-  }
-  .o-post h2,
-  .o-post h3,
-  .o-post h4 {
-    font-family: var(--font-old);
-    color: #ff6600;
-    font-weight: 600;
-    line-height: 1.4;
-    text-transform: none;
-  }
-  .o-post h2 {
-    margin-top: 1.5em;
-    font-size: 1.375rem;
-  }
-  .o-post h3 {
-    margin-top: 1.3em;
-    font-size: 1.125rem;
-  }
-  .o-post h2 + *,
-  .o-post h3 + * {
-    margin-top: 0.6em;
-  }
-  .o-post strong {
-    color: #fff;
-  }
-  .o-post li {
-    font-family: var(--font-old);
-  }
-}
+/* Speed (TTR-5655): the old theme (2019 Elementor, .o-*) and the 2025 template (.r-*) styles are removed: no page renders those designs any more
+   (every page uses the new design, components/sections/PageView.tsx), and their CSS went into every page inline. */

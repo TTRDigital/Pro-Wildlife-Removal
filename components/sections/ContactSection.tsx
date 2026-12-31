@@ -1,4 +1,4 @@
-import { Check, Phone } from "lucide-react";
+import { Check, Phone } from "@/components/ui/lucide";
 import { images } from "@/lib/data/images";
 import { AnimatedLogo } from "@/components/ui/AnimatedLogo";
 import { Button } from "@/components/ui/Button";

@@ -1,4 +1,4 @@
-import { MapPin } from "lucide-react";
+import { MapPin } from "@/components/ui/lucide";
 import type { SiteSettings } from "@/lib/types";
 import { Button } from "@/components/ui/Button";
 import { SectionShell } from "./SectionShell";

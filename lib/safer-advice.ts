@@ -146,8 +146,6 @@ export const SAFER: readonly (readonly [old: string, now: string])[] = [
   ["it may mean cutting a small access hole at the strongest spot.", "it may mean cutting a small access hole where the smell is strongest. Before anyone cuts, have the wall checked for lead paint if the house was built before 1978, and for asbestos in any older house. Wires and pipes can run behind the wall too, so switch off the power to that area at the breaker and cut with care, or have a professional do it."],
 
   // Rat bait is poison (EPA)
-  ["Using bait stations, snap traps, and live traps, we implement targeted trapping methods without relying on harmful chemicals.", "We use bait stations, snap traps, and live traps, placed where the animals travel. The bait in a bait station is rat poison, so keep children and pets away from it."],
-  ["Absolutely. We use safe wildlife removal methods that do not involve harmful poisons or toxic chemicals. Our approach is eco-friendly and pet-friendly, ensuring the safety of your family while effectively removing unwanted animals.", "Tell us about your children and pets before work starts, and keep them away from any trap or bait station. We lean on trapping and sealing rather than poison. Rat bait is poison, and the EPA says it can harm children and pets if it's misused."],
   ["prune tree branches away from roofs, secure soffit vents, and use bait stations in attics or near entry points with professional placement.", "prune tree branches away from roofs, and secure soffit vents."],
 
   // Opossums, birds and bats: what the law allows (FWC, U.S. Fish and Wildlife Service)

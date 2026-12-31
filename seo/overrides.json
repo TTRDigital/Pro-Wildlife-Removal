@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "note": "SEO fields for pages, written by TTR OS (back-end SEO only). The site reads this file; edit by pull request.",
+  "pages": {
+    "/service-areas/polk-county/winter-haven/": {
+      "title": "Rat Removal in Winter Haven, FL | Pro Wildlife Removal"
+    },
+    "/services/bat-removal/hudson-fl/": {
+      "title": "Bat Removal Hudson FL | Humane Exclusion | Pro Wildlife Removal"
+    },
+    "/services/bat-removal/tampa-fl/": {
+      "title": "Bat Removal Near Me in Tampa, FL | Pro Wildlife Removal"
+    },
+    "/services/raccoon-removal/brooksville-fl/": {
+      "title": "Raccoon Removal New Port Richey | Pro Wildlife Removal"
+    },
+    "/services/raccoon-removal/ocala-fl/": {
+      "title": "Raccoon Removal Near Me in Ocala, FL | Pro Wildlife Removal"
+    },
+    "/services/raccoon-removal/tampa-fl/": {
+      "title": "Raccoon Removal Tampa, FL | Pro Wildlife Removal"
+    },
+    "/services/rat-removal/pasco-county-fl/": {
+      "title": "Rat Removal in Pasco County, FL | Pro Wildlife Removal"
+    },
+    "/services/rat-removal/pinellas-park-fl/": {
+      "title": "Rat Removal New Port Richey | Pro Wildlife Removal"
+    },
+    "/services/rat-removal/tampa-fl/": {
+      "title": "Rat Removal Near Me in Tampa, FL | Pro Wildlife Removal"
+    },
+    "/services/squirrel-removal/pasco-county-fl/": {
+      "title": "Squirrel Removal in Pasco County, FL | Pro Wildlife Removal"
+    },
+    "/services/squirrel-removal/tampa-fl/": {
+      "title": "Squirrel Removal Near Me in Tampa, FL | Pro Wildlife Removal"
+    }
+  }
+}

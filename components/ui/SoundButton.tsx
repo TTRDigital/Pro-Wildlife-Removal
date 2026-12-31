@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Square, Volume2 } from "lucide-react";
+import { Square, Volume2 } from "@/components/ui/lucide";
 
 /**
  * "Hear it": plays a short real recording of the animal, only when tapped (the file loads on the first tap, never

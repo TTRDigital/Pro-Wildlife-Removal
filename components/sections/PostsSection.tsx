@@ -1,6 +1,6 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/ui/lucide";
 import { postTopic, topicImage } from "@/lib/topics";
 import { animalVideos } from "@/lib/data/videos";
 import { LoopVideo } from "@/components/ui/LoopVideo";

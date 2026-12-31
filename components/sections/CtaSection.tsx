@@ -1,4 +1,4 @@
-import { Check, Phone } from "lucide-react";
+import { Check, Phone } from "@/components/ui/lucide";
 import type { CtaSection as Cta, Rich, SiteSettings } from "@/lib/types";
 import { images } from "@/lib/data/images";
 import { Heading } from "@/components/ui/HighlightText";

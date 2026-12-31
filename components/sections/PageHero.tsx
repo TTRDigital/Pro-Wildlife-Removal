@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { Check } from "@/components/ui/lucide";
 import { imgKey, type Cta, type Hero, type Img, type SiteSettings } from "@/lib/types";
 import { images } from "@/lib/data/images";
 import { Heading } from "@/components/ui/HighlightText";
