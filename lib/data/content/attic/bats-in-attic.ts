@@ -79,7 +79,7 @@ export const batsInAttic: Service = {
           ["When", "What's allowed", "What to do"],
           ["August 15 to April 15", "Exclusion with one-way devices", "Book the exclusion. Devices stay up at least four nights with lows forecast at 50°F or warmer."],
           ["April 16 to August 14", "No exclusion without an FWC permit (maternity season)", "Get the inspection done, close gaps the bats don't use, and book the first legal date."],
-          ["Any time", "Removing one bat from the living space", "Close it into one room and open a window. If anyone may have touched it, call the county health department first."],
+          ["Any time", "Removing one bat from the living space", "Shut it in one room with the windows closed, and call the county health department. If they say it can go, open a window so it can leave. If it touched anyone, wash the spot with soap and running water for 15 minutes and see a doctor right away."],
         ),
         p("Killing, poisoning, trapping or relocating bats isn't allowed at any time of year. More in our [bat maternity season guide](/blog/bat-maternity-season-guide/)."),
       ),
@@ -163,7 +163,7 @@ export const batsInAttic: Service = {
         ),
         faq(
           "Can I get rabies from bats in my attic?",
-          "Only through a bite or scratch, which is why bats shouldn't be handled. FWC's brochure calls rabies in bats rare. Florida's Department of Health still names bats as one of the state's two main wildlife sources of rabies, so any contact with a bat needs a call to your county health department.",
+          "Mostly through a bite or scratch, or if its saliva gets into a wound or your eyes, nose or mouth. That's why bats shouldn't be handled. FWC's brochure calls rabies in bats rare. Florida's Department of Health still names bats as one of the state's two main wildlife sources of rabies, so any contact with a bat needs a call to your county health department.",
         ),
         faq(
           "Can bats get from the attic into my living space?",

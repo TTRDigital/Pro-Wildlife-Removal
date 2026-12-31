@@ -29,9 +29,9 @@ export const floridaSquirrelRules: Post = {
     ),
     h3("What the rule allows"),
     ul(
-      `**No permit for most cases.** FWC says property owners, and trappers they hire, don't need to notify FWC or get its approval to take most nuisance wildlife from private property ([FWC](${FWC_FAQ})).`,
+      `**No permit for one cage trap at home.** You can set one regular-size cage trap on your own property for a nuisance gray squirrel without an FWC permit. From December 31, 2026, setting more than one needs FWC's free permit and training ([FWC](${TRAP_RULES_SOURCE.url})).`,
       "**Live traps,** inspected at least once every 24 hours. Any other animal caught has to be let go on the spot.",
-      "**A decision within 24 hours.** A live-caught animal has to be released legally or humanely euthanized within 24 hours of capture or trap inspection.",
+      "**A quick decision.** Release the squirrel on the spot or have it put down when you check the trap. If you take it off your property, the limit is 12 hours from the trap check (24 before December 31, 2026). Once you know an animal is in the trap, go to it within 12 hours.",
       "**Firearms only where allowed,** in daylight. FWC notes that firing a gun may be prohibited in some cities and residential areas, so check with local law enforcement first.",
     ),
     h3("Where a trapped squirrel can go"),
@@ -55,7 +55,7 @@ export const floridaSquirrelRules: Post = {
   faq: [
     faq(
       "Is it legal to trap a squirrel in Florida?",
-      "Yes, if it's nuisance wildlife on your property. FWC allows live traps without a permit for most cases, checked at least every 24 hours, with release only where the rule allows.",
+      "Yes, if it's nuisance wildlife on your property. You can set one regular-size cage trap at home for a gray squirrel without an FWC permit, checked at least every 24 hours, with release only where the rule allows.",
     ),
     faq(
       "Can I relocate a squirrel to a park?",

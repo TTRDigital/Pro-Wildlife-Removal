@@ -30,9 +30,9 @@ export const raccoonTrapping: Post = {
     h3("What Florida allows"),
     table(
       ["Rule", "What it means for you"],
-      ["Legal traps", "Live (cage) traps and locking wire snares. Leghold and body-gripping (steel) traps aren't legal without an FWC permit, and UF/IFAS notes FWC hasn't issued those permits for raccoons."],
+      ["Legal traps", "Live (cage) traps. You can set one regular-size cage trap on your own property without an FWC permit. From December 31, 2026, more than one needs FWC's free permit and training. Don't use snares or steel traps: they have their own permits and limits."],
       ["Checking", "At least once every 24 hours."],
-      ["After capture", "Release or humane euthanasia within 24 hours of capture or inspection."],
+      ["After capture", "Release on the spot or euthanasia when you check the trap. If the raccoon is taken off the property, the limit is 12 hours from the trap check (24 before December 31, 2026)."],
       ["Where to release", "On the property where it was caught, or on 40+ contiguous acres in the same county with the owner's written permission. Not on public or private land without written permission."],
       ["Other animals", "Anything else caught has to be released right away, on the spot."],
       ["Feeding", "Rule 68A-4.001 bans putting out food or garbage in a way that attracts raccoons and creates a public nuisance."],
@@ -54,8 +54,8 @@ export const raccoonTrapping: Post = {
       "**2. Plan the outcome.** Have permission for a release site, or a humane euthanasia plan, before you set the trap.",
       "**3. Set the trap** on the raccoon's path, baited, somewhere you can see it.",
       "**4. Check it at least every 24 hours.** Release any other animal on the spot.",
-      "**5. Act within 24 hours of capture or inspection,** as the rule requires.",
-      "**6. Close the entry and clean up.** Seal the hole with strong material, cap the chimney if needed, and remove any latrine with gloves.",
+      "**5. Act when you check the trap.** Release the raccoon on the spot or have it put down, but if it has bitten or scratched a person or pet, leave it in the trap and call the county health department first. If you take it off your property, you have 12 hours from the trap check (24 before December 31, 2026). When you know it's in there, go within 12 hours.",
+      "**6. Close the entry and clean up.** Seal the hole with strong material, cap the chimney if needed, and clean up any latrine with care (see Safety below).",
     ),
     h3("Mistakes to avoid"),
     ul(
@@ -68,7 +68,7 @@ export const raccoonTrapping: Post = {
     h3("Safety"),
     ul(
       "Florida's Department of Health names raccoons as one of the state's two main wildlife sources of rabies. Never handle a trapped raccoon, and keep children and pets away from the trap.",
-      "Raccoon droppings can carry roundworm eggs. Wear gloves to clean up and wash your hands after.",
+      "Raccoon droppings can carry roundworm eggs, and most chemicals don't kill them. The CDC's advice: wear disposable gloves and rubber boots or shoe covers, add an N95 respirator in a tight space like an attic, and mist the droppings lightly so they don't raise dust. Bag them for the landfill, pour boiling water carefully over outdoor surfaces, and wash your hands well. Don't use a torch indoors.",
       "If a raccoon bites or scratches anyone, wash the wound with soap and water, see a doctor and call the county health department. Our [Pasco](/service-areas/pasco-county/), [Hillsborough](/service-areas/hillsborough-county/) and [Pinellas](/service-areas/pinellas-county/) county pages list the numbers.",
     ),
     h3("When to call a professional"),

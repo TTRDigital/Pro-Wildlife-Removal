@@ -2259,7 +2259,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " close gaps at soffits, vents, and roof edges with durable screening. Rotted soffits or damaged roof flashing go to a contractor for repair. Proper materials and techniques prevent re-entry.",
+      "text": " close gaps at soffits, attic vents, and roof edges with durable screening. Rotted soffits or damaged roof flashing go to a contractor for repair. Proper materials and techniques prevent re-entry.",
       "marks": []
      }
     ],
@@ -2355,7 +2355,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " screen vents, seal gaps in soffits, and use heavy gauge hardware cloth on exposed crawlspaces. Small openings invite not only opossums but also rodents and snakes.",
+      "text": " screen attic vents, seal gaps in soffits, and use heavy gauge hardware cloth on exposed crawlspaces. Small openings invite not only opossums but also rodents and snakes. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -3266,7 +3266,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": "Seal soffit gaps, vents, and openings larger than 0.3 inches. See our article on ",
+      "text": "Screen attic vents, and seal soffit gaps and openings larger than 0.3 inches. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. See our article on ",
       "marks": []
      },
      {
@@ -3326,7 +3326,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": "Once the population is removed, remove contaminated insulation, disinfect surfaces, and have an electrician or contractor repair any wiring or structural damage.",
+      "text": "Once the population is removed, look at the insulation from the hatch before anyone goes in. If it's loose and pebble-like, stay out and don't disturb it: it can be vermiculite, which may contain asbestos (EPA), so call an asbestos professional. Leave piles of droppings to a professional too. Otherwise, have an electrician repair any chewed wiring before you wet anything near it, air the attic out for 30 minutes, stay out of it meanwhile, put on gloves, soak droppings with disinfectant for 5 minutes and wipe them up. Never sweep or vacuum them (CDC). Bag contaminated insulation, disinfect surfaces, and have a contractor repair any structural damage.",
       "marks": []
      }
     ],
@@ -4463,7 +4463,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Yes for small, ground-level gaps you can use heavy-gauge hardware cloth or steel mesh to seal vents and foundation openings. Do not seal roofline gaps or soffits unless you are certain no animals are inside. Passive sealing when animals remain inside creates trapped animals and a worse cleanup problem.",
+      "text": "Yes, once you're sure no animals are inside. For small, ground-level gaps, you can use heavy-gauge hardware cloth or steel mesh to cover crawl space vents and foundation openings. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. Do not seal roofline gaps or soffits unless you are certain no animals are inside. Passive sealing when animals remain inside creates trapped animals and a worse cleanup problem.",
       "marks": []
      }
     ],
@@ -7306,7 +7306,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Unscreened vents, faulty chimney caps, and torn ridge vents.",
+      "text": "Unscreened attic vents, faulty chimney caps, and torn ridge vents.",
       "marks": []
      }
     ],
@@ -7440,7 +7440,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Map every gap you find and prioritize sealing direct roofline and vent openings first.",
+      "text": "Map every gap you find. Once you're sure no animals are inside, start with roofline gaps and attic vents.",
       "marks": []
      }
     ],
@@ -7485,7 +7485,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Use 1/4 inch to 1/2 inch heavy-gauge hardware cloth for vents and soffits. Steel mesh prevents most rodents and birds from squeezing through.",
+      "text": " Use 1/4 inch heavy-gauge hardware cloth for attic vents and soffits. Steel mesh prevents most rodents and birds from squeezing through. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -8022,7 +8022,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Start by identifying and sealing entry points at the roofline, soffits, and vents using durable hardware cloth and metal flashing. If insulation is contaminated, removal is often required. Temporary exclusion plus targeted cleanup can work short-term, but contaminated insulation usually needs replacement to remove health risks from droppings and parasites.",
+      "text": "First make sure no animals are inside. Shutting bats in is illegal. Then seal entry points at the roofline and soffits, and cover attic vents, using durable hardware cloth and metal flashing. If insulation is contaminated, removal is often required. Temporary exclusion plus targeted cleanup can work short-term, but contaminated insulation usually needs replacement to remove health risks from droppings and parasites.",
       "marks": []
      }
     ],
@@ -8142,7 +8142,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Wildlife proofing your home protects safety, reduces recurring repair costs, and preserves indoor air quality. Prioritize identifying access points, protecting vulnerable wiring with conduit or armored cable, and removing attractants in your yard. If you find chewed wiring or contaminated insulation, coordinate exclusion with licensed electricians and remediation pros so you do the job once and do it right. Start by sealing obvious roofline gaps and trimming branches; then schedule a professional inspection if damage or contamination is significant.",
+      "text": "Wildlife proofing your home protects safety, reduces recurring repair costs, and preserves indoor air quality. Prioritize identifying access points, protecting vulnerable wiring with conduit or armored cable, and removing attractants in your yard. If you find chewed wiring or contaminated insulation, coordinate exclusion with licensed electricians and remediation pros so you do the job once and do it right. Start by trimming branches and checking that no animals are inside; then seal obvious roofline gaps, and schedule a professional inspection if damage or contamination is significant.",
       "marks": []
      }
     ],
@@ -8406,7 +8406,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Damaged metal screens with openings of 1/2 inch or larger are frequent routes into attics and crawl spaces.",
+      "text": " Attic and crawl space screens with openings of 1/2 inch or larger, and dryer hoods with a stuck or missing flap, are common ways in.",
       "marks": []
      }
     ],
@@ -8657,7 +8657,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Use 1/4 inch mesh for vents and soffits to block even smaller rats.",
+      "text": " Use 1/4 inch mesh for attic vents and soffits to block even smaller rats, but never on a dryer vent or a gas exhaust pipe.",
       "marks": []
      }
     ],
@@ -9078,7 +9078,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Pack edge gaps with copper mesh and then seal with an exterior-grade caulk or mortar. For vents and soffits use stainless steel hardware cloth with 1/4 inch openings. Avoid plastic or foam products that rats can chew through over time.",
+      "text": "Pack edge gaps with copper mesh and then seal with an exterior-grade caulk or mortar. For attic vents and soffits use stainless steel hardware cloth with 1/4 inch openings. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. Avoid plastic or foam products that rats can chew through over time.",
       "marks": []
      }
     ],
@@ -9681,7 +9681,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Use removable metal flashing or rigid mesh to cover openings while you confirm no animals are present. Make these repairs reversible so they do not trap wildlife.",
+      "text": " First make sure nothing is using the opening. Then cover it with removable metal flashing or rigid mesh. If you're not sure, or bats or young animals may be inside, leave it open and get an inspection. Shutting bats in is illegal in Florida, and from April 16 to August 14 even a one-way device needs a state permit.",
       "marks": []
      }
     ],
@@ -9744,7 +9744,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Replace plastic vent screens with stainless steel options and add metal kick-out flashing where rooflines meet walls to remove gaps animals use.",
+      "text": " Replace plastic attic vent screens with stainless steel options and add metal kick-out flashing where rooflines meet walls to remove gaps animals use.",
       "marks": []
      }
     ],
@@ -9901,14 +9901,14 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Replace plastic vent covers",
+      "text": "Replace plastic attic vent covers",
       "marks": [
        "strong"
       ]
      },
      {
       "_type": "span",
-      "text": " with metal screens and cap chimneys to eliminate direct entry corridors.",
+      "text": " with metal screens, and have a chimney professional fit a proper cap on any chimney, to eliminate direct entry corridors. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -9988,7 +9988,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Yes. Rats, mice, and even bats can enter through gaps as small as one inch. Squirrels and raccoons need larger openings, but they will enlarge modest gaps quickly. That is why a full inspection looks for every seam, not only obvious holes.",
+      "text": "Yes. Bats can get through a crevice of just 3/8 inch (FWC), and rats through a gap of about 1/2 inch. Squirrels and raccoons need larger openings, but they will enlarge modest gaps quickly. That is why a full inspection looks for every seam, not only obvious holes.",
       "marks": []
      }
     ],
@@ -10084,7 +10084,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Temporary weatherproofing is safe and useful when done correctly, but avoid permanent sealing until you confirm no animals are inside. Use metal-backed temporary covers and avoid blocking obvious exit routes. For larger repairs or when wiring and insulation are involved, hire a licensed contractor to ensure code compliance and long-term durability.",
+      "text": "Only once you know that no animals are inside. Then a removable metal cover is a useful short-term fix. If you're not sure, leave the opening alone and have it checked. For larger repairs or when wiring and insulation are involved, hire a licensed contractor to ensure code compliance and long-term durability.",
       "marks": []
      }
     ],
@@ -10108,7 +10108,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Soffit damage is rarely just cosmetic. It is a common entry point that leads to attic infestations, insulation loss, wiring hazards, and high cleanup bills. Take visible damage seriously, document what you find, and use reversible temporary fixes until a professional inspector confirms vacancies. Long-term prevention comes from good maintenance, durable materials, and addressing attractants near the roofline. If you suspect a raccoon, squirrel, rat, or bat is using your soffit to enter your home, start with an inspection and an itemized plan so you can prioritize safety and avoid expensive surprises.",
+      "text": "Soffit damage is rarely just cosmetic. It is a common entry point that leads to attic infestations, insulation loss, wiring hazards, and high cleanup bills. Take visible damage seriously, document what you find, and don't cover any opening until you know no animals are inside. Long-term prevention comes from good maintenance, durable materials, and addressing attractants near the roofline. If you suspect a raccoon, squirrel, rat, or bat is using your soffit to enter your home, start with an inspection and an itemized plan so you can prioritize safety and avoid expensive surprises.",
       "marks": []
      }
     ],
@@ -15574,7 +15574,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "After exclusion, remove contaminated insulation and sanitize attic spaces. Replace insulation where necessary; failing to do this is a frequent reason homeowners need repeat visits during summer months.",
+      "text": "After exclusion, look at the insulation from the hatch. If it's loose and pebble-like, stay out and don't disturb it: it can be vermiculite, which may contain asbestos (EPA), so call an asbestos professional. Leave piles of droppings to a professional too. Otherwise, have an electrician repair any chewed wiring before you wet anything near it, air the attic out for 30 minutes, stay out of it meanwhile, and put on gloves. Soak droppings with disinfectant for 5 minutes and wipe them up; never sweep or vacuum them (CDC). Then bag contaminated insulation and sanitize attic spaces. Replace insulation where necessary; failing to do this is a frequent reason homeowners need repeat visits during summer months.",
       "marks": []
      }
     ],
@@ -15846,7 +15846,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Install professional-grade mesh and metal flashing around vents and roof penetrations.",
+      "text": "Install professional-grade mesh over attic vents and metal flashing around roof penetrations. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -16164,7 +16164,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " install rodent-proof materials at soffits, vents, foundation gaps, and utility penetrations.",
+      "text": " install rodent-proof materials at soffits, attic vents, foundation gaps, and utility penetrations.",
       "marks": []
      }
     ],
@@ -16444,14 +16444,14 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Disconnected or torn vent screens:",
+      "text": "Torn vent screens and broken dryer vent flaps:",
       "marks": [
        "strong"
       ]
      },
      {
       "_type": "span",
-      "text": " dryer and plumbing vents that lack metal screens permit repeat entry.",
+      "text": " attic vents without metal screens permit repeat entry. A dryer vent needs a hood with a flap that closes, never a screen, because a screen traps lint and can start a fire. Don't cover the exhaust pipe of a gas water heater or furnace either: a blocked one can send carbon monoxide indoors.",
       "marks": []
      }
     ],
@@ -16592,7 +16592,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Basic exclusion: sealing vents, small gaps",
+      "text": "Basic exclusion: screening attic vents, sealing small gaps",
       "marks": []
      }
     ],
@@ -17673,7 +17673,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " use stainless-steel mesh, metal flashing, and closed-cell materials around vents and rooflines.",
+      "text": " use stainless-steel mesh on attic vents, and metal flashing and closed-cell materials along rooflines. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -18628,7 +18628,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Focus on ground-level exclusion, fill burrows, install rodent-proof skirting, and secure exterior doors and vents. Traps placed on runways near walls are effective.",
+      "text": " Focus on ground-level exclusion, fill burrows, install rodent-proof skirting, and secure exterior doors and crawl space vents. Traps placed on runways near walls are effective.",
       "marks": []
      }
     ],
@@ -18649,7 +18649,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Focus on roofline exclusion, prune tree branches away from roofs, secure soffit vents, and use bait stations in attics or near entry points with professional placement. Traps in attics should be used carefully to avoid creating odor issues from decomposing carcasses.",
+      "text": " Focus on roofline exclusion, prune tree branches away from roofs, and secure soffit vents. Traps in attics should be used carefully to avoid creating odor issues from decomposing carcasses.",
       "marks": []
      }
     ],
@@ -18735,7 +18735,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Remove ground-level clutter and seal gaps larger than 0.3 inches around foundations, pipes, and vents.",
+      "text": "Remove ground-level clutter and seal gaps larger than 0.3 inches around foundations and pipes, and screen attic vents. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -19346,10 +19346,10 @@ const migratedPosts: Post[] = [
      {
       "_type": "row",
       "cells": [
-       "Damaged vent screens (dryer, attic, ridge)",
+       "Damaged attic or ridge vent screens, or a broken dryer vent flap",
        "1/2 inch or larger",
        "Enter into crawl spaces and ducts, contaminate HVAC systems",
-       "Replace with metal screens and secure with metal flashing"
+       "Attic and ridge vents: metal screens, secured with metal flashing. Dryer vent: a hood with a flap that closes, never a screen, because a screen traps lint and can start a fire. Never cover a gas exhaust pipe"
       ]
      },
      {
@@ -19707,7 +19707,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Vent screens or flexible boots.",
+      "text": " Torn attic vent screens, flexible boots, or a dryer vent flap that is broken or stuck open.",
       "marks": []
      }
     ],
@@ -26855,7 +26855,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Seal soffits, vent openings, and roofline gaps with steel mesh or metal flashing.",
+      "text": " Cover attic vents with steel mesh, and close soffit and roofline gaps with steel mesh or metal flashing. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -27602,7 +27602,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "If a flying squirrel is found inside your living area, handle the situation gently. Cover the animal with a towel and move it outside if you can do so without risk. For attic access or repeated activity, book a professional inspection via our ",
+      "text": "If a flying squirrel is found inside your living area, don't pick it up. Keep people and pets out of the room, close the inside doors, and open a window or outside door so it can leave. If it stays, call a wildlife pro. The CDC says to avoid contact with flying squirrels and their nests, which are linked to rare cases of typhus. For attic access or repeated activity, book a professional inspection via our ",
       "marks": []
      },
      {
@@ -27780,7 +27780,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Inspect vents, soffits, and eaves for gaps the size of a quarter or larger. Flying squirrels can squeeze through small openings. Seal openings with hardware cloth or metal flashing after confirming no animals are inside.",
+      "text": "Inspect vents, soffits, and eaves for gaps the size of a quarter or larger. Flying squirrels can squeeze through small openings. Seal openings with hardware cloth or metal flashing after confirming no animals are inside. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -28008,7 +28008,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Direct attacks on people are extremely rare. Pets may catch and injure flying squirrels, and that can transfer parasites such as fleas. If a flying squirrel is in your living space, handle it carefully or call a wildlife pro. Clean any bites or scratches promptly and consult a veterinarian for pet exposures.",
+      "text": "Direct attacks on people are extremely rare. Pets may catch and injure flying squirrels, and that can transfer parasites such as fleas. If one is in your living space, don't handle it: give it an open window, or call a wildlife pro. Wash any bite or scratch right away with soap and running water for 15 minutes, and see a doctor. After contact with a flying squirrel or its nest, tell your doctor if you get a fever, headache or rash. For a pet, call a veterinarian.",
       "marks": []
      }
     ],
@@ -30853,7 +30853,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Not all removals and exclusions are permitted year round for every species. Bats and some bird species have protected seasons when exclusions are restricted. Confirm local wildlife regulations with your provider before scheduling exclusion work that may disturb protected species. If wiring or ducts are chewed, involve electricians and HVAC technicians; the NFPA highlights gnawed wiring as a fire risk and the CDC recommends careful handling of contaminated materials.",
+      "text": "Not all removals and exclusions are permitted year round for every species. In Florida, bats can't be excluded from April 16 to August 14 without a state permit, and a wild bird's nest with eggs or chicks can't be destroyed without a federal permit. Confirm local wildlife regulations with your provider before scheduling exclusion work that may disturb protected species. If wiring or ducts are chewed, involve electricians and HVAC technicians; the NFPA highlights gnawed wiring as a fire risk and the CDC recommends careful handling of contaminated materials.",
       "marks": []
      }
     ],
@@ -31938,7 +31938,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Sealing entry points is necessary but not sufficient if animals are still active inside. Exclusion plus trapping or proofed one-way devices are typical. After activity stops, permanent sealing of roofline gaps and vents prevents re-entry.",
+      "text": "Sealing entry points is necessary but not sufficient if animals are still active inside. Exclusion plus trapping or proofed one-way devices are typical. After activity stops, sealing roofline gaps and screening attic vents prevents re-entry.",
       "marks": []
      }
     ],
@@ -32746,7 +32746,7 @@ const migratedPosts: Post[] = [
      {
       "_type": "row",
       "cells": [
-       "DIY vent plugs and mesh",
+       "DIY mesh over attic vents",
        "Small, visible entry points with minimal contamination",
        "Risk of trapping animals inside, may miss hidden entries"
       ]
@@ -32849,7 +32849,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Cap vents and cover broken soffit openings with heavy-gauge metal screens.",
+      "text": "Cover attic vents and broken soffit openings with heavy-gauge metal screens. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -33037,7 +33037,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "DIY options include trimming branches away from the roof, installing heavy-gauge stainless steel mesh on vents, and removing food sources around the yard. If you plan to seal openings yourself, first verify no animals are trapped inside. For small, simple gaps this is reasonable. For extensive or repeated activity, professional exclusion and trapping are safer and more dependable.",
+      "text": "DIY options include trimming branches away from the roof, installing heavy-gauge stainless steel mesh on attic vents, and removing food sources around the yard. If you plan to seal openings yourself, first verify no animals are trapped inside. For small, simple gaps this is reasonable. For extensive or repeated activity, professional exclusion and trapping are safer and more dependable.",
       "marks": []
      }
     ],
@@ -33834,7 +33834,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Good exclusion uses durable materials appropriate to the site. That typically means stainless-steel mesh for vents, metal flashing at roofline penetrations, chimney caps with welded screens, and properly fastened soffit closures. Avoid lightweight or glued solutions that animals can dislodge. When insulation has been contaminated, removal and replacement are often safer than covering it up. For guidance on hazardous material cleanup and mold, review EPA recommendations on mold cleanup: ",
+      "text": "Good exclusion uses durable materials appropriate to the site. That typically means stainless-steel mesh for attic and crawl space vents, metal flashing at roofline penetrations, chimney caps with welded screens (fitted by a chimney professional), and properly fastened soffit closures. Avoid lightweight or glued solutions that animals can dislodge. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first. When insulation has been contaminated, removal and replacement are often safer than covering it up. For guidance on hazardous material cleanup and mold, review EPA recommendations on mold cleanup: ",
       "marks": []
      },
      {
@@ -33984,7 +33984,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "No. Some species, especially certain bats and migratory birds, are protected during maternity and nesting seasons and cannot be excluded until young have fledged. A wildlife professional will advise on local regulations and timing to keep you compliant.",
+      "text": "No. In Florida, bats can't be excluded from April 16 to August 14 without a state permit, and a wild bird's nest with eggs or chicks can't be destroyed without a federal permit. A wildlife professional will advise on local regulations and timing to keep you compliant.",
       "marks": []
      }
     ],
@@ -34119,7 +34119,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Sealing vents, covering gaps with metal flashing, installing chimney caps, screening foundation vents, and adding soffit or ridge closures so animals cannot re-enter.",
+      "text": " Screening attic vents, covering gaps with metal flashing, installing chimney caps, screening foundation vents, and adding soffit or ridge closures so animals cannot re-enter.",
       "marks": []
      }
     ],
@@ -34701,7 +34701,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Many bat species, migratory birds, and some reptiles are protected and cannot be removed during maternity or breeding seasons. Local wildlife agencies regulate handling and relocation. A professional provider should know those rules and provide timing guidance so exclusions comply with law.",
+      "text": "In Florida, bats can't be excluded from April 16 to August 14 without a state permit. Most wild birds are protected all year, and a wild bird's nest with eggs or chicks can't be destroyed without a federal permit. Some reptiles are protected too. Local wildlife agencies regulate handling and relocation. A professional provider should know those rules and provide timing guidance so exclusions comply with law.",
       "marks": []
      }
     ],
@@ -39948,7 +39948,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "After the wildlife is removed, the next critical step is preventing future intrusions. The removal team will seal the identified entry points to make it harder for them to return to the house. This may involve covering holes, adding protective mesh around vents and chimneys, and securing areas where animals could easily enter.",
+      "text": "After the wildlife is removed, the next critical step is preventing future intrusions. The removal team will seal the identified entry points to make it harder for them to return to the house. This may involve covering holes, adding mesh over attic vents and proper caps on chimneys, and securing areas where animals could easily enter.",
       "marks": []
      }
     ],
@@ -42809,7 +42809,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Physical barriers are another powerful way to keep rats out. Install hardware cloth or wire mesh over any open vents, and use metal flashing around the base of your home to prevent rats from chewing through.",
+      "text": "Physical barriers are another powerful way to keep rats out. Install hardware cloth or wire mesh over open attic and crawl space vents, and use metal flashing around the base of your home to prevent rats from chewing through. First make sure no animals are inside: shutting bats in is illegal in Florida. Never add a screen or seal to a dryer vent or to the exhaust pipe of a gas water heater, furnace or fireplace: trapped lint can catch fire, and a blocked pipe can send carbon monoxide indoors. If you don't know what a pipe or vent is for, ask a professional first.",
       "marks": []
      }
     ],
@@ -45469,7 +45469,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Inspect and seal any gaps, cracks, or openings in your foundation, vents, siding, and roof. Use materials like heavy-gauge hardware cloth, metal flashing, or caulk to ensure these areas are secure and inaccessible to nuisance wildlife.",
+      "text": "Inspect and seal any gaps, cracks, or openings in your foundation, siding, and roof. First make sure no animals are inside: shutting bats in is illegal in Florida. Use materials like heavy-gauge hardware cloth, metal flashing, or caulk to ensure these areas are secure and inaccessible to nuisance wildlife.",
       "marks": []
      }
     ],
@@ -45521,7 +45521,7 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Install chimney caps, mesh screens over vents, and hardware cloth or wire mesh around crawl space entrances and cover small holes. Ensure doors and windows have tight-fitting screens and weather stripping to prevent animals from entering your living spaces.",
+      "text": "Install chimney caps, mesh screens over attic and crawl space vents, and hardware cloth or wire mesh around crawl space entrances and cover small holes. Leave dryer vents and gas exhaust pipes unscreened, because trapped lint can catch fire and a blocked pipe can send carbon monoxide indoors. Ensure doors and windows have tight-fitting screens and weather stripping to prevent animals from entering your living spaces.",
       "marks": []
      }
     ],
@@ -48321,7 +48321,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": ": Ensure proper ventilation in the area before cleaning.",
+      "text": ": Open doors and windows for 30 minutes before you clean, and stay out while the area airs.",
       "marks": []
      }
     ],
@@ -48335,14 +48335,14 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Dampen the Area",
+      "text": "Soak the Droppings",
       "marks": [
        "strong"
       ]
      },
      {
       "_type": "span",
-      "text": ": Lightly mist the droppings with a disinfectant solution to minimize the spread of particles.",
+      "text": ": Spray them with an EPA-registered disinfectant until very wet, and let it soak for 5 minutes or as long as the label says. Never sweep or vacuum them.",
       "marks": []
      }
     ],
@@ -49145,11 +49145,32 @@ const migratedPosts: Post[] = [
     "children": [
      {
       "_type": "span",
-      "text": "Employing live traps is an efficient approach to dealing with opossums. To maximize their effectiveness, bait these traps with appealing foods like fruits, canned cat food, or peanut butter. Once captured, it’s essential to handle the situation carefully, as opossums may become stressed. Seeking guidance from local wildlife removal experts for proper and safe opossum removal is recommended to ensure the well-being of both the captured animal and your property.",
+      "_key": "k1",
+      "text": "Live traps work well for opossums. You can set one regular-size cage trap on your own property without an FWC permit. From December 31, 2026, more than one needs FWC's free permit and training. Bait the trap with fruit, canned cat food, or peanut butter. Decide what you'll do with the animal before you set the trap. Florida requires traps to be checked at least every 24 hours, and any other native animal caught by mistake has to be let go on the spot. A trapped opossum can only be released where it was caught, released on 40 or more connected acres in the same county with the landowner's written permission, or put down. Do it when you check the trap, or within 12 hours of that check if you take it off your property. Once you know that it's caught, go within 12 hours. Don't handle it, because opossums can bite. If it has bitten or scratched a person or pet, leave it in the trap and call your county health department before you do anything with it. Wash the wound with soap and running water for 15 minutes and see a doctor right away, or a veterinarian for a pet. See our guide to ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Florida's wildlife trapping rules",
+      "marks": [
+       "k2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": ", or call a wildlife removal company.",
       "marks": []
      }
     ],
-    "markDefs": []
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k2",
+      "href": "/blog/florida-wildlife-trapping-rules/"
+     }
+    ]
    },
    {
     "_type": "block",
@@ -49484,7 +49505,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Seal any openings, gaps, or damaged vents in your attic to prevent opossums from gaining access.",
+      "text": " Once you're sure none are inside, seal openings and gaps and screen the attic vents so opossums can't get in.",
       "marks": []
      }
     ],
@@ -49526,7 +49547,7 @@ const migratedPosts: Post[] = [
      },
      {
       "_type": "span",
-      "text": " Laws regarding live traps and relocating opossums vary by location, so it’s important to research and adhere to local regulations. If unsure, consult a wildlife removal expert.",
+      "text": " In Florida, a homeowner can live-trap a nuisance opossum, but it can only be released where it was caught, or on 40 or more connected acres in the same county with the landowner's written permission. Parks are off limits without written permission.",
       "marks": []
      }
     ],

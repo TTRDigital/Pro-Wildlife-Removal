@@ -109,7 +109,7 @@ export const raccoonsInAttic: Service = {
           "**Sealing the hole while the raccoon is inside.** UF/IFAS says chasing a raccoon out and sealing the entry frequently causes even more damage because the raccoon often returns. With kits inside, it also separates the family.",
           "**Moving it yourself.** A trapped raccoon may only be released on the same property, or on at least 40 contiguous acres in the same county with the landowner's written permission. FWC's roundworm guidance says not to relocate raccoons at all.",
           TRAP_RULES_2026,
-          "**Cleaning the latrine bare-handed.** Raccoon droppings can carry roundworm eggs. FWC advises gloves. FWC and the CDC both say to burn or bury the droppings, and the CDC adds sending them to a landfill.",
+          "**Cleaning the latrine without protection.** The droppings can carry roundworm eggs, and most chemicals don't kill them. The CDC advises disposable gloves, boots or shoe covers, and an N95 respirator in a tight space like an attic.",
         ),
       ),
       imageSide: "right",
@@ -149,7 +149,7 @@ export const raccoonsInAttic: Service = {
       eyebrow: "After the raccoons",
       heading: "Raccoon latrines: what to know",
       body: p(
-        "With the raccoons out and the entry sealed, the latrine is what's left. The CDC says raccoon roundworm eggs aren't infectious the moment they're passed, and advises removing droppings promptly, before they become infectious. So the latrine comes out first. FWC's advice for a latrine is gloves, and burning or burying the droppings. In an attic, that means bagging the droppings and the soiled insulation around them, then treating the area.",
+        "With the raccoons out and the entry sealed, the latrine is what's left. The CDC says raccoon roundworm eggs aren't infectious the moment they're passed, and advises removing droppings promptly, before they become infectious. So the latrine comes out first. FWC says to wear gloves, and the CDC adds shoe covers and an N95 respirator in a confined space. In an attic, look at the insulation first. If it's loose and pebble-like, stay out and don't disturb it: it can be vermiculite, which may contain asbestos (EPA), so call an asbestos professional. Otherwise, it means misting lightly to keep dust down, then bagging the droppings and the soiled insulation around them. Never use a torch there.",
       ),
       checklist: [
         "Latrine located in the inspection",
@@ -184,7 +184,7 @@ export const raccoonsInAttic: Service = {
         ),
         faq(
           "Can I clean up the raccoon droppings myself?",
-          "In a yard, FWC and the CDC advise gloves, prompt removal, and burning or burying the droppings or bagging them for the landfill, then washing your hands. In an attic, with insulation and tight spaces, it's safer to have it done.",
+          "In a yard, yes, with care. The CDC advises disposable gloves, boots or shoe covers and prompt removal. Bury the droppings or bag them for the landfill, then wash your hands. In an attic, with insulation and tight spaces, it's safer to have it done.",
         ),
         faq(
           "How do I keep raccoons out of the attic?",

@@ -13,6 +13,8 @@ export function isPlaceholder(value: string | null | undefined): boolean {
 /** The value, or undefined while it is still a placeholder (unless previewing placeholders). */
 export const real = (value: string | null | undefined) => (value && (showPlaceholders || !isPlaceholder(value)) ? value : undefined);
 
+import { saferAdvice } from "./safer-advice.ts";
+
 const GONE = Symbol("placeholder");
 
 /**
@@ -28,7 +30,9 @@ export function hidePlaceholders<T>(value: T): T {
   return (out === GONE ? undefined : out) as T;
 }
 
-function strip(v: unknown): unknown {
+/** Every text and paragraph also gets its safer words here (lib/safer-advice.ts). */
+function strip(value: unknown): unknown {
+  const v = saferAdvice(value);
   if (typeof v === "string") return isPlaceholder(v) ? GONE : v;
   if (Array.isArray(v)) return v.map(strip).filter((x) => x !== GONE);
   if (!v || typeof v !== "object") return v;

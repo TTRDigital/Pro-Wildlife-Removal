@@ -243,7 +243,7 @@ export const batRemoval: Service = {
         ),
         faq(
           "There's one bat in my living room. Do I have a colony?",
-          "Not necessarily. A single bat can fly in through an open door, and FWC allows one bat in the living space to be removed at any time of year: close it into one room and open a window so it can leave. But if anyone may have touched it, or someone woke up with it in the room, the CDC says to call your county health department before letting it go, so it can be tested. If bats keep showing up, or you see them leave the roof at dusk, there's a roost.",
+          "Not necessarily. A single bat can fly in through an open door. The CDC says to call your county health department before you let it go, so shut it in one room with the windows closed, and keep people and pets out while you call. If they say it can go, open a window so it can leave. FWC allows that at any time of year. If it touched anyone, wash the spot with soap and running water for 15 minutes and see a doctor right away. If bats keep showing up, or you see them leave the roof at dusk, there's a roost.",
         ),
         faq(
           "Will a bat house get them out of my attic?",

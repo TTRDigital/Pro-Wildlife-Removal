@@ -18,7 +18,7 @@ export const extra_dangersOfDiyWildlifeRemoval: PostExtra = {
   faq: [
     faq(
       "Will I need FWC registration to trap an animal at my house?",
-      "Possibly, starting Dec. 31, 2026. FWC's February 2026 news release says that, with few exceptions, its new rules require annual registration and training at no cost for anyone using traps to capture wildlife. Under those rules, FWC says homeowners trapping on their own property with only one regular-sized cage trap (20 inches wide and 28 inches high) aimed at nonnative species or nuisance wildlife would be exempt from registration, training and reporting.",
+      "Possibly, starting Dec. 31, 2026. FWC's February 2026 news release says that, with few exceptions, its new rules require anyone using traps to capture wildlife to register every year and complete its training, at no cost. Under those rules, FWC says homeowners trapping on their own property with only one regular-sized cage trap (20 inches wide and 28 inches high) aimed at nonnative species or nuisance wildlife would be exempt from registration, training and reporting.",
     ),
     faq(
       "What should I do if a raccoon or other wild animal bites me?",

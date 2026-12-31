@@ -59,7 +59,7 @@ export const raccoonRemovalOcala = servicePlacePage({
     ),
     faq(
       "Can I trap a raccoon and drive it out of town?",
-      "Not freely. FWC says a trapped nuisance raccoon must be released or euthanized within 24 hours. It can only be moved and released within the county of capture, on at least 40 contiguous acres, with the landowner's written permission, and only if the move doesn't violate a rabies alert or area quarantine from the county health department or animal services.",
+      "Not freely. A raccoon taken off your property must be released or put down within 12 hours of the trap check (24 before December 31, 2026), FWC says. It can only be moved and released within the county of capture, on at least 40 contiguous acres, with the landowner's written permission, and only if the move doesn't violate a rabies alert or area quarantine from the county health department or animal services.",
     ),
     faq(
       "How long does an Ocala rabies alert last?",

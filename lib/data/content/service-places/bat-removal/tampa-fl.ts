@@ -37,7 +37,7 @@ export const batRemovalTampa = servicePlacePage({
   ],
   contactsIntro: "Who to call about bats in Tampa, from the agencies' own pages.",
   contacts: [
-    { icon: "phone", title: "Bat contact or a bite", text: p("If a bat may have touched anyone, or someone woke up with one in the room, call DOH-Hillsborough at 813-307-8059; the bat may need testing.") },
+    { icon: "phone", title: "Bat contact or a bite", text: p("If a bat may have touched a person or pet, or was in a room with someone asleep, a child alone or anyone who can't say what happened, don't let it go. Call DOH-Hillsborough at 813-307-8059, because the bat may need testing. If it bit, scratched or touched someone, wash the spot with soap and running water for 15 minutes and see a doctor right away.") },
     { icon: "users", title: "A colony in the house", text: p("The City of Tampa says wildlife on private property needs a private removal service. Call us at (844) 264-6254.") },
     { icon: "map-pin", title: "Rules and permits", text: p("FWC sets the maternity season and issues the permits required for exclusion between April 16 and August 14.") },
   ],
@@ -59,7 +59,7 @@ export const batRemovalTampa = servicePlacePage({
     ),
     faq(
       "There's one bat flying in my living room. What do I do?",
-      "Close it into one room with a window or door open to the outside and let it leave. If it may have touched anyone, or someone woke up with it in the room, call DOH-Hillsborough first.",
+      "Shut it in one room with the windows closed, and call DOH-Hillsborough at 813-307-8059 before you let it go, as the CDC advises. If they say it can go, open a window or a door to the outside so it can leave.",
     ),
     faq(
       "How soon can you look at a bat problem in Tampa?",

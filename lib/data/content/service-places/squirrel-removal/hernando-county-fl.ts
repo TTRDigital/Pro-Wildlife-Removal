@@ -57,7 +57,7 @@ export const squirrelRemovalHernandoCounty = servicePlacePage({
     ),
     faq(
       "Can I release a trapped squirrel on state land in Hernando?",
-      "Not without the land manager's written permission, FWC says. A release off your property must be in the county of capture, on at least 40 contiguous acres, with the owner's written permission, and can't break a county rabies alert or quarantine. A trapped animal must be released or euthanized within 24 hours.",
+      "Not without the land manager's written permission, FWC says. A release off your property must be in the county of capture, on at least 40 contiguous acres, with the owner's written permission, and can't break a county rabies alert or quarantine. An animal taken off your property must be released or euthanized within 12 hours of the trap check (24 before December 31, 2026).",
     ),
     faq(
       "How quickly can you get to squirrels in a Hernando County attic?",
