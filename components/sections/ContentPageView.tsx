@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { Check, ChevronDown, UserRound } from "@/components/ui/lucide";
 import type { CustomPage } from "@/lib/content";
-import { getServices } from "@/lib/content";
+import { getServices, getTestimonials } from "@/lib/content";
 import { imgKey, type Img, type SiteSettings, type Tone } from "@/lib/types";
 import { TTR_DESIGN, contentLayout, hasFaqSchema, plainText, relatedServices } from "@/lib/content-page";
 import { customSchema, webPageSchema } from "@/lib/schema";
@@ -19,6 +19,7 @@ import { heroCtas } from "./PageView";
 import { TextColumns } from "./ProseSection";
 import { SectionHeader, SectionShell } from "./SectionShell";
 import { Sections } from "./Sections";
+import { ReviewsSection } from "./ReviewsSection";
 import { ServiceCard } from "./ServicesSection";
 import { TrustBar, defaultTrust } from "./TrustBar";
 
@@ -39,7 +40,7 @@ const animalTests: Record<string, RegExp> = {
 export async function ContentPageView({ page, settings, path, crumbs }: { page: CustomPage; settings: SiteSettings; path: string; crumbs: Crumb[] }) {
   const body = page.engine?.body ?? [];
   const layout = contentLayout(body);
-  const services = await getServices();
+  const [services, testimonials] = await Promise.all([getServices(), getTestimonials()]);
   const topic = postTopic({ title: page.title, slug: page.slug });
   const own = page.engine?.image;
   const photos: Img[] | undefined = own ? [own, ...(topic?.images ?? [])] : topic?.images;
@@ -65,7 +66,9 @@ export async function ContentPageView({ page, settings, path, crumbs }: { page: 
   const order: { part?: (typeof layout.parts)[number]; faq: boolean }[] = layout.parts.map((p) => ({ part: p, faq: false }));
   if (layout.faq) order.splice(layout.faqAt, 0, { faq: true });
   const tone = (i: number): Tone => (i % 2 === 0 ? "tint" : "white");
-  const after = order.length + (page.sections.length ? 1 : 0);
+  // The client's real reviews (TTR-5413, TTR-6238): the same Google review cards as the rest of the site, never marked up (TTR-2510).
+  const hasReviews = testimonials.length > 0;
+  const after = order.length + (page.sections.length ? 1 : 0) + (hasReviews ? 1 : 0);
 
   // <body> is in the root layout that every page shares, so the design mark sits on this template's outermost element
   // (display: contents, so the layout is untouched). It is in the server HTML.
@@ -129,6 +132,10 @@ export async function ContentPageView({ page, settings, path, crumbs }: { page: 
       )}
 
       {page.sections.length ? <Sections sections={page.sections} closing={false} reviews={false} /> : null}
+
+      {hasReviews ? (
+        <ReviewsSection section={{ _type: "reviewsSection", _key: "reviews", tone: tone(after - 1) }} testimonials={testimonials} settings={settings} />
+      ) : null}
 
       {related.length ? (
         <SectionShell tone={tone(after)}>
