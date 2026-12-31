@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { Img } from "@/lib/types";
+import { ttrAttr } from "@/lib/photo-swaps";
 
 /**
  * next/image wrapper for local and Sanity photos. Fills its (positioned) parent unless fill is off.
@@ -27,7 +28,7 @@ export function Photo({
   if (fill || !image.width || !image.height) {
     // Tall photos (mostly people) keep their top in a wide frame, so heads are never cut off.
     const tall = image.width && image.height && image.height > image.width * 1.05;
-    return <Image src={image.src} alt={image.alt} fill sizes={sizes} className={`object-cover ${tall ? "object-[50%_12%]" : ""} ${className}`} {...load} quality={75} />;
+    return <Image src={image.src} alt={image.alt} fill sizes={sizes} className={`object-cover ${tall ? "object-[50%_12%]" : ""} ${className}`} {...load} {...ttrAttr(image)} quality={75} />;
   }
-  return <Image src={image.src} alt={image.alt} width={image.width} height={image.height} sizes={sizes} className={className} {...load} quality={75} />;
+  return <Image src={image.src} alt={image.alt} width={image.width} height={image.height} sizes={sizes} className={className} {...load} {...ttrAttr(image)} quality={75} />;
 }

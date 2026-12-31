@@ -14,6 +14,7 @@ import { existingPlacePages, fallbackServicePlaces } from "@/lib/data/service-pl
 import { fallbackTestimonials } from "@/lib/data/testimonials";
 import { isEngineId, withBodyPhotos } from "@/lib/content-page";
 import { PAGE_ADDITION_QUERY, type PageAdditionDoc } from "@/lib/page-addition";
+import { applySwaps, swapsFromCms, NO_SWAPS, type Swaps } from "@/lib/photo-swaps";
 import type { Img, Location, PageContent, PlacePage, Post, Rich, Service, ServicePlace, SiteSettings, Testimonial } from "@/lib/types";
 
 /* ==========================================================================
@@ -242,3 +243,15 @@ export const getPageAddition = cache(async (path: string): Promise<PageAdditionD
   const doc = await sanityFetch<PageAdditionDoc>(PAGE_ADDITION_QUERY, { path }, ["pageAddition"]);
   return doc ? relink(doc) : null;
 });
+
+/* ---------- Photo and word swaps (TTR-6226) ---------- */
+
+/** A built-in page's photo and word swaps (lib/photo-swaps.ts), published only. None when Sanity has none or can't be reached: the page shows as it is. */
+export const getSwaps = cache(async (path: string): Promise<Swaps> => {
+  const raw = await sanityFetch<Record<string, unknown>>(`*[_type == "photoSwaps" && path == $path && !(_id in path("drafts.**"))][0]{"swaps": swaps[]{_key, from, "image": image${IMG}}, textSwaps}`, { path }, ["photoSwaps"]);
+  return raw ? swapsFromCms(raw, (v) => (typeof v.src === "string" && v.src ? { src: v.src, alt: typeof v.alt === "string" ? v.alt : "", width: Number(v.width) || undefined, height: Number(v.height) || undefined } : null)) : NO_SWAPS;
+});
+/** The page with its swaps applied, for what the page shows. Never used for metadata or JSON-LD, which keep the built-in copy. */
+export async function swapped<T>(path: string, value: T): Promise<T> {
+  return applySwaps(value, await getSwaps(path));
+}

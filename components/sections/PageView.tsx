@@ -1,5 +1,5 @@
 import type { Cta, Hero, PageContent, SiteSettings } from "@/lib/types";
-import { getLocations, getPageAddition, getPosts, getServices, getTestimonials } from "@/lib/content";
+import { getLocations, getPageAddition, getPosts, getServices, getTestimonials, swapped } from "@/lib/content";
 import { applyAddition, type PageAdditionDoc } from "@/lib/page-addition";
 import { callCtas } from "@/lib/cta";
 import { customSchema, webPageSchema } from "@/lib/schema";
@@ -76,6 +76,9 @@ export async function PageView({
       <JsonLd data={customSchema(page.seo) ?? webPageSchema(path, page.seo.title, page.seo.description, parts)} />
     </>
   );
+  // The client's photo and word swaps from Edit your website (lib/photo-swaps.ts, TTR-6226), after the page's own photo picks and after its schema:
+  // only what the page shows changes. None until the client swaps one.
+  page = await swapped(path, page);
 
   // With a map: the page's own closing band (its last section, if a call band) comes after the map.
   const last = page.sections.at(-1);
